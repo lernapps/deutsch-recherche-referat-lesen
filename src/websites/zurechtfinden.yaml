@@ -1,0 +1,190 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Auf einer Website finden
+description: Menü, Links, Suchfeld und Impressum nutzen, um gezielt eine Angabe zu finden.
+competencies: [hypertexte-lesen]
+scope: |
+  Eine Website liest man nicht von oben bis unten. Man sucht gezielt: zuerst das Menü lesen und überlegen, unter
+  welchem Punkt die Angabe steht, dann Links im Text folgen, dann das Suchfeld nutzen. Wer für die Website
+  verantwortlich ist, steht im Impressum, meist ganz unten. Teile einer Website: Startseite, Menü, Unterseite, Link,
+  Suchfeld, Impressum.
+blocks:
+  - type: section
+    id: einstieg
+    title: Such einmal los
+    blocks:
+      - type: text
+        text: |
+          Für dein Referat brauchst du Angaben von Websites. Auf dieser Seite lernst du, sie **gezielt zu finden**,
+          ohne alles zu lesen. Die Website unten ist erfunden. Klick dich durch und tippe die Angabe an, die die Frage
+          beantwortet. Dann drücke „Prüfen“.
+      - type: vue-component
+        id: zf-los
+        component: WebsiteSimulation
+        props:
+          websites: { data: websites }
+          art: menue
+          texte: &texte
+            auftrag: Deine Suchaufträge
+            antwort: "Deine Antwort:"
+            offen: noch nichts angetippt
+            nutze: Ich suche jetzt Antwort
+            menue: Menü
+            suche: Suchen
+            suchfeld: Wort eingeben
+            nichtsGefunden: Keine Seite gefunden. Versuch ein anderes Wort.
+            startseite: Startseite
+            weg: "Dein Weg:"
+            links: "Weiter:"
+            falscheSeite:
+              "Antwort {n}: Du bist auf der Seite „{seite}“. „{angabe}“ beantwortet die Frage nicht. Unter welchem
+              Menüpunkt würdest du diese Angabe erwarten? {hinweis}"
+            falscheAngabe:
+              "Antwort {n}: Die Seite „{seite}“ ist gut gewählt, aber „{angabe}“ ist nicht gefragt. Lies die Frage
+              Wort für Wort. {hinweis}"
+            unbeantwortet: Tippe zuerst für jeden Auftrag eine Angabe an.
+        examples:
+          accepted:
+            - seed: 1
+              answer: { funde: [besuch.eintritt], weg: [start, besuch] }
+          rejected:
+            - seed: 1
+              answer: { funde: [besuch.sonntag], weg: [start, besuch] }
+  - type: section
+    id: regel
+    title: So ist eine Website gebaut
+    blocks:
+      - type: text
+        text: |
+          Eine Website ist wie ein Haus mit vielen Zimmern. Du gehst nicht durch alle Zimmer, sondern liest erst die
+          Schilder. Dein Fahrplan: **1.** Frage lesen. **2.** Menüpunkte überfliegen. **3.** Links folgen.
+          **4.** Suchfeld nutzen. **5.** Wer verantwortlich ist, steht im Impressum. Diese Teile hat eine Website:
+      - type: table
+        caption: Teile einer Website
+        header: [Teil, Wozu er dient]
+        rows:
+          - [Startseite, "die erste Seite, von hier geht es los"]
+          - [Menü, "die wichtigsten Bereiche auf einen Blick"]
+          - [Unterseite, "eine Seite zu einem Thema"]
+          - [Link, "unterstrichene Wörter, die auf eine andere Seite führen"]
+          - [Suchfeld, "durchsucht die Seiten nach einem Wort"]
+          - [Impressum, "sagt, wer für die Website verantwortlich ist"]
+      - type: definition
+        term: Menü
+        explanation: Die Liste der wichtigsten Bereiche einer Website, meist oben.
+      - type: definition
+        term: Impressum
+        explanation: Die Seite, auf der steht, wer für eine Website verantwortlich ist. Du findest sie meist ganz unten.
+      - type: example
+        title: Beispiel
+        blocks:
+          - type: text
+            text: |
+              Du willst wissen, was der Eintritt kostet. Du liest das Menü und überlegst: Den Preis braucht man **vor**
+              dem Besuch. Also klickst du „Besuch planen“ und liest dort die Zeile zum Eintritt.
+      - type: note
+        title: Typischer Fehler
+        blocks:
+          - type: text
+            text: |
+              Auf der Startseite alles lesen und aufgeben. Oder die erstbeste ähnliche Zahl nehmen: Eine Führung am
+              Sonntag ist nicht dasselbe wie die Öffnungszeit am Sonntag. Lies genau, **wonach** gefragt ist.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: matching
+        id: zf-teile
+        text: Welcher Teil der Website hilft dir bei welchem Ziel?
+        pairs:
+          - left: Ich will sehen, welche Bereiche es gibt.
+            right: Menü
+          - left: Ich lese über das Café und will direkt zur Seite dazu.
+            right: Link im Text
+          - left: Ich will alle Seiten nach dem Wort „Klassen“ durchsuchen.
+            right: Suchfeld
+          - left: Ich will wissen, wer hinter der Website steht.
+            right: Impressum
+        explanation: Das Menü zeigt die Bereiche, ein Link springt, das Suchfeld sucht Wörter, das Impressum nennt Verantwortliche.
+      - type: single-choice
+        id: zf-bad
+        text:
+          "Die Website eines Schwimmbads hat die Menüpunkte Aktuelles, Kurse, Preise und Über uns. Du willst wissen, ob
+          das Becken heute wegen eines Rohrbruchs zu ist. Wo liest du zuerst?"
+        options:
+          - text: Aktuelles
+            correct: true
+            info: Was heute passiert, steht bei den Neuigkeiten.
+          - text: Kurse
+            correct: false
+            info: Dort stehen Kurstermine. Ein Schaden von heute ist eine Neuigkeit.
+          - text: Preise
+            correct: false
+            info: Dort steht, was der Eintritt kostet.
+          - text: Über uns
+            correct: false
+            info: Dort stellt sich das Bad vor. Das ändert sich nicht jeden Tag.
+        explanation: Frage dich, wie alt die Angabe sein darf. Heute Passiertes steht bei Aktuelles.
+      - type: vue-component
+        id: zf-link
+        component: WebsiteSimulation
+        props:
+          websites: { data: websites }
+          art: link
+          texte: *texte
+        examples:
+          accepted:
+            - seed: 1
+              answer: { funde: [cafe.zeiten], weg: [start, veranstaltungen, cafe] }
+          rejected:
+            - seed: 1
+              answer: { funde: [besuch.sonntag], weg: [start, besuch] }
+      - type: vue-component
+        id: zf-suche
+        component: WebsiteSimulation
+        props:
+          websites: { data: websites }
+          art: suche
+          texte: *texte
+        examples:
+          accepted:
+            - seed: 1
+              answer: { funde: [sicherheit.weste], weg: [start, sicherheit] }
+          rejected:
+            - seed: 1
+              answer: { funde: [sicherheit.wetter], weg: [start, sicherheit] }
+      - type: multiple-choice
+        id: zf-weg
+        text:
+          "Ein Freund findet auf einer Museumswebsite nicht, wie man eine Klasse anmeldet. Das Menü heißt Start, Besuch
+          planen, Ausstellung, Über uns. Welche Schritte sind sinnvoll?"
+        options:
+          - text: Unter „Besuch planen“ nachsehen und dort Links folgen.
+            correct: true
+            info: Anmelden gehört zum Besuch.
+          - text: Im Suchfeld nach „Klasse“ suchen.
+            correct: true
+            info: Die Suche findet auch Seiten ohne eigenen Menüpunkt.
+          - text: Die Startseite noch einmal von oben nach unten lesen.
+            correct: false
+            info: Die Startseite begrüßt. Einzelheiten stehen auf Unterseiten.
+          - text: Aufhören, weil es keinen Menüpunkt „Anmelden“ gibt.
+            correct: false
+            info: Nicht jede Angabe hat einen eigenen Menüpunkt.
+        explanation: Erst den passenden Bereich, dann Links, dann das Suchfeld.
+      - type: vue-component
+        id: zf-zwei
+        component: WebsiteSimulation
+        props:
+          websites: { data: websites }
+          art: zwei
+          texte: *texte
+        examples:
+          accepted:
+            - seed: 1
+              answer: { funde: [training.jugend, mitmachen.beitrag], weg: [start, training, mitmachen] }
+          rejected:
+            - seed: 1
+              answer: { funde: [training.kinder, mitmachen.beitrag], weg: [start, training] }
+      - type: text
+        text: |
+          Du findest jetzt Angaben. Auf der nächsten Seite prüfst du, ob du einer Website **trauen** kannst.

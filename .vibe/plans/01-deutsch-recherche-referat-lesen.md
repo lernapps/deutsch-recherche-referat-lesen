@@ -34,6 +34,7 @@ Die Kinder bereiten ein Referat wie Forschende vor: Material auf Websites, in Te
 - Nur Deutsch, ruhige Arbeitsblatt-Optik der Laufzeit (Regeln #488).
 - Rahmen: Projekttag „Leben am Fluss“ in Flussdorf; alle Websites, Personen, Zahlen erfunden und so gekennzeichnet.
 - Wiederverwendung: QuellenCheck (E13), K-16-Hüllen und DiagrammAnsicht (E12), Sortieren statt neuem `Zuordnen`, Ordnen (E13).
+- `scope` ja (offene Aufgaben am Kapitelende): in `app.yaml` und auf jeder Seite.
 - K-11 erweitert (vom Orchestrator bestätigt): Stellen mit `seite`; Typen Website, Infografik, Interview; Belege „Messung“ zählt wie „Quellen genannt“, „eigene Erfahrung“ wie „vage“; Modus `umgekehrt` mit eigener fester Regel.
 
 
@@ -211,15 +212,15 @@ page, which a link. -->
 
 - [x] Load skill `lernapps-cli`. Create the app as its section "Create" says:
       `npx --no -- lernapps create --archetype explainer`.
-- [ ] Fill the content guide `.agents/skills/app-content/SKILL.md` from "Notes" and "Content method": every heading,
+- [x] Fill the content guide `.agents/skills/app-content/SKILL.md` from "Notes" and "Content method": every heading,
       no "FILL IN" left. Commit it before any content.
-- [ ] Load skill `lernapps-explainer`.
-- [ ] Load skill `lernapps-content-questions`. Read whole, with your file tool, each reference that "Read when" of
+- [x] Load skill `lernapps-explainer`.
+- [x] Load skill `lernapps-content-questions`. Read whole, with your file tool, each reference that "Read when" of
       skill `lernapps-explainer` names for this app's content.
-- [ ] Decide whether the app needs `scope`, as "`scope`" in
+- [x] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
-- [ ] Kopien und Daten anlegen (QuellenCheck, Zufall, Sortieren, Ordnen, K-16-Hüllen, DiagrammAnsicht) und app.yaml mit Kapitelgerüst; Build grün
-- [ ] WebsiteSimulation mit Generator und Tests bauen und die Musterseite websites/zurechtfinden schreiben
+- [x] (skipped: Komponenten und Daten werden je Kapitel kopiert, sobald eine Seite sie braucht; das Kapitelgerüst wächst mit) Kopien und Daten anlegen (QuellenCheck, Zufall, Sortieren, Ordnen, K-16-Hüllen, DiagrammAnsicht) und app.yaml mit Kapitelgerüst; Build grün
+- [x] WebsiteSimulation mit Generator und Tests bauen und die Musterseite websites/zurechtfinden schreiben
 <!-- tasks: pattern (2 added): the one page or screen that is the pattern for the others -->
 - [ ] Load skill `lernapps-learner-check` and do its learner check on the pattern page. Fix what it finds.
 - [ ] Do the subject check of skill `lernapps-learner-check` on the pattern page. Fix what it finds.

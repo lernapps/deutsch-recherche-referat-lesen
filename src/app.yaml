@@ -1,10 +1,20 @@
 # yaml-language-server: $schema=../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 format: 2
-# The strand of the learning map the app stays in, <subject>/<strand> (e.g. mathematik/stochastik); then each page
-# names its competencies. none: the app is on no strand, and no page names competencies. A unit app across the strands
-# of a subject whose map allows it names subject: <subject> (e.g. franzoesisch) instead of strand.
-strand: none
-title: Platzhalter
-intro: Dieses Kapitel hält den Platz frei, bis der geplante Inhalt da ist.
+subject: deutsch
+title: Recherche, Interview und Referat
+intro: |
+  In Flussdorf ist Projekttag: **Leben am Fluss**. Jedes Kind hält ein Referat und führt dafür ein Interview. Du
+  findest Material, prüfst jede Quelle, ordnest den Stoff und trägst ihn vor. Alle Websites, Personen, Zahlen und
+  Einrichtungen in dieser App sind erfunden. Die App fragt nichts über dich und sendet nichts.
 languages: [de]
-chapters: [thema]
+chapters: [websites]
+scope:
+  text: |
+    Die App übt, ein Referat vorzubereiten: auf Websites Angaben finden, Quellen mit vier Fragen prüfen (Wer? Wann?
+    Wozu? Belege?), zwischen den Zeilen lesen, Texte vergleichen, Infografiken auswerten, Inhalte in Mindmaps und
+    Strukturskizzen ordnen, ein Interview führen, ein Referat gliedern und vortragen, eigene Daten und die Rechte
+    anderer schützen. Alle Websites, Personen, Zahlen und Einrichtungen sind erfunden.
+  out:
+    - Präsentation mit Folien
+    - Quellen korrekt angeben, Falschmeldungen und Algorithmen
+    - Rechtsberatung

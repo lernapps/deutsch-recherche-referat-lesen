@@ -1,0 +1,30 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Das brauchst du hier
+description: Drei Arten zu lesen, die du auf Websites brauchst.
+recap: deutsch/lesetechniken
+scope: |
+  Wiederholung der Lesetechniken: überfliegen, um zu sehen, worum es geht; gezielt suchen, um eine bestimmte Angabe zu
+  finden; genau lesen, um jede Aussage zu verstehen.
+blocks:
+  - type: text
+    text: |
+      Kannst du das schon? Ich kann je nach Ziel eine passende Lesetechnik wählen. Auf Websites brauchst du alle drei:
+  - type: table
+    caption: Lesetechniken
+    header: [Technik, Wann du sie nimmst]
+    rows:
+      - [überfliegen, "Du willst wissen, worum es geht und ob die Seite passt."]
+      - [gezielt suchen, "Du suchst eine bestimmte Angabe, etwa eine Uhrzeit."]
+      - [genau lesen, "Du willst jede Aussage verstehen, bevor du sie nutzt."]
+  - type: self-test
+    question: Du willst nur die Öffnungszeit am Sonntag wissen. Wie liest du?
+    options:
+      - text: gezielt suchen
+        correct: true
+        info: Du hältst Ausschau nach „Sonntag“ und überspringst den Rest.
+      - text: alles genau lesen
+        correct: false
+        info: Das kostet Zeit und bringt hier nichts.
+      - text: nur überfliegen
+        correct: false
+        info: Beim Überfliegen siehst du das Thema, aber selten die genaue Uhrzeit.

@@ -1,0 +1,462 @@
+# Erfundene Websites für WebsiteSimulation. Alles ausgedacht; Adressen enden auf .example.
+# Platzhalter wie {zeitA}: generate zieht die Werte der Liste in zufälliger Reihenfolge, A, B, C sind immer verschieden.
+- id: museum
+  name: Museum für Flussschnecken
+  adresse: www.flussschneckenmuseum.example
+  werte:
+    - id: zeit
+      auswahl: ["10 bis 16 Uhr", "11 bis 17 Uhr", "9 bis 15 Uhr", "12 bis 18 Uhr"]
+    - id: uhr
+      auswahl: ["11", "12", "14", "15", "16"]
+    - id: preis
+      auswahl: ["2 Euro", "3 Euro", "4 Euro"]
+    - id: dauer
+      auswahl: ["45 Minuten", "60 Minuten", "75 Minuten"]
+  seiten:
+    - id: start
+      titel: Start
+      wo: menue
+      text: Willkommen bei den Schnecken vom Fluss! Sie sind langsam, wir erklären sie gründlich.
+      links:
+        - zu: aktuell
+          text: Neu bei uns
+    - id: besuch
+      titel: Besuch planen
+      wo: menue
+      text: Hier findest du alles für deinen Besuch.
+      angaben:
+        - id: sonntag
+          text: "Sonntags ist das Museum von {zeitA} geöffnet."
+        - id: werktag
+          text: "Dienstag bis Samstag ist das Museum von {zeitB} geöffnet."
+        - id: montag
+          text: Montags ist geschlossen.
+        - id: eintritt
+          text: "Kinder zahlen {preisA} Eintritt."
+      links:
+        - zu: fuehrungen
+          text: Alle Führungen
+    - id: ausstellung
+      titel: Ausstellung
+      wo: menue
+      text: Drei Räume über Gehäuse, Fühler und Schleimspuren.
+      angaben:
+        - id: rennbahn
+          text: Die Schneckenrennbahn steht im zweiten Raum.
+        - id: rekord
+          text: Die schnellste Schnecke im Haus braucht für einen Meter eine Viertelstunde.
+    - id: veranstaltungen
+      titel: Veranstaltungen
+      wo: menue
+      text: Was bei uns los ist.
+      angaben:
+        - id: yoga
+          text: "Schnecken-Yoga: sonntags um {uhrA} Uhr, bitte langsam kommen."
+        - id: fest
+          text: "Am Sommerfest ist das Museum bis 20 Uhr offen."
+      links:
+        - zu: cafe
+          text: Zum Café Schneckenhaus
+    - id: ueber
+      titel: Über uns
+      wo: menue
+      text: Ein Verein aus Flussdorf sammelt seit 1998 Schneckengehäuse.
+      angaben:
+        - id: gruendung
+          text: Die Sammlung beginnt 1998 mit einer Schuhschachtel voller Gehäuse.
+    - id: fuehrungen
+      titel: Führungen
+      wo: unter
+      text: Mit Führung sieht man mehr.
+      angaben:
+        - id: oeffentlich
+          text: "Die öffentliche Führung beginnt sonntags um {uhrB} Uhr."
+        - id: klasse
+          text: "Eine Führung für Klassen dauert {dauerA}."
+        - id: nacht
+          text: "Die Nachtführung am ersten Freitag im Monat dauert {dauerB}."
+    - id: cafe
+      titel: Café Schneckenhaus
+      wo: unter
+      text: Kakao und Kuchen neben der Kasse.
+      angaben:
+        - id: zeiten
+          text: "Das Café ist sonntags von {zeitC} geöffnet."
+    - id: aktuell
+      titel: Neu bei uns
+      wo: unter
+      text: Seit dem Frühling gibt es eine Lupenstation.
+      angaben:
+        - id: lupe
+          text: An der Lupenstation darf jedes Kind eine Schleimspur vermessen.
+    - id: impressum
+      titel: Impressum
+      wo: fuss
+      text: Wer für diese Seite verantwortlich ist.
+      angaben:
+        - id: leitung
+          text: Museumsleiterin ist Dr. Hanne Kiesel, Biologin (ausgedacht).
+        - id: verein
+          text: Träger ist der Museumsverein Flussdorf e. V., Uferweg 3.
+  auftraege:
+    - id: museum-sonntag
+      art: menue
+      fragen:
+        - text: Wann ist das Museum am Sonntag geöffnet?
+          angabe: besuch.sonntag
+          hinweis: Öffnungszeiten braucht man, bevor man losgeht.
+    - id: museum-eintritt
+      art: menue
+      fragen:
+        - text: Wie viel zahlen Kinder Eintritt?
+          angabe: besuch.eintritt
+          hinweis: Den Preis prüft man, bevor man losgeht.
+    - id: museum-fuehrung
+      art: link
+      fragen:
+        - text: Um wie viel Uhr beginnt sonntags die öffentliche Führung?
+          angabe: fuehrungen.oeffentlich
+          hinweis: Führungen gehören zum Besuch. Achte auf die unterstrichenen Wörter im Text.
+    - id: museum-cafe
+      art: link
+      fragen:
+        - text: Wann ist das Café im Museum am Sonntag geöffnet?
+          angabe: cafe.zeiten
+          hinweis: Das Café hat keinen eigenen Menüpunkt. Welche Seite verlinkt darauf?
+    - id: museum-klasse
+      art: suche
+      fragen:
+        - text: Wie lange dauert eine Führung für Klassen?
+          angabe: fuehrungen.klasse
+          hinweis: Im Suchfeld findest du Seiten ohne eigenen Menüpunkt. Such nach einem Wort aus der Frage.
+    - id: museum-zwei
+      art: zwei
+      fragen:
+        - text: Wann ist das Museum am Sonntag geöffnet?
+          angabe: besuch.sonntag
+          hinweis: Öffnungszeiten braucht man, bevor man losgeht.
+        - text: Um wie viel Uhr beginnt das Schnecken-Yoga?
+          angabe: veranstaltungen.yoga
+          hinweis: Yoga ist etwas, das nur an bestimmten Tagen los ist.
+
+- id: kanu
+  name: Kanuverein Flussdorf
+  adresse: www.kanu-flussdorf.example
+  werte:
+    - id: tag
+      auswahl: [Montag, Dienstag, Mittwoch, Donnerstag, Freitag]
+    - id: uhr
+      auswahl: ["15", "16", "17", "18"]
+    - id: preis
+      auswahl: ["20 Euro", "24 Euro", "30 Euro", "36 Euro"]
+    - id: alter
+      auswahl: ["8", "10", "12"]
+  seiten:
+    - id: start
+      titel: Start
+      wo: menue
+      text: Wir paddeln auf der Flusse, meistens vorwärts.
+    - id: training
+      titel: Training
+      wo: menue
+      text: Wann wir ins Boot steigen.
+      angaben:
+        - id: kinder
+          text: "Die Kindergruppe trainiert am {tagA} um {uhrA} Uhr."
+        - id: jugend
+          text: "Die Jugendgruppe trainiert am {tagB} um {uhrB} Uhr."
+      links:
+        - zu: sicherheit
+          text: Sicherheit im Boot
+    - id: termine
+      titel: Termine
+      wo: menue
+      text: Ausflüge und Feste.
+      angaben:
+        - id: fest
+          text: "Das Paddelfest ist am ersten {tagC} im Juni."
+    - id: mitmachen
+      titel: Mitmachen
+      wo: menue
+      text: Du willst dazugehören? So geht es.
+      angaben:
+        - id: alter
+          text: "Kinder dürfen ab {alterA} Jahren mitmachen, wenn sie schwimmen können."
+        - id: beitrag
+          text: "Der Jahresbeitrag für Kinder ist {preisA}."
+      links:
+        - zu: ausleihe
+          text: Boote ausleihen
+    - id: ueber
+      titel: Über uns
+      wo: menue
+      text: Ein Verein mit 80 Mitgliedern und einem sehr alten Vereinskanu.
+      angaben:
+        - id: vorsitz
+          text: Den Verein leitet Oskar Ried, Kanulehrer (ausgedacht).
+    - id: ausleihe
+      titel: Ausleihe
+      wo: unter
+      text: Gäste können ein Boot leihen.
+      angaben:
+        - id: preis
+          text: "Ein Kanu kostet für Gäste {preisB} am Tag."
+    - id: sicherheit
+      titel: Sicherheit
+      wo: unter
+      text: Regeln für alle im Boot.
+      angaben:
+        - id: weste
+          text: Ohne Schwimmweste steigt niemand ins Boot.
+        - id: wetter
+          text: Bei Gewitter bleiben alle Boote an Land.
+    - id: impressum
+      titel: Impressum
+      wo: fuss
+      text: Verantwortlich ist der Kanuverein Flussdorf e. V., Bootshaus am Wehr.
+  auftraege:
+    - id: kanu-training
+      art: menue
+      fragen:
+        - text: An welchem Tag und um wie viel Uhr trainiert die Kindergruppe?
+          angabe: training.kinder
+          hinweis: Training und Feste sind verschiedene Dinge. Welche Gruppe ist gefragt?
+    - id: kanu-alter
+      art: menue
+      fragen:
+        - text: Ab welchem Alter darf man mitmachen?
+          angabe: mitmachen.alter
+          hinweis: Stell dir vor, du willst selbst dabei sein. Was liest du zuerst?
+    - id: kanu-ausleihe
+      art: link
+      fragen:
+        - text: Wie viel kostet ein Kanu für Gäste am Tag?
+          angabe: ausleihe.preis
+          hinweis: Ein Boot leihen ist nicht dasselbe wie Mitglied werden, aber beides steht nah beieinander.
+    - id: kanu-weste
+      art: suche
+      fragen:
+        - text: Was muss jeder im Boot tragen?
+          angabe: sicherheit.weste
+          hinweis: Such nach einem Wort wie „Schwimm“ oder „Regeln“.
+    - id: kanu-zwei
+      art: zwei
+      fragen:
+        - text: Wann trainiert die Jugendgruppe?
+          angabe: training.jugend
+          hinweis: Achte darauf, welche Gruppe gefragt ist.
+        - text: Wie hoch ist der Jahresbeitrag für Kinder?
+          angabe: mitmachen.beitrag
+          hinweis: Was kostet es, Mitglied zu sein?
+
+- id: flussamt
+  name: Flussamt Flussdorf
+  adresse: www.flussamt-flussdorf.example
+  werte:
+    - id: stand
+      auswahl: ["90 Zentimeter", "110 Zentimeter", "140 Zentimeter", "165 Zentimeter"]
+    - id: zahl
+      auswahl: ["3", "5", "7", "9"]
+    - id: tag
+      auswahl: [Montag, Dienstag, Mittwoch, Donnerstag]
+    - id: uhr
+      auswahl: ["8", "9", "10", "13"]
+  seiten:
+    - id: start
+      titel: Start
+      wo: menue
+      text: Wir kümmern uns um den Fluss, seine Ufer und alle, die daran wohnen.
+    - id: wasser
+      titel: Wasserstand
+      wo: menue
+      text: Messwerte der Flusse.
+      angaben:
+        - id: heute
+          text: "Heute steht die Flusse in Flussdorf bei {standA}."
+        - id: gestern
+          text: "Gestern waren es {standB}."
+      links:
+        - zu: messstelle
+          text: So messen wir
+    - id: natur
+      titel: Naturschutz
+      wo: menue
+      text: Tiere und Pflanzen am Ufer.
+      angaben:
+        - id: biber
+          text: "Am Altarm leben derzeit {zahlA} Biber."
+        - id: enten
+          text: "Am Wehr brüten {zahlB} Entenpaare."
+      links:
+        - zu: biber
+          text: Biber gesehen?
+    - id: aktuelles
+      titel: Aktuelles
+      wo: menue
+      text: Neuigkeiten aus dem Amt.
+      angaben:
+        - id: putz
+          text: "Die Uferputzaktion ist am {tagA}."
+        - id: abend
+          text: "Der Infoabend zum Hochwasser ist am {tagB}."
+    - id: kontakt
+      titel: Kontakt
+      wo: menue
+      text: So erreichst du uns.
+      angaben:
+        - id: sprech
+          text: "Sprechstunde: {tagC} ab {uhrA} Uhr im Rathaus, Zimmer 4."
+    - id: messstelle
+      titel: Messstelle
+      wo: unter
+      text: Die Messlatte steht an der alten Brücke.
+      angaben:
+        - id: ort
+          text: Gemessen wird an der alten Brücke, jeden Morgen.
+    - id: biber
+      titel: Biber melden
+      wo: unter
+      text: Du hast einen Biber gesehen? Sag uns Bescheid.
+      angaben:
+        - id: melden
+          text: Melde Biber nur aus der Ferne und geh nicht näher heran.
+    - id: impressum
+      titel: Impressum
+      wo: fuss
+      text: Verantwortlich ist das Flussamt Flussdorf, Rathausplatz 1.
+      angaben:
+        - id: leitung
+          text: Amtsleiterin ist Ines Dorn, Gewässerfachfrau (ausgedacht).
+  auftraege:
+    - id: flussamt-wasser
+      art: menue
+      fragen:
+        - text: Wie hoch steht die Flusse heute?
+          angabe: wasser.heute
+          hinweis: Gefragt ist eine Zahl über das Wasser, und zwar die von heute.
+    - id: flussamt-biber
+      art: menue
+      fragen:
+        - text: Wie viele Biber leben am Altarm?
+          angabe: natur.biber
+          hinweis: Biber sind Tiere am Ufer. Zwei Zahlen stehen nah beieinander, lies genau.
+    - id: flussamt-messstelle
+      art: link
+      fragen:
+        - text: Wo wird der Wasserstand gemessen?
+          angabe: messstelle.ort
+          hinweis: Gemessen wird für die Werte auf der Seite über das Wasser. Folge dem Link dort.
+    - id: flussamt-leitung
+      art: suche
+      fragen:
+        - text: Wer leitet das Amt?
+          angabe: impressum.leitung
+          hinweis: Die verantwortliche Person steht meist ganz unten auf der Website.
+    - id: flussamt-zwei
+      art: zwei
+      fragen:
+        - text: Wann ist die Uferputzaktion?
+          angabe: aktuelles.putz
+          hinweis: Eine Aktion ist eine Neuigkeit, kein Messwert.
+        - text: Wann ist die Sprechstunde?
+          angabe: kontakt.sprech
+          hinweis: Wen man sprechen will, sucht man bei den Wegen zum Amt.
+
+- id: verleih
+  name: Paddelzwerg Bootsverleih
+  adresse: www.paddelzwerg.example
+  werte:
+    - id: preis
+      auswahl: ["6 Euro", "8 Euro", "9 Euro", "12 Euro"]
+    - id: zeit
+      auswahl: ["1 Stunde", "90 Minuten", "2 Stunden"]
+    - id: uhr
+      auswahl: ["17", "18", "19", "20"]
+  seiten:
+    - id: start
+      titel: Start
+      wo: menue
+      text: Boote, Spaß und Spritzer! Bei uns wird jeder zum Kapitän.
+    - id: boote
+      titel: Boote
+      wo: menue
+      text: Unsere Flotte.
+      angaben:
+        - id: tret
+          text: Das Tretboot trägt vier Personen.
+        - id: ente
+          text: Die Riesen-Ente trägt zwei Personen und sehr viel Aufmerksamkeit.
+    - id: preise
+      titel: Preise
+      wo: menue
+      text: Was das Mieten kostet.
+      angaben:
+        - id: tret
+          text: "Ein Tretboot kostet {preisA} für {zeitA}."
+        - id: kanu
+          text: "Ein Kanu kostet {preisB} für {zeitA}."
+      links:
+        - zu: gutschein
+          text: Gutschein für Klassen
+    - id: hilfe
+      titel: Hilfe
+      wo: menue
+      text: Antworten auf häufige Fragen.
+      angaben:
+        - id: rueckgabe
+          text: "Alle Boote müssen bis {uhrA} Uhr zurück sein."
+      links:
+        - zu: regeln
+          text: Regeln an Bord
+    - id: gutschein
+      titel: Gutschein
+      wo: unter
+      text: Nur heute! Nur jetzt! Nur für dich!
+      angaben:
+        - id: klasse
+          text: "Schulklassen bekommen am Dienstag jedes Boot für {preisC}."
+    - id: regeln
+      titel: Regeln
+      wo: unter
+      text: Sicher paddeln.
+      angaben:
+        - id: alter
+          text: Kinder unter 12 Jahren fahren nur mit einer erwachsenen Person.
+    - id: impressum
+      titel: Impressum
+      wo: fuss
+      text: Verantwortlich ist Rudi Wellmann, Bootsverleiher (ausgedacht), Steg 2.
+  auftraege:
+    - id: verleih-preis
+      art: menue
+      fragen:
+        - text: Wie viel kostet ein Tretboot?
+          angabe: preise.tret
+          hinweis: Auf zwei Seiten geht es um das Tretboot. Gefragt ist das Geld.
+    - id: verleih-rueck
+      art: menue
+      fragen:
+        - text: Bis wann müssen die Boote zurück sein?
+          angabe: hilfe.rueckgabe
+          hinweis: Das ist eine häufige Frage, keine Sache des Preises.
+    - id: verleih-gutschein
+      art: link
+      fragen:
+        - text: Was kostet ein Boot für Schulklassen am Dienstag?
+          angabe: gutschein.klasse
+          hinweis: Es geht um Geld. Folge dem Link auf der Seite, die Preise nennt.
+    - id: verleih-alter
+      art: suche
+      fragen:
+        - text: Wer darf nur mit einer erwachsenen Person fahren?
+          angabe: regeln.alter
+          hinweis: Such nach einem Wort wie „Kinder“.
+    - id: verleih-zwei
+      art: zwei
+      fragen:
+        - text: Wie viele Personen trägt das Tretboot?
+          angabe: boote.tret
+          hinweis: Gefragt ist eine Zahl über das Boot, nicht über den Preis.
+        - text: Bis wann müssen die Boote zurück sein?
+          angabe: hilfe.rueckgabe
+          hinweis: Das ist eine häufige Frage.
