@@ -1,0 +1,181 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Darf die Website ins Referat?
+description: "Vier Fragen an eine Website: Wer, Wann, Wozu, Belege. Daraus folgt dein Urteil."
+competencies: [hypertexte-lesen]
+scope: |
+  Die Seite zeigt, wie man eine Website mit Unterseiten prüft. Wer: Name mit Beruf unter „Über uns“, Verantwortliche
+  im Impressum. Wann: Datum, oft unter „Aktuelles“; ob es passt, hängt vom Thema ab. Wozu: informieren, unterhalten,
+  verkaufen oder überzeugen. Belege: Steht da, woher das Wissen kommt? Verlässlich nur, wenn alle vier gut sind. Nicht
+  verlässlich, wenn drei oder vier schlecht sind, oder niemand bekannt ist und Belege fehlen, oder verkauft wird und
+  Belege fehlen. Sonst mit Vorsicht.
+blocks:
+  - type: section
+    id: einstieg
+    title: Gefunden heißt nicht geprüft
+    blocks:
+      - type: single-choice
+        id: pruefen-einstieg
+        text: "Du suchst: Wie hoch steht die Flusse? Oben in der Suche steht eine Website mit großer Zahl. Was tust du zuerst?"
+        options:
+          - text: Ich schreibe die Zahl ab, denn die Website steht ganz oben.
+            correct: false
+            info: Die Reihenfolge der Treffer sagt nichts darüber, ob eine Angabe stimmt.
+          - text: Ich sehe nach, wer dahintersteht und woher die Zahl stammt.
+            correct: true
+            info: Erst danach weißt du, ob du der Zahl trauen kannst.
+          - text: Ich nehme die Zahl, wenn die Website bunt, neu und ordentlich aussieht.
+            correct: false
+            info: Ein schönes Aussehen kann jede Person ihrer Website geben.
+          - text: Ich nehme die Zahl, wenn sie mir ungefähr richtig vorkommt.
+            correct: false
+            info: Gerade wenn du etwas nicht weißt, kannst du das nicht einschätzen.
+        explanation: Eine Website ist erst dann brauchbar, wenn du sie geprüft hast.
+  - type: section
+    id: regel
+    title: Vier Fragen, verteilt auf die Unterseiten
+    blocks:
+      - type: text
+        text: |
+          Die Antworten stehen selten alle auf der Startseite. Öffne im **Menü** die Unterseiten und schau auch ganz
+          unten ins **Impressum**. Dort steht, wer für die Website verantwortlich ist.
+      - type: table
+        caption: Wo du nachsiehst
+        header: [Frage, Gut ist]
+        rows:
+          - ["**Wer?** („Über uns“, Impressum)", "ein Name mit Fachbezug: Beruf oder Aufgabe passen zum Thema"]
+          - ["**Wann?** („Aktuelles“)", "das Datum passt: Bei Zahlen, die sich ändern, muss es neu sein"]
+          - ["**Wozu?** (Text, Seitenrand)", "informieren, nicht verkaufen, unterhalten oder überzeugen"]
+          - ["**Belege?** („Woher wir das wissen“)", "eine genaue Quelle, nicht nur „Fachleute sagen“"]
+      - type: table
+        caption: Dein Urteil
+        header: [Urteil, Wann?]
+        rows:
+          - ["✓ verlässlich", "alle vier sind gut"]
+          - [
+              "✗ nicht verlässlich",
+              "drei oder vier sind schlecht; oder niemand bekannt und kein Beleg; oder verkauft und kein Beleg",
+            ]
+          - ["! mit Vorsicht", "alles andere. Such eine zweite, bessere Quelle."]
+  - type: section
+    id: pruefen
+    title: Prüfe die Website
+    blocks:
+      - type: text
+        text: |
+          Zuerst nur **Wer?** und **Wann?**. Wähle deine Antwort, tippe auf **Stelle zeigen** und dann auf die Stelle
+          in der Website. Die Unterseiten öffnest du oben in der Website.
+      - type: vue-component
+        id: website-wer-wann
+        component: QuellenCheck
+        props:
+          themen: { data: quellenthemen }
+          quellentypen: { data: quellentypen }
+          meldungen: { data: meldungen }
+          checkfragen: { data: checkfragen }
+          bisKapitel: 2
+          aktiv: "wer,wann"
+          typen: website
+        examples:
+          accepted:
+            - { seed: 1, answer: { wer: { wert: fach, stelle: autor }, wann: { wert: kein, stelle: datum } } }
+          rejected:
+            - { seed: 1, answer: { wer: { wert: ohne, stelle: autor }, wann: { wert: kein, stelle: datum } } }
+      - type: text
+        text: Jetzt alle vier Fragen und dein Urteil.
+      - type: vue-component
+        id: website-urteil
+        component: QuellenCheck
+        props:
+          themen: { data: quellenthemen }
+          quellentypen: { data: quellentypen }
+          meldungen: { data: meldungen }
+          checkfragen: { data: checkfragen }
+          bisKapitel: 2
+          aktiv: "wer,wann,wozu,belege"
+          typen: website
+          urteil: true
+        examples:
+          accepted:
+            - {
+                seed: 1,
+                answer:
+                  {
+                    wer: { wert: ohne, stelle: autor },
+                    wann: { wert: alt, stelle: datum },
+                    wozu: { wert: informieren, stelle: text },
+                    belege: { wert: vage, stelle: beleg },
+                    urteil: nicht,
+                  },
+              }
+          rejected:
+            - {
+                seed: 1,
+                answer:
+                  {
+                    wer: { wert: ohne, stelle: autor },
+                    wann: { wert: alt, stelle: datum },
+                    wozu: { wert: unterhalten, stelle: text },
+                    belege: { wert: vage, stelle: beleg },
+                    urteil: nicht,
+                  },
+              }
+      - type: text
+        text: "Jetzt kann eine einzige Antwort das Urteil ändern."
+      - type: vue-component
+        id: website-knapp
+        component: QuellenCheck
+        props:
+          themen: { data: quellenthemen }
+          quellentypen: { data: quellentypen }
+          meldungen: { data: meldungen }
+          checkfragen: { data: checkfragen }
+          bisKapitel: 2
+          aktiv: "wer,wann,wozu,belege"
+          typen: website
+          urteil: true
+          knapp: true
+        examples:
+          accepted:
+            - {
+                seed: 1,
+                answer:
+                  {
+                    wer: { wert: fach, stelle: autor },
+                    wann: { wert: passt, stelle: datum },
+                    wozu: { wert: verkaufen, stelle: rand },
+                    belege: { wert: keine, stelle: beleg },
+                    urteil: nicht,
+                  },
+              }
+          rejected:
+            - {
+                seed: 1,
+                answer:
+                  {
+                    wer: { wert: fach, stelle: autor },
+                    wann: { wert: passt, stelle: datum },
+                    wozu: { wert: informieren, stelle: rand },
+                    belege: { wert: keine, stelle: beleg },
+                    urteil: nicht,
+                  },
+              }
+  - type: section
+    id: uebung
+    title: Entscheide selbst
+    blocks:
+      - type: open-task
+        id: pruefen-begruenden
+        task: "Du findest die Website „Mein Biber ist der fleißigste!“. Unter „Über uns“ steht nur „Wir sind ein Team aus Flussdorf“, ein Datum gibt es nicht, und bei den Zahlen steht keine Quelle. Darf die Website ins Referat? Schreib zwei bis drei Sätze: Wie urteilst du, warum, und was tust du als Nächstes?"
+        points:
+          - {
+              text: "Urteil „nicht verlässlich“ mit Grund: niemand bekannt und kein Beleg.",
+              source: /websites/pruefen/#regel,
+            }
+          - {
+              text: "Du sagst, was du als Nächstes tust, zum Beispiel eine bessere Quelle suchen.",
+              source: /websites/pruefen/#regel,
+            }
+          - { text: "Ganze Sätze mit „weil“ oder „denn“.", kind: form }
+        solution: |
+          Nein, denn die Website ist nicht verlässlich: Niemand nennt seinen Namen, und es gibt keinen Beleg. Ich suche
+          die Zahl der Biber deshalb bei einer Stelle, die sie selbst zählt, zum Beispiel beim Flussamt.

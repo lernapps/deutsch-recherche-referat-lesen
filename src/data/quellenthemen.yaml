@@ -1,0 +1,67 @@
+# Erfundene Quellen zum Projekttag „Leben am Fluss“. Alles ausgedacht; Adressen enden auf .example.
+- id: biber
+  frage: Wie viele Biber leben an der Flusse in Flussdorf?
+  zeitkritisch: true
+  adresse: uferwissen.example/biber
+  titelInfo: Biber an der Flusse
+  titelSpass: Nagen, bauen, Pause machen
+  titelVerkauf: Der Biber-Kuschelpantoffel
+  titelMeinung: Jeder muss den Biber lieben!
+  info: "An der Flusse leben rund um Flussdorf zwölf Biber in vier Familien."
+  spass: "Zwölf Biber, vier Familien und kein einziger Zahnarzttermin. Das nennt man Glück."
+  meinung: "Ich finde, zwölf Biber sind viel zu wenig. Alle müssen jetzt Biberburgen bauen helfen!"
+  werbung: "Kuschel wie ein Biber! Die Pantoffeln mit Zähnchen jetzt für 14,90 €."
+  beleg: "Quelle: Biberzählung des Flussamts Flussdorf"
+  vage: "Fachleute sagen das."
+  fachName: Ines Dorn
+  fachName2: Paul Weide
+  fachRolle: Gewässerfachleute beim Flussamt
+  ohneName: Rolf Brink
+  ohneName2: Tanja Krug
+  ohneRolle: führt einen Modellbahnladen
+  fachGrund: "Wer beim Flussamt arbeitet, kennt die Tiere am Ufer."
+  ohneGrund: "Ein Modellbahnladen hat mit Bibern nichts zu tun."
+- id: wasser
+  frage: Wie hoch steht die Flusse in Flussdorf im Durchschnitt?
+  zeitkritisch: true
+  adresse: flusswerte.example/pegel
+  titelInfo: Der Wasserstand der Flusse
+  titelSpass: Nass bleibt nass
+  titelVerkauf: Gummistiefel für alle Wasserstände
+  titelMeinung: Die Flusse braucht mehr Platz!
+  info: "An der alten Brücke steht die Flusse im Jahresschnitt bei 120 Zentimetern."
+  spass: "Die Flusse ist 120 Zentimeter tief, sagt die Messlatte. Die Enten finden das auch."
+  meinung: "Ich meine, 120 Zentimeter reichen nicht. Jeder muss einsehen, dass der Fluss mehr Platz braucht."
+  werbung: "Nasse Füße? Gummistiefel Flutfest nur 19,90 €."
+  beleg: "Quelle: Messbuch der Messstelle an der alten Brücke"
+  vage: "Fachleute sagen das."
+  fachName: Ines Dorn
+  fachName2: Paul Weide
+  fachRolle: Gewässerfachleute beim Flussamt
+  ohneName: Sina Kley
+  ohneName2: Ole Harms
+  ohneRolle: sammelt Briefmarken
+  fachGrund: "Das Flussamt misst den Wasserstand selbst."
+  ohneGrund: "Briefmarkensammeln hat mit dem Wasserstand nichts zu tun."
+- id: bruecke
+  frage: Wann wurde die alte Brücke in Flussdorf gebaut?
+  zeitkritisch: false
+  adresse: flussdorf-geschichte.example/bruecke
+  titelInfo: Die alte Brücke
+  titelSpass: Die Brücke, die nicht wackelt
+  titelVerkauf: Brücken-Poster für dein Zimmer
+  titelMeinung: Die Brücke ist das Schönste von ganz Flussdorf!
+  info: "Die alte Brücke wurde im Jahr 1872 gebaut und steht auf drei Bögen."
+  spass: "Seit 1872 steht sie da und hat noch kein einziges Mal gehustet."
+  meinung: "Ich finde, seit 1872 gibt es nichts Schöneres. Alle sollten sie bewundern!"
+  werbung: "Die alte Brücke an deiner Wand! Poster nur 7,50 €."
+  beleg: "Quelle: Stadtarchiv Flussdorf, Bauakte 1872"
+  vage: "Fachleute sagen das."
+  fachName: Dr. Jule Brandt
+  fachName2: Dr. Erik Sommer
+  fachRolle: leiten das Stadtarchiv Flussdorf
+  ohneName: Mo Fischer
+  ohneName2: Ben Stolz
+  ohneRolle: hat ein Brücken-Hobby
+  fachGrund: "Wer das Archiv leitet, hat die alten Bauakten."
+  ohneGrund: "Ein Hobby allein zeigt nicht, woher das Wissen kommt."

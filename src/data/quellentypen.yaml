@@ -1,0 +1,17 @@
+# Quellentypen (K-11). `website` mit Unterseiten ist neu für E24.
+- id: website
+  name: Website
+  adresse: true
+  datumWort: "Stand:"
+  impressumWort: "Verantwortlich:"
+  anschrift: "Uferweg 4, Flussdorf"
+  autorLeer: "Wir sind ein Team aus Flussdorf."
+  fussLeer: "Datenschutz · Kontaktformular"
+  stellen:
+    - { rolle: kopf, name: Überschrift, seite: Start }
+    - { rolle: text, name: Text, seite: Start }
+    - { rolle: rand, name: Seitenrand, seite: Start }
+    - { rolle: autor, name: "Wer wir sind", seite: Über uns }
+    - { rolle: beleg, name: "Woher wir das wissen", seite: Über uns }
+    - { rolle: datum, name: Datumszeile, seite: Aktuelles }
+    - { rolle: fuss, name: Impressum, seite: Impressum }

@@ -4,7 +4,7 @@
 archetype: explainer
 phase: code
 prePushFailures: 0
-failedChecks: {}
+failedChecks: { checks-pass: 1 }
 ---
 
 # Plan: deutsch-recherche-referat-lesen, first version
@@ -227,7 +227,7 @@ page, which a link. -->
 - [x] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
       and wait. A change: change the pattern first.
       Creator: Ja, die übrigen Seiten folgen diesem Muster. In späteren Runden findet man die Antwort nur über den gelehrten Weg (Impressum oder Unterseite, die Suche liefert einen irreführenden Treffer); die Rückmeldung nennt den kürzesten Weg. (Orchestrator, 2026-12-24)
-- [ ] Kapitel 1: Wiederholung Lesetechniken und Seite pruefen (QuellenCheck mit Unterseiten)
+- [x] Kapitel 1: Wiederholung Lesetechniken und Seite pruefen (QuellenCheck mit Unterseiten)
 - [ ] Kapitel 2: Wiederholung, zwischen-den-zeilen und vergleichen
 - [ ] Kapitel 3: InfografikLeser, Wiederholung, ablesen und aussage
 - [ ] Kapitel 4: Mindmap, mindmap und skizze
