@@ -12,13 +12,15 @@ blocks:
     text: |
       Kannst du das schon? Ich kann sagen, wozu ich ein Medium nutze.
   - type: table
-    caption: Vier Zwecke
+    caption: Wozu man ein Medium nutzt
     header: [Zweck, Beispiel]
     rows:
       - [informieren, "Nachsehen, wann das Uferfest ist"]
       - [unterhalten, "Ein lustiges Video ansehen"]
       - [Kontakt halten, "Mit der Klasse schreiben"]
       - [zeigen, "Ein Bild der eigenen Zeichnung teilen"]
+      - [verkaufen, "Das alte Fahrrad anbieten"]
+      - [überzeugen, "Für den Uferputz werben"]
   - type: self-test
     question: Du schickst deiner Klasse ein Bild deiner neuen Zeichnung. Wozu nutzt du das Medium?
     options:

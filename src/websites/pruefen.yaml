@@ -34,6 +34,9 @@ blocks:
     id: regel
     title: Vier Fragen, verteilt auf die Unterseiten
     blocks:
+      - type: definition
+        term: Quelle
+        explanation: "Die Stelle, von der eine Angabe stammt, zum Beispiel eine Person, ein Buch oder eine Website."
       - type: text
         text: |
           Die Antworten stehen selten alle auf der Startseite. Öffne im **Menü** die Unterseiten und schau auch ganz

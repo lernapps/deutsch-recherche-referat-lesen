@@ -1,6 +1,6 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: Deinen Beitrag prüfen
-description: "Der Quellen-Check dreht sich um: Du bist selbst die Quelle."
+description: "Die vier Fragen an eine Quelle drehen sich um: Du bist selbst die Quelle."
 competencies: [privatsphaere-im-netz]
 scope: |
   Vier Fragen an den eigenen Beitrag: Wer sieht ihn? Wie lange bleibt er? Wozu teile ich ihn? Wen zeigt oder nennt er
@@ -13,7 +13,7 @@ blocks:
     blocks:
       - type: single-choice
         id: be-einstieg
-        text: "Ein Beitrag: „Kommt vorbei, ich wohne in der Ahornstraße 7“, sichtbar für alle. Was tust du?"
+        text: "Ein Beitrag: „Kommt vorbei, ich wohne in der Birkenweg 3“, sichtbar für alle. Was tust du?"
         options:
           - text: Ich teile ihn, denn meine Freunde sollen mich finden.
             correct: false

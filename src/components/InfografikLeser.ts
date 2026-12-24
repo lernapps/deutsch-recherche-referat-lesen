@@ -137,7 +137,10 @@ export function generate(seed: number, props: Props): Task {
     frage = fuellen(t.frageWert, { jahr: j1, dinge: thema.dinge });
     richtig = String(wert(werte, j1));
   } else if (kind === "meiste" || kind === "wenigste") {
-    frage = fuellen(kind === "meiste" ? t.frageMeiste : t.frageWenigste, { dinge: thema.dinge });
+    frage = fuellen(kind === "meiste" ? t.frageMeiste : t.frageWenigste, {
+      dinge: thema.dinge,
+      derDinge: thema.derDinge,
+    });
     richtig = String(kind === "meiste" ? meiste : wenigste);
     optionen = jahrOptionen;
   } else if (kind === "halb") {

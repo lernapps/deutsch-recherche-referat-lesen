@@ -62,8 +62,6 @@ blocks:
             right: Hauptteil
           - left: "„Merkt euch: Biber brauchen im Frühling Ruhe.“"
             right: Schluss
-          - left: "„Meine Angaben stammen aus der Zählung des Flussamts.“"
-            right: Quellen am Ende
         explanation: Jeder Teil hat eine eigene Aufgabe für das Publikum.
       - type: multiple-choice
         id: gl-fehler

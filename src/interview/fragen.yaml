@@ -32,6 +32,9 @@ blocks:
     id: regel
     title: Offen, geschlossen und die Reihenfolge
     blocks:
+      - type: definition
+        term: Offene Frage
+        explanation: "Eine Frage, auf die man nicht nur mit Ja, Nein oder einem Wort antworten kann."
       - type: table
         caption: Zwei Arten
         header: [Art, Erkennungsprobe]

@@ -12,7 +12,7 @@ blocks:
     blocks:
       - type: text
         text: |
-          Zum Zusammenfassen brauchst du die [Kernaussagen](/tiefer-lesen/das-brauchst-du/). Hier ordnest du sie.
+          Beim Zusammenfassen hast du [Kernaussagen](/tiefer-lesen/das-brauchst-du/) gefunden. Hier ordnest du Stichwörter, mit ausgedachten Tieren wie dem Wolkenhasen.
       - type: single-choice
         id: mm-ober
         text: "Du sollst „Löwenzahn“, „Nahrung“ und „Wolkenhase“ ordnen. Was ist der Oberbegriff von Löwenzahn?"
@@ -34,6 +34,9 @@ blocks:
     id: regel
     title: Drei Ebenen
     blocks:
+      - type: definition
+        term: Oberbegriff
+        explanation: Ein Wort, das mehrere andere zusammenfasst, so wie „Nahrung“ für Gras und Löwenzahn.
       - type: table
         caption: Von innen nach außen
         header: [Ebene, "Beispiel: Biber"]

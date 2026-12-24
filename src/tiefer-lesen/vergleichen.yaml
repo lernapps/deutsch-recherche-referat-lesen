@@ -11,7 +11,7 @@ blocks:
     title: Ein Fluss, zwei Texte
     blocks:
       - type: text
-        text: "**Text A** steht in einem Lexikon."
+        text: "Du darfst markieren, musst aber nicht: „Gemeinsam“ für das, was beide Texte sagen, „Nur hier“ für den Rest.\n\n**Text A** steht in einem Lexikon."
       - type: vue-component
         id: lexikon-lesen
         component: TextReader

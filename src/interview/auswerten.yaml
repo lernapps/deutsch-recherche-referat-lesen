@@ -31,8 +31,17 @@ blocks:
         explanation: Ein Zitat ist genau, steht in Anführungszeichen und nennt die Person.
   - type: section
     id: regel
-    title: Die Person als Quelle
+    title: Zitat und Quelle
     blocks:
+      - type: definition
+        term: Zitat
+        explanation: "Die genauen Wörter einer Person, in Anführungszeichen und mit ihrem Namen."
+      - type: table
+        caption: Zwei Arten, etwas weiterzugeben
+        header: [Art, So geht es]
+        rows:
+          - ["wörtlich", "Genau die Wörter der Person, in Anführungszeichen, mit Namen"]
+          - ["sinngemäß", "In deinen Worten, ohne Anführungszeichen, mit Namen, zum Beispiel mit „laut …“"]
       - type: table
         caption: Zwei Fragen an die Person
         header: [Frage, Worauf du achtest]

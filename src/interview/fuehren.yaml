@@ -12,7 +12,7 @@ blocks:
     blocks:
       - type: single-choice
         id: fu-einstieg
-        text: "Frau Dorn sagt: „Die Biber haben es hier nicht leicht.“ Was tust du?"
+        text: "Du interviewst Frau Dorn, die Leiterin des Flussamts. Sie sagt: „Die Biber haben es hier nicht leicht.“ Was tust du?"
         options:
           - text: "Du gehst sofort zur nächsten Frage auf deiner Liste."
             correct: false
@@ -67,7 +67,7 @@ blocks:
         explanation: Suggestivfragen liefern nur ein Echo der eigenen Meinung.
       - type: single-choice
         id: fu-woher
-        text: "Herr Brink sagt: „Die Biber fressen alle Fische.“ Du willst das für dein Referat prüfen. Was fragst du?"
+        text: "Herr Brink, ein Angler, sagt: „Die Biber fressen alle Fische.“ Du willst das für dein Referat prüfen. Was fragst du?"
         options:
           - text: "Warum sind Biber so gefräßig?"
             correct: false

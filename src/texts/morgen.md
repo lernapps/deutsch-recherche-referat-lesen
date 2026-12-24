@@ -6,7 +6,7 @@ source: Ausgedachter Text, für diese App geschrieben
 licence: CC-BY-4.0
 ---
 
-Als Herr Weide um sieben Uhr ans Ufer kommt, zieht er seine Gummistiefel an.
+Als Herr Weide vom Flussamt um sieben Uhr ans Ufer kommt, zieht er seine Gummistiefel an.
 Der Weg zur alten Brücke ist aufgeweicht, und an den Halmen hängen Tropfen.
 Die Flusse, gestern noch klar, ist heute braun und führt ganze Äste mit.
 Herr Weide liest die Messlatte am Brückenpfeiler ab, wartet kurz und liest sie noch einmal ab.

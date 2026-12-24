@@ -74,7 +74,7 @@ blocks:
               share: 0.5
               passages:
                 - "liest die Messlatte am Brückenpfeiler ab, wartet kurz und liest sie noch einmal ab"
-            - task: "Markiere die Stelle, die andeutet, dass die Hütte heute nicht geöffnet ist."
+            - task: "Markiere die Stelle, die an der Hütte selbst andeutet, dass sie heute nicht geöffnet ist."
               category: Andeutung
               share: 0.5
               passages:
