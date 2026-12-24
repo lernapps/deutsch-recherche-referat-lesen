@@ -49,17 +49,24 @@ Einleitung, Hauptteil und Schluss mit ihrer Aufgabe für das Publikum.
 
 ### Drei Teile, drei Aufgaben
 
+- **Gliederung**: Der Plan eines Referats: was in Einleitung, Hauptteil und Schluss in welcher Reihenfolge kommt.
+
 Was das Publikum in jedem Teil braucht:
 - Teil | Das Publikum soll
 - Einleitung | neugierig werden und das Thema kennen
-- Hauptteil | etwas erfahren, Punkt für Punkt
-- Schluss | sich etwas merken; wissen, woher es stammt
+- Hauptteil | etwas erfahren, zwei bis vier Punkte nacheinander
+- Schluss | sich das Wichtigste merken, einen Ausblick hören, die Quellen erfahren
+
+**Beispiel: Guter und schwacher Schluss**
+
+Gut: „Biberdämme stauen das Wasser, ein Rohr kann helfen. Nächstes Jahr wird wieder gezählt. Quelle: Flussamt.“
+Schwach: „Übrigens wiegen Biber viel. Das war’s.“ Neues statt Zusammenfassung, keine Quelle.
 
 ### Gliedere
 
-- Aufgabe `gl-ordnen` (unten)
-
 - Aufgabe `gl-teile` (unten)
+
+- Aufgabe `gl-ordnen` (unten)
 
 - Aufgabe `gl-fehler` (unten)
 
@@ -78,14 +85,6 @@ Was das Publikum in jedem Teil braucht:
 - Erklärung: Die Einleitung soll Neugier wecken und das Thema nennen.
 - Link: [../?via=tutor#gl-einstieg](../?via=tutor#gl-einstieg)
 
-### Aufgabe gl-ordnen
-
-- Aufgabe: Referat „Biber in Flussdorf“: Die fünf Sätze sind durcheinander. Ordne sie so, dass jeder an den vorigen anschließt.
-- Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
-- Lösung: 1. Wisst ihr, wer nachts an unserem Ufer Bäume fällt?, 2. Biber fällen Bäume und bauen damit Dämme., 3. Hinter so einem Damm steigt das Wasser und läuft über den Uferweg., 4. Ein Rohr im Damm kann den Wasserstand niedrig halten, ohne die Biber zu vertreiben., 5. Merkt euch: Zwölf Biber leben hier. Das weiß ich vom Flussamt und aus dem Lexikon.
-- Erklärung: Neugier wecken, dann erst die Ursache, die Folge und die Lösung, zum Schluss Zusammenfassung mit Quellen.
-- Link: [../?via=tutor#gl-ordnen](../?via=tutor#gl-ordnen)
-
 ### Aufgabe gl-teile
 
 - Aufgabe: In welchen Teil gehört der Satz?
@@ -93,6 +92,14 @@ Was das Publikum in jedem Teil braucht:
 - Lösung: „Habt ihr schon einmal einen Biber gesehen?“ – Einleitung; „Ein Biber frisst im Winter vor allem Rinde.“ – Hauptteil; „Merkt euch: Biber brauchen im Frühling Ruhe.“ – Schluss
 - Erklärung: Jeder Teil hat eine eigene Aufgabe für das Publikum.
 - Link: [../?via=tutor#gl-teile](../?via=tutor#gl-teile)
+
+### Aufgabe gl-ordnen
+
+- Aufgabe: Referat „Biber in Flussdorf“: Die fünf Sätze sind durcheinander. Ordne sie so, dass jeder an den vorigen anschließt.
+- Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
+- Lösung: 1. Wisst ihr, wer nachts an unserem Ufer Bäume fällt?, 2. Biber fällen Bäume und bauen damit Dämme., 3. Hinter so einem Damm steigt das Wasser und läuft über den Uferweg., 4. Ein Rohr im Damm kann den Wasserstand niedrig halten, ohne die Biber zu vertreiben., 5. Merkt euch: Biberdämme stauen Wasser, und ein Rohr kann helfen. Das weiß ich vom Flussamt und aus dem Lexikon.
+- Erklärung: Neugier wecken, dann erst die Ursache, die Folge und die Lösung, zum Schluss Zusammenfassung mit Quellen.
+- Link: [../?via=tutor#gl-ordnen](../?via=tutor#gl-ordnen)
 
 ### Aufgabe gl-fehler
 
@@ -111,7 +118,7 @@ Was das Publikum in jedem Teil braucht:
 ### Aufgabe gl-eigene
 
 - Aufgabe: Schreib zu „Die Flusse in Flussdorf“ eine Gliederung in Stichwörtern: Einleitung mit einer Neugierfrage, drei Punkte im Hauptteil, Schluss mit Quellen.
-- Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
+- Antwortformat: in eigenen Worten eintippen
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
   - P1 (Inhalt) Drei Teile: Einleitung, Hauptteil, Schluss. Quelle: [/referat/gliedern/#regel](../../../referat/gliedern/#regel)
   - P2 (Inhalt) Zwei bis vier Punkte, die alle zum Thema gehören. Quelle: [/referat/gliedern/#regel](../../../referat/gliedern/#regel)

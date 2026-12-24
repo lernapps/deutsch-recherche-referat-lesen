@@ -92,4 +92,4 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 - A1: Aufgabe zz-markieren der Seite „Zwischen den Zeilen lesen“
 - A2: Aufgabe zz-weide der Seite „Zwischen den Zeilen lesen“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
-- A3: Aufgabe vg-quellen der Seite „Zwei Texte vergleichen“
+- A3: Aufgabe vg-sortieren der Seite „Zwei Texte vergleichen“

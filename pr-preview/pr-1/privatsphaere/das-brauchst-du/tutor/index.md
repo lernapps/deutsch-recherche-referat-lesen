@@ -54,8 +54,8 @@ Wozu man ein Medium nutzt:
 - verkaufen | Das alte Fahrrad anbieten
 - überzeugen | Für den Uferputz werben
 
-Kurztest: Du schickst deiner Klasse ein Bild deiner neuen Zeichnung. Wozu nutzt du das Medium?
-- Um etwas zu zeigen. ✓: Du willst, dass andere dein Werk sehen.
+Kurztest: Du stellst einen Text ins Netz: „Warum wir am Ufer keinen Müll liegen lassen sollten.“ Wozu nutzt du das Medium?
+- Um andere zu überzeugen. ✓: Du willst, dass sie etwas tun oder lassen.
 - Um dich zu informieren.: Du gibst etwas, du suchst nichts.
 - Um etwas zu verkaufen.: Du bietest nichts an.
-- Um dich nur zu unterhalten.: Unterhaltung ist hier nicht dein Hauptziel.
+- Um Kontakt zu halten.: Es geht nicht um ein Gespräch mit Bekannten.

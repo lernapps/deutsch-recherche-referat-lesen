@@ -181,7 +181,7 @@ Selbst Erlebtes darfst du berichten. Sagt jemand etwas über alle Biber, prüf e
 ### Aufgabe aw-zitat
 
 - Aufgabe: Aus dem Gespräch: „Biber sind fleißig, aber scheu. Ich habe sie oft erst in der Dämmerung gesehen“, sagte Herr Weide. Schreib zwei Sätze für dein Referat: einen mit wörtlichem Zitat und einen sinngemäß.
-- Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
+- Antwortformat: in eigenen Worten eintippen
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
   - P1 (Inhalt) Das wörtliche Zitat ist genau und steht in Anführungszeichen. Quelle: [/interview/auswerten/#einstieg](../../../interview/auswerten/#einstieg)
   - P2 (Inhalt) Die sinngemäße Wiedergabe hat keine Anführungszeichen und bleibt bei dem, was er gesagt hat. Quelle: [/interview/auswerten/#regel](../../../interview/auswerten/#regel)

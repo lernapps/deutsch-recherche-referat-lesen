@@ -49,6 +49,8 @@ Stichwortkarten schreiben und das Referat mit Uhr üben.
 
 ### So übst du
 
+- **Stichwortkarte**: Eine kleine Karte mit wenigen groß geschriebenen Wörtern und Zahlen als Gedächtnisstütze.
+
 Frei sprechen:
 - Du übst | Probe
 - Stichwortkarte | Wenige Wörter und Zahlen, groß geschrieben, keine ganzen Sätze.
@@ -72,13 +74,13 @@ Interaktiv: Die Vortragsuhr braucht JavaScript. Nimm stattdessen eine Uhr und pr
 
 ### Aufgabe vt-karte
 
-- Aufgabe: Welche Karte kannst du beim Sprechen mit einem Blick lesen?
+- Aufgabe: Welche Karte hilft dir beim Sprechen am meisten?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Biber – 12 Tiere – 4 Familien – Flussamt März – Wenige Wörter, die dich erinnern.
+  - ✗ Biber – Tiere – Fluss – Wasser – Ufer – Natur – Lauter allgemeine Wörter, die Angaben fehlen.
   - ✗ An der Flusse leben rund um Flussdorf zwölf Biber in vier Familien, sagt das Flussamt. – Ein ganzer Satz verführt zum Ablesen.
-  - ✗ Biber und Fluss und alles andere, was ich noch weiß – Das sagt dir nicht, was du sagen wolltest.
-  - ✗ Seite 1, 2, 3, 4, 5 – Zahlen ohne Inhalt helfen nicht.
+  - ✓ Biber – 12 Tiere – 4 Familien – Flussamt März – Wenige Wörter mit den Zahlen, die man vergisst.
+  - ✗ Erst die Zahlen nennen, dann die Familien erklären – Das sagt, wie, aber nicht was.
 - Lösung: Biber – 12 Tiere – 4 Familien – Flussamt März
 - Erklärung: Die Karte erinnert, sie ersetzt das Sprechen nicht.
 - Link: [../?via=tutor#vt-karte](../?via=tutor#vt-karte)
@@ -113,7 +115,7 @@ Interaktiv: Die Vortragsuhr braucht JavaScript. Nimm stattdessen eine Uhr und pr
 ### Aufgabe vt-probe
 
 - Aufgabe: Schreib Stichwortkarten zu diesem Absatz und halte dann ein kurzes Referat laut: „Die Flusse ist 48 Kilometer lang. An der alten Brücke ist sie im Schnitt 120 Zentimeter tief. Im Frühling steigt der Wasserstand. Biber leben am Ufer und stehen unter Schutz.“
-- Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
+- Antwortformat: in eigenen Worten eintippen
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
   - P1 (Inhalt) Nur Stichwörter auf der Karte, keine ganzen Sätze. Quelle: [/referat/vortragen/#regel](../../../referat/vortragen/#regel)
   - P2 (Inhalt) Alle wichtigen Zahlen und Namen stehen richtig darauf. Quelle: [/referat/vortragen/#regel](../../../referat/vortragen/#regel)

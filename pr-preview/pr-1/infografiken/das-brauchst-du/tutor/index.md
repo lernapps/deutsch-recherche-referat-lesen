@@ -51,8 +51,8 @@ Ein Diagramm in drei Schritten:
 - Achsen | Was steht unten, was zählt die Höhe?
 - Werte | Wie hoch ist jede Säule? Lies am linken Rand ab.
 
-Kurztest: In einem Diagramm heißt es unten „Jahr“, links „Anzahl“. Die Säule bei 2024 reicht bis 12. Was bedeutet das?
-- Im Jahr 2024 waren es 12 der Dinge, die der Titel nennt. ✓: Unten steht das Jahr, die Höhe zählt die Dinge.
-- Die Säule ist zum Zwölften des Monats gemessen worden.: Die Höhe zählt eine Anzahl, keinen Tag.
-- 2024 ist es zwölf Jahre her, dass gezählt wurde.: Die Höhe zählt nicht Jahre, sondern die Anzahl.
-- Zwölf Säulen stehen für das Jahr 2024.: Eine Säule steht für ein Jahr. Ihre Höhe ist die Anzahl.
+Kurztest: Ein Säulendiagramm zählt Kanus: 2024 reicht die Säule bis 12, 2025 bis 18. Welche Aussage stimmt?
+- 2025 waren es 6 Kanus mehr als im Jahr davor. ✓: 18 minus 12 ergibt 6.
+- 2025 waren es anderthalb Mal so viele Säulen.: Gezählt werden Kanus, nicht Säulen.
+- 2025 waren es 18 Kanus mehr als im Jahr davor.: 18 ist die ganze Höhe, nicht der Zuwachs.
+- In beiden Jahren zusammen waren es 18 Kanus.: Zusammen wären es 30.

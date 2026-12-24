@@ -99,7 +99,7 @@ Schluss: Es ist kalt. Beleg: Reißverschluss und Atemwolken. Zu weit wäre: „L
   - F2: Es ist eine Stelle markiert, die nicht zum Auftrag gehört, oder eine Markierung ist viel zu lang.
 - Link zu Nummer n: `../?zz-markieren=n&via=tutor#zz-markieren`
 - Aufgaben nach Nummer, mit Lösung:
-  - Nr. 1: Markiere die Stelle, die andeutet, dass Herr Weide beim Ablesen stutzt. Als Herr Weide vom Flussamt um sieben Uhr ans Ufer kommt, zieht er seine Gummistiefel an. Der Weg zur alten Brücke ist aufgeweicht, und an den Halmen hängen Tropfen. Die Flusse, gestern noch klar, ist heute braun und führt ganze Äste mit. Herr Weide liest die Messlatte am Brückenpfeiler ab, wartet kurz und liest sie noch einmal ab. Dann holt er sein Telefon heraus und ruft im Flussamt an. Am Steg des Bootsverleihs hängen die Kanus an dicken Ketten. Das Schild an der Hütte ist auf die Rückseite gedreht. Unterhalb der Brücke liegt ein junger Baum quer im Wasser. Sein Stumpf läuft spitz zu, und ringsum liegen helle Späne. Herr Weide kniet sich hin, lächelt und macht ein Foto. → Lösung: - Z. 4: „liest die Messlatte am Brückenpfeiler ab, wartet kurz und liest sie noch einmal ab.“
+  - Nr. 1: Markiere die Stelle, die andeutet, dass Herr Weide beim Ablesen stutzt. Als Herr Weide vom Flussamt um sieben Uhr ans Ufer kommt, zieht er seine Gummistiefel an. Der Weg zur alten Brücke ist aufgeweicht, und an den Halmen hängen Tropfen. Die Flusse, gestern noch klar, ist heute braun und führt ganze Äste mit. Herr Weide liest die Messlatte am Brückenpfeiler ab, wartet kurz und liest sie noch einmal ab. Dann holt er sein Telefon heraus und ruft im Flussamt an. Am Steg des Bootsverleihs hängen die Kanus an dicken Ketten. Das Schild an der Hütte ist auf die Rückseite gedreht. Unterhalb der Brücke liegt ein junger Baum quer im Wasser. Sein Stumpf läuft spitz zu, und ringsum liegen helle Späne. Herr Weide kniet sich hin, lächelt und macht ein Foto. → Lösung: - Z. 4: „wartet kurz und liest sie noch einmal ab.“
   - Nr. 2: Markiere die Stelle, die an der Hütte selbst andeutet, dass sie heute nicht geöffnet ist. Als Herr Weide vom Flussamt um sieben Uhr ans Ufer kommt, zieht er seine Gummistiefel an. Der Weg zur alten Brücke ist aufgeweicht, und an den Halmen hängen Tropfen. Die Flusse, gestern noch klar, ist heute braun und führt ganze Äste mit. Herr Weide liest die Messlatte am Brückenpfeiler ab, wartet kurz und liest sie noch einmal ab. Dann holt er sein Telefon heraus und ruft im Flussamt an. Am Steg des Bootsverleihs hängen die Kanus an dicken Ketten. Das Schild an der Hütte ist auf die Rückseite gedreht. Unterhalb der Brücke liegt ein junger Baum quer im Wasser. Sein Stumpf läuft spitz zu, und ringsum liegen helle Späne. Herr Weide kniet sich hin, lächelt und macht ein Foto. → Lösung: - Z. 7: „Das Schild an der Hütte ist auf die Rückseite gedreht.“
   - Nr. 3: Markiere die Stelle, die andeutet, dass hier ein Biber am Werk war. Als Herr Weide vom Flussamt um sieben Uhr ans Ufer kommt, zieht er seine Gummistiefel an. Der Weg zur alten Brücke ist aufgeweicht, und an den Halmen hängen Tropfen. Die Flusse, gestern noch klar, ist heute braun und führt ganze Äste mit. Herr Weide liest die Messlatte am Brückenpfeiler ab, wartet kurz und liest sie noch einmal ab. Dann holt er sein Telefon heraus und ruft im Flussamt an. Am Steg des Bootsverleihs hängen die Kanus an dicken Ketten. Das Schild an der Hütte ist auf die Rückseite gedreht. Unterhalb der Brücke liegt ein junger Baum quer im Wasser. Sein Stumpf läuft spitz zu, und ringsum liegen helle Späne. Herr Weide kniet sich hin, lächelt und macht ein Foto. → Lösung: - Z. 9: „Sein Stumpf läuft spitz zu, und ringsum liegen helle Späne.“
 
@@ -124,7 +124,7 @@ Schluss: Es ist kalt. Beleg: Reißverschluss und Atemwolken. Zu weit wäre: „L
   - ✗ Herr Weide weiß schon, dass die Stadt überflutet wird. – Zu weit. Von der Stadt und einer Flut steht da nichts.
   - ✓ Herr Weide hält den Wasserstand für beachtenswert. – Er prüft doppelt und meldet weiter. Mehr zeigen die Stellen nicht.
   - ✗ Die Messlatte ist kaputt und zeigt falsche Werte an. – Zu weit. Zweimal ablesen kann auch Sorgfalt sein.
-  - ✗ Herr Weide arbeitet schon seit vielen Jahren beim Amt. – Zu weit. Er ruft dort an, mehr sagt der Text nicht.
+  - ✗ Herr Weide findet das Wasser heute braun und voller Äste. – Zu wenig. Das steht schon im Text, ein Schluss sagt mehr.
 - Lösung: Herr Weide hält den Wasserstand für beachtenswert.
 - Erklärung: Prüfe bei jedem Schluss, ob er über die Stellen hinausgeht.
 - Link: [../?via=tutor#zz-weide](../?via=tutor#zz-weide)
@@ -134,10 +134,10 @@ Schluss: Es ist kalt. Beleg: Reißverschluss und Atemwolken. Zu weit wäre: „L
 - Aufgabe: Herr Weide lächelt und macht ein Foto. Welches eigene Wissen erklärt das am besten?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Wer jeden Tag draußen arbeitet, lächelt dabei meistens sehr viel. – Das hilft nicht zu erklären, warum er gerade hier lächelt.
+  - ✗ Wer draußen arbeitet, fotografiert oft, was am Ufer beschädigt ist. – Dazu passt das Lächeln nicht.
   - ✓ Biber sind selten zu sehen, und ihre Spuren freuen Menschen. – So verbindest du die Späne mit seiner Freude.
-  - ✗ Fotos vom Ufer braucht man immer für die Zeitung. – Von einer Zeitung steht nichts im Text, und dein Satz passt nicht immer.
-  - ✗ Umgestürzte Bäume sind für jeden Fluss ein großes Glück. – Das stimmt so nicht. Die Freude passt zu dem, was den Baum gefällt hat.
+  - ✗ Nach Regen sehen Ufer und Wasser auf Fotos besonders schön aus. – Er kniet sich zum Baumstumpf, nicht zum Wasser.
+  - ✗ Ein umgestürzter Baum muss gemeldet werden, am besten mit Bild. – Auch das erklärt nicht, warum er sich freut.
 - Lösung: Biber sind selten zu sehen, und ihre Spuren freuen Menschen.
 - Erklärung: Ein Schluss entsteht aus Textstellen und eigenem Wissen.
 - Link: [../?via=tutor#zz-wissen](../?via=tutor#zz-wissen)
@@ -145,7 +145,7 @@ Schluss: Es ist kalt. Beleg: Reißverschluss und Atemwolken. Zu weit wäre: „L
 ### Aufgabe zz-begruenden
 
 - Aufgabe: Warum kann heute am Steg niemand ein Kanu leihen? Schreib zwei Sätze: deinen Schluss und die Stellen, die ihn stützen.
-- Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
+- Antwortformat: in eigenen Worten eintippen
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
   - P1 (Inhalt) Schluss: Der Verleih ist geschlossen, wohl wegen des hohen Wassers. Quelle: [/tiefer-lesen/zwischen-den-zeilen/#regel](../../../tiefer-lesen/zwischen-den-zeilen/#regel)
   - P2 (Inhalt) Du nennst mindestens zwei Stellen, zum Beispiel Ketten und Schild. Quelle: [/tiefer-lesen/zwischen-den-zeilen/#regel](../../../tiefer-lesen/zwischen-den-zeilen/#regel)

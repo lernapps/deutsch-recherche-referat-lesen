@@ -95,7 +95,7 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 - A3: Aufgabe website-urteil der Seite „Darf die Website ins Referat?“
 - A4: Aufgabe zz-markieren der Seite „Zwischen den Zeilen lesen“
 - A5: Aufgabe zz-weide der Seite „Zwischen den Zeilen lesen“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
-- A6: Aufgabe vg-quellen der Seite „Zwei Texte vergleichen“
+- A6: Aufgabe vg-sortieren der Seite „Zwei Texte vergleichen“
 - A7: Aufgabe ig-ablesen der Seite „Teile einer Infografik“
 - A8: Aufgabe ig-verknuepfen der Seite „Teile einer Infografik“
 - A9: Aufgabe ia-aussage der Seite „Die Aussage der Grafik“

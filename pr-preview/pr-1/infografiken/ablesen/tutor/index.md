@@ -49,6 +49,12 @@ Werte ablesen und zwei Teile einer Infografik verknüpfen.
 
 ### Die Teile
 
+- **Infografik**: Titel, Diagramm, Zeichen und kurzer Text, die zusammen über ein Thema informieren.
+
+- **Quellenzeile**: Die Zeile unter einer Grafik, die sagt, wer die Zahlen erhoben hat und wann.
+
+- **Piktogramm**: Ein kleines Bild, das für eine Menge steht. Die Legende sagt, für wie viel.
+
 Was steht wo?:
 - Teil | Das findest du dort
 - Titel | das Thema
@@ -70,7 +76,7 @@ Zuerst: Lies einen Wert aus **einem** Teil.
 
 - Aufgabe `ig-ablesen` (unten)
 
-Jetzt brauchst du **zwei** Teile.
+Jetzt brauchst du **zwei** Angaben: zwei Säulen oder eine Säule und den Text.
 
 - Aufgabe `ig-verknuepfen` (unten)
 
@@ -169,8 +175,7 @@ Jetzt brauchst du **zwei** Teile.
   - Nr. 61: **Uferputz an der Flusse** - 2022: 24 volle Müllsäcke - 2023: 18 volle Müllsäcke - 2024: 10 volle Müllsäcke - 2025: 22 volle Müllsäcke 2025 war in jedem zweiten Sack vor allem Plastik. Reihe für 2022: 12 × ■ (steht für 2) Quelle: Zählung des Uferputz-Teams Flussdorf, 2025. Alles ausgedacht. In welchem Jahr ist die Zahl der vollen Müllsäcke am höchsten? - 2022 - 2023 - 2024 - 2025 → Lösung: 2022
   - Nr. 62: **Gummienten im Flussrennen** - 2022: 10 Gummienten - 2023: 14 Gummienten - 2024: 20 Gummienten - 2025: 22 Gummienten 2025 war jede zweite Gummiente gelb. Reihe für 2024: 10 × ■ (steht für 2) Quelle: Zählung des Entenklubs Flussdorf, 2025. Alles ausgedacht. Wie viele Gummienten waren es 2025? → Lösung: 22
   - Nr. 63: **Gummienten im Flussrennen** - 2022: 24 Gummienten - 2023: 20 Gummienten - 2024: 16 Gummienten - 2025: 14 Gummienten 2024 war jede zweite Gummiente gelb. Reihe für 2022: 12 × ■ (steht für 2) Quelle: Zählung des Entenklubs Flussdorf, 2025. Alles ausgedacht. In welchem Jahr ist die Zahl der Gummienten am niedrigsten? - 2022 - 2023 - 2024 - 2025 → Lösung: 2025
-  - Nr. 64: **Kanus beim Verleih** - 2022: 4 ausgeliehene Kanus - 2023: 8 ausgeliehene Kanus - 2024: 12 ausgeliehene Kanus - 2025: 6 ausgeliehene Kanus 2025 war jedes zweite ausgeliehene Kanu rot. Reihe für 2023: 4 × ■ (steht für 2) Quelle: Zählung des Bootsverleihs am Steg, 2025. Alles ausgedacht. Wie viele ausgeliehene Kanus waren es 2025? → Lösung: 6
-- Hier stehen die Nummern 1 bis 64 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 63 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe ig-verknuepfen
 

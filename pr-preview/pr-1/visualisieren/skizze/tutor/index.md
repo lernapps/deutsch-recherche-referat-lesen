@@ -49,11 +49,18 @@ Mindmap, Ursache und Folge oder zeitliche Abfolge wählen.
 
 ### Drei Formen
 
+- **Strukturskizze**: Eine Zeichnung mit Stichwörtern und Linien oder Pfeilen, die zeigt, wie Aussagen zusammenhängen.
+
 Welche Form wann?:
 - Im Text steht | Skizze
 - Teile und Beispiele eines Themas | Mindmap
 - „weil“, „deshalb“, „dadurch“ | Ursache → Folge
 - „zuerst“, „dann“, „zum Schluss“ | Abfolge von Schritten
+
+**Beispiel: Beispiel und Gegenbeispiel**
+
+„Die Brücke ist nass, deshalb ist sie glatt.“ → Pfeil: nass → glatt.
+„Die Brücke hat drei Bögen und ein Geländer.“ Hier bewirkt nichts etwas: Das sind Teile, also Mindmap.
 
 ### Skizziere
 
@@ -70,10 +77,10 @@ Welche Form wann?:
 - Aufgabe: Ein Text erklärt: Regen fällt, der Fluss steigt, der Weg wird gesperrt. Welche Skizze passt?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Eine Mindmap mit drei Ästen rund um das Wort „Regen“. – Die drei sind keine Teile eines Themas, sie folgen aufeinander.
+  - ✗ Eine Mindmap mit den Ästen „Regen“, „Fluss“ und „Weg“. – Die drei sind keine Teile eines Themas, sie folgen aufeinander.
   - ✓ Pfeile von Ursache zu Folge, also eine Kette. – Jeder Schritt bewirkt den nächsten.
-  - ✗ Eine Liste, in der die drei Wörter nach dem ABC stehen. – Dann sieht man nicht, was was bewirkt.
-  - ✗ Eine Tabelle, die nur die drei Wörter nebeneinander zeigt. – Auch dort fehlen die Verbindungen.
+  - ✗ Eine Zeitleiste mit drei Uhrzeiten ohne Pfeile. – Uhrzeiten nennt der Text nicht, und das Bewirken fehlt.
+  - ✗ Zwei Spalten, „Wetter“ links und „Stadt“ rechts. – So geht die Verbindung verloren.
 - Lösung: Pfeile von Ursache zu Folge, also eine Kette.
 - Erklärung: Die Skizze zeigt, wie die Aussagen zusammenhängen.
 - Link: [../?via=tutor#sk-wahl](../?via=tutor#sk-wahl)
@@ -109,12 +116,12 @@ Welche Form wann?:
 
 ### Aufgabe sk-referat
 
-- Aufgabe: Zeichne auf Papier eine Skizze zu diesem Text und wähle die Form selbst: „Der Kieselschwan frisst Schnecken. Er legt Eier auf Kiesbänke. Die Eier sind grün getupft. Sein Hals ist kurz, seine Federn sind braun.“ Nutze die Skizze dann als Gliederung für dein Referat.
-- Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
+- Aufgabe: Zeichne auf Papier eine Skizze zu diesem Text und wähle die Form selbst: „Der Teichgleiter frisst Wasserlinsen. Er baut Nester aus Schilf. Die Jungen sind gestreift. Seine Flügel sind schmal, sein Schnabel ist blau.“ Nutze die Skizze dann als Gliederung für dein Referat.
+- Antwortformat: in eigenen Worten eintippen
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
   - P1 (Inhalt) Form passt: Mindmap, weil der Text Teile eines Themas nennt. Quelle: [/visualisieren/skizze/#regel](../../../visualisieren/skizze/#regel)
   - P2 (Inhalt) Oberbegriffe wie Nahrung, Junge und Aussehen stehen über den Einzelheiten. Quelle: [/visualisieren/mindmap/#regel](../../../visualisieren/mindmap/#regel)
   - P3 (Form) Nur Stichwörter, keine ganzen Sätze.
-- Musterantwort: Mitte: Kieselschwan. Äste: Nahrung (Schnecken), Junge (Kiesbank, Eier grün getupft), Aussehen (kurzer Hals, braune Federn). Für das Referat werden aus den Ästen die drei Punkte des Hauptteils.
+- Musterantwort: Mitte: Teichgleiter. Äste: Nahrung (Wasserlinsen), Junge (Nest aus Schilf, gestreift), Aussehen (schmale Flügel, blauer Schnabel). Für das Referat werden aus den Ästen die drei Punkte des Hauptteils.
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#sk-referat](../?via=tutor#sk-referat)

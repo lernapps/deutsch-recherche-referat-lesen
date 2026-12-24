@@ -49,6 +49,8 @@ Vier Fragen an eine Website: Wer, Wann, Wozu, Belege. Daraus folgt dein Urteil.
 
 ### Vier Fragen, verteilt auf die Unterseiten
 
+- **Fachbezug**: Beruf oder Aufgabe einer Person haben mit dem Thema zu tun.
+
 - **Quelle**: Die Stelle, von der eine Angabe stammt, zum Beispiel eine Person, ein Buch oder eine Website.
 
 Die Antworten stehen selten alle auf der Startseite. Öffne im **Menü** die Unterseiten und schau auch ganz
@@ -66,6 +68,12 @@ Dein Urteil:
 - ✓ verlässlich | alle vier sind gut
 - ✗ nicht verlässlich | drei oder vier sind schlecht; oder niemand bekannt und kein Beleg; oder verkauft und kein Beleg
 - ! mit Vorsicht | alles andere. Such eine zweite, bessere Quelle.
+
+**Beispiel: Drei Urteile**
+
+**verlässlich:** Seite des Flussamts, Name mit Fachbezug, neu, will informieren, nennt die Zählung.
+**mit Vorsicht:** Ein Fischer erzählt neu und sachlich, nennt aber keine Quelle.
+**nicht verlässlich:** Ein Laden ohne Namen verkauft Biberfutter und sagt nur „Fachleute raten“.
 
 ### Prüfe die Website
 
@@ -198,7 +206,7 @@ Jetzt kann eine einzige Antwort das Urteil ändern.
 ### Aufgabe pruefen-begruenden
 
 - Aufgabe: Die Website „Biberfreund“: Ines Dorn vom Flussamt nennt die Zählung vom März als Quelle, die Seite ist neu und verkauft Biber-Pantoffeln. Darf die Zahl der Biber ins Referat? Schreib zwei bis drei Sätze: dein Urteil, warum, und was du noch tust.
-- Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
+- Antwortformat: in eigenen Worten eintippen
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
   - P1 (Inhalt) Urteil „mit Vorsicht“: Fachbezug, Datum und Quelle sind gut, aber die Seite verkauft. Quelle: [/websites/pruefen/#regel](../../../websites/pruefen/#regel)
   - P2 (Inhalt) Du sagst, was du tust, zum Beispiel beim Flussamt nachsehen. Quelle: [/websites/pruefen/#regel](../../../websites/pruefen/#regel)

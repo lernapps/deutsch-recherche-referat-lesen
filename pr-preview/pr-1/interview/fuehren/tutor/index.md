@@ -49,6 +49,8 @@ Bei unklaren Antworten die passende Nachfrage wählen.
 
 ### Gute Nachfragen
 
+- **Nachfrage**: Eine weitere Frage, die klärt, was in einer Antwort noch fehlt oder unklar ist.
+
 Wenn die Antwort …:
 - Wenn | Dann frag
 - zu allgemein ist | Was meinen Sie genau mit …?
@@ -62,9 +64,28 @@ Suggestivfragen wie „Sie finden das doch auch schlimm, oder?“ legen die Antw
 
 ### Führe das Gespräch
 
+**Ein Interview zum Nachlesen.** Setz an den drei Stellen die passende Nachfrage ein.
+
+Du: „Was hat sich am Fluss verändert?“
+Frau Dorn: „So einiges.“ **(1)**
+Du: …
+Frau Dorn: „Seit dem Frühling stehen beim Altarm zwei neue Dämme. Das Wasser steht dort höher.“
+Du: „Und was bedeutet das für die Leute?“
+Frau Dorn: „Manche beschweren sich.“ **(2)**
+Du: …
+Frau Dorn: „Vor allem Spaziergänger, weil der Uferweg nass ist. Biber gibt es übrigens sehr viele.“ **(3)**
+
+- Aufgabe `fu-stelle1` (unten)
+
+- Aufgabe `fu-stelle2` (unten)
+
+- Aufgabe `fu-stelle3` (unten)
+
 - Aufgabe `fu-zahl` (unten)
 
 - Aufgabe `fu-woher` (unten)
+
+- Aufgabe `fu-gespraech` (unten)
 
 - Aufgabe `fu-paare` (unten)
 
@@ -82,6 +103,45 @@ Suggestivfragen wie „Sie finden das doch auch schlimm, oder?“ legen die Antw
 - Lösung: Du fragst: „Was macht es ihnen schwer?“
 - Erklärung: Nachfragen holt, was noch fehlt.
 - Link: [../?via=tutor#fu-einstieg](../?via=tutor#fu-einstieg)
+
+### Aufgabe fu-stelle1
+
+- Aufgabe: Stelle (1): „So einiges.“ Was fragst du?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ „Was genau hat sich verändert?“ – Du holst die fehlenden Einzelheiten.
+  - ✗ „Wann haben Sie heute angefangen?“ – Damit verlässt du das Thema.
+  - ✗ „Also ist alles schlechter geworden?“ – Das legt die Antwort fest.
+  - ✗ „Darf ich das so aufschreiben?“ – Es gibt noch nichts, was sich lohnt.
+- Lösung: „Was genau hat sich verändert?“
+- Erklärung: Ist eine Antwort allgemein, fragst du nach Einzelheiten.
+- Link: [../?via=tutor#fu-stelle1](../?via=tutor#fu-stelle1)
+
+### Aufgabe fu-stelle2
+
+- Aufgabe: Stelle (2): „Manche beschweren sich.“ Was fragst du?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ „Die sind sicher ziemlich unvernünftig?“ – Das bewertet und gibt die Antwort vor.
+  - ✓ „Wer beschwert sich, und worüber?“ – Du klärst, wer „manche“ sind.
+  - ✗ „Seit wann gibt es eigentlich das Amt?“ – Das hilft hier nicht weiter.
+  - ✗ „Beschweren sich auch Sie selbst?“ – Eine Ja-Nein-Frage, die nichts klärt.
+- Lösung: „Wer beschwert sich, und worüber?“
+- Erklärung: Wörter wie „manche“ verlangen eine Nachfrage.
+- Link: [../?via=tutor#fu-stelle2](../?via=tutor#fu-stelle2)
+
+### Aufgabe fu-stelle3
+
+- Aufgabe: Stelle (3): „Biber gibt es sehr viele.“ Was fragst du für dein Referat?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ „Finden Sie das gut oder schlecht?“ – Die Zahl bleibt ungeklärt.
+  - ✓ „Wie viele sind das, und woher wissen Sie das?“ – Du holst Zahl und Beleg.
+  - ✗ „Sind es wirklich sehr, sehr viele?“ – Du bekommst nur ein Ja.
+  - ✗ „Haben Sie schon einmal einen gesehen?“ – Das beantwortet die Zahl nicht.
+- Lösung: „Wie viele sind das, und woher wissen Sie das?“
+- Erklärung: „Sehr viele“ ist keine Angabe, die du weitergeben kannst.
+- Link: [../?via=tutor#fu-stelle3](../?via=tutor#fu-stelle3)
 
 ### Aufgabe fu-zahl
 
@@ -109,18 +169,26 @@ Suggestivfragen wie „Sie finden das doch auch schlimm, oder?“ legen die Antw
 - Erklärung: Bei erstaunlichen Aussagen fragt man nach dem Beleg. Biber fressen übrigens Pflanzen.
 - Link: [../?via=tutor#fu-woher](../?via=tutor#fu-woher)
 
+### Aufgabe fu-gespraech
+
+- Aufgabe: Die Zeilen eines Interviews sind durcheinander. Ordne sie so, dass jede auf die vorige antwortet.
+- Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
+- Lösung: 1. Du: „Was beobachten Sie morgens am Wehr?“, 2. Frau Dorn: „Oft sehe ich Spuren im Schlamm.“, 3. Du: „Was für Spuren sind das?“, 4. Frau Dorn: „Abdrücke mit Schwimmhäuten, die stammen vom Biber.“, 5. Du: „Woran erkennen Sie, dass sie frisch sind?“, 6. Frau Dorn: „Die Ränder sind noch scharf und feucht.“
+- Erklärung: Jede Nachfrage knüpft an ein Wort der letzten Antwort an.
+- Link: [../?via=tutor#fu-gespraech](../?via=tutor#fu-gespraech)
+
 ### Aufgabe fu-paare
 
 - Aufgabe: Welche Nachfrage passt zu welcher Antwort?
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: „Menschen stören die Biber auf verschiedene Weise.“ – Auf welche Weise stören sie zum Beispiel?; „Im Frühling steigt das Wasser ziemlich.“ – Um wie viel ungefähr?; „Am Ufer passiert viel Interessantes.“ – Was haben Sie zuletzt dort beobachtet?; „Die Kanus sind ein Problem, sagt man.“ – Wer sagt das, und woher weiß er es?
+- Lösung: „Menschen stören die Biber ganz unterschiedlich.“ – Was tun sie denn zum Beispiel?; „Im Frühling steigt das Wasser ziemlich.“ – Um wie viel ungefähr?; „Am Ufer passiert viel Interessantes.“ – Was haben Sie zuletzt dort beobachtet?; „Die Kanus sind ein Problem, sagt man.“ – Wer sagt das, und woher weiß er es?
 - Erklärung: Jede Nachfrage holt genau das, was der Antwort fehlt.
 - Link: [../?via=tutor#fu-paare](../?via=tutor#fu-paare)
 
 ### Aufgabe fu-nachfrage
 
 - Aufgabe: Herr Weide sagt: „Früher war der Fluss anders.“ Schreib zwei Nachfragen, die klären, was er meint.
-- Antwortformat: in eigenen Worten eintippen oder auf Papier schreiben und das Blatt fotografieren
+- Antwortformat: in eigenen Worten eintippen
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
   - P1 (Inhalt) Eine Nachfrage zielt auf „anders“: was, wie oder woran. Quelle: [/interview/fuehren/#regel](../../../interview/fuehren/#regel)
   - P2 (Inhalt) Keine Nachfrage legt die Antwort schon fest. Quelle: [/interview/fuehren/#regel](../../../interview/fuehren/#regel)

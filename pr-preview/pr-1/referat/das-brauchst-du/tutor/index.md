@@ -50,8 +50,8 @@ Zwei Werkzeuge:
 - Recherchieren | Frage in zwei bis drei Suchwörter fassen, Treffer prüfen, Quelle notieren.
 - Kurz vortragen | Langsam, laut genug, Blick in die Klasse, kurze Pausen.
 
-Kurztest: Du suchst, wie viele Biber in Flussdorf leben. Welche Suchwörter helfen am besten?
-- Biber Flussdorf Zählung ✓: Kurz und genau, ohne Füllwörter.
-- Wie viele sind es eigentlich: Füllwörter helfen nicht, und das Thema fehlt.
-- Tiere am Wasser: Viel zu weit.
-- Biber Bild süß lustig: Das bringt Bilder, keine Zahl.
+Kurztest: Du willst wissen, wie tief die Flusse an der Brücke ist. Welche Suchwörter helfen am besten?
+- Flusse Brücke Wassertiefe ✓: Drei Wörter, die Ort und Frage nennen.
+- Flusse Brücke Geschichte: Das führt zum Bau, nicht zum Wasser.
+- Flüsse Tiefe Deutschland: Viel zu weit.
+- Brücke Baujahr Tiefbau: Gleiche Wortteile, anderes Thema.
