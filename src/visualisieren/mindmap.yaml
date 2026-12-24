@@ -15,7 +15,7 @@ blocks:
           Beim Zusammenfassen hast du [Kernaussagen](/tiefer-lesen/das-brauchst-du/) gefunden. Hier ordnest du Stichwörter, mit ausgedachten Tieren wie dem Wolkenhasen.
       - type: single-choice
         id: mm-ober
-        text: "Du sollst „Löwenzahn“, „Nahrung“ und „Wolkenhase“ ordnen. Was ist der Oberbegriff von Löwenzahn?"
+        text: "Ein Oberbegriff fasst andere Wörter zusammen. Du sollst „Löwenzahn“, „Nahrung“ und „Wolkenhase“ ordnen. Was ist der Oberbegriff von Löwenzahn?"
         options:
           - text: Wolkenhase, denn er ist das Thema in der Mitte.
             correct: false
@@ -113,7 +113,7 @@ blocks:
               }
       - type: open-task
         id: mm-selbst
-        task: "Jetzt ohne Vorgaben. Lies: „Der Moorhüpfer hat lange Beine und eine gelbe Kehle. Er lebt zwischen Schilf und in alten Gräben. Er fängt Mücken und Käfer.“ Suche die Stichwörter, gib den Ästen selbst Namen zeichne die Mindmap auf Papier und schreib sie unten auf."
+        task: "Jetzt ohne Vorgaben. Lies: „Der Schilfkiebitz ruft bei Regen laut und am Abend leise. Seine Jungen schlüpfen im Mai und bleiben drei Wochen im Nest. Im Herbst zieht er nach Süden, im März kommt er zurück.“ Suche die Stichwörter, gib den Ästen selbst Namen, zeichne die Mindmap auf Papier und schreib sie unten auf."
         answer: [text]
         points:
           - { text: "In der Mitte steht das Tier.", source: /visualisieren/mindmap/#regel }
@@ -123,4 +123,5 @@ blocks:
             }
           - { text: "Alle Angaben aus dem Text stehen als Stichwörter da.", source: /visualisieren/mindmap/#regel }
         solution: |
-          Mitte: Moorhüpfer. Aussehen: lange Beine, gelbe Kehle. Lebensraum: Schilf, alte Gräben. Nahrung: Mücken, Käfer.
+          Mitte: Schilfkiebitz. Stimme: laut bei Regen, leise am Abend. Junge: schlüpfen im Mai, drei Wochen im Nest.
+          Reise: im Herbst nach Süden, im März zurück.

@@ -141,7 +141,7 @@ function nimm(ref_: string): void {
         <button type="button" class="ws-name" @click="gehe(startseite(task.seiten).id)">{{ site.name }}</button>
         <label class="ws-suche">
           <span>{{ texte.suche }}</span>
-          <input v-model="wort" type="search" :placeholder="texte.suchfeld" autocomplete="off" />
+          <input v-model="wort" type="search" @keydown.enter.prevent :placeholder="texte.suchfeld" autocomplete="off" />
         </label>
         <p v-if="wort.trim().length >= 3 && treffer.length" class="ws-gefunden">{{ texte.gefunden }}</p>
         <ul v-if="wort.trim().length >= 3" class="ws-treffer">

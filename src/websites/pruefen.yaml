@@ -59,7 +59,7 @@ blocks:
           - ["✓ verlässlich", "alle vier sind gut"]
           - [
               "✗ nicht verlässlich",
-              "drei oder vier sind schlecht; oder niemand bekannt und kein Beleg; oder verkauft und kein Beleg",
+              "drei oder vier sind schlecht; oder niemand bekannt und kein Beleg; oder verkauft und kein Beleg (auch „Fachleute sagen“ ist keiner)",
             ]
           - ["! mit Vorsicht", "alles andere. Such eine zweite, bessere Quelle."]
       - type: example

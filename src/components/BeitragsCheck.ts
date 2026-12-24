@@ -86,7 +86,9 @@ export function generate(seed: number, props: Props): Task {
       for (const bild of d.bilder)
         // „ganz allein am Bootssteg“ passt nicht zu einem Bild mit Anderen.
         // Der Fotoverkauf wäre ein neuer Zweck, für den noch niemand Ja gesagt hat.
-        if ((privat?.id === "ort" && bild.wen !== "ich") || (anlass.id === "rad" && bild.wen === "gefragt")) continue;
+        // Ein Ja nur zur Freundesliste und ein Beitrag an alle wäre zweideutig („gefragt“ oder nicht).
+        if (bild.wen === "gefragt" && (wer === "alle" || anlass.id === "rad")) continue;
+        else if (privat?.id === "ort" && bild.wen !== "ich") continue;
         else if (urteilVon(privat !== null, wer, bild.wen, bild.id === "selbst") === ziel)
           alle.push({ privat, wer, bild });
   const wahl = eins(alle);

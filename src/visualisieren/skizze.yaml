@@ -103,5 +103,5 @@ blocks:
             }
           - { text: "Nur Stichwörter, keine ganzen Sätze.", kind: form }
         solution: |
-          Mitte: Teichgleiter. Äste: Nahrung (Wasserlinsen), Junge (Nest aus Schilf, gestreift), Aussehen (schmale Flügel,
+          Mitte: Teichgleiter. Äste: Nahrung (Wasserlinsen), Junge (gestreift), Nest (aus Schilf), Aussehen (schmale Flügel,
           blauer Schnabel). Für das Referat werden aus den Ästen die drei Punkte des Hauptteils.

@@ -62,7 +62,11 @@ export function generate(seed: number, props: Props): Task {
   next();
   const t = props.tiere[seed % props.tiere.length] as Tier;
   const saetze = t.knoten.filter((k) => k.satz).map((k) => k.satz as string);
-  return { tier: t.tier, karten: mischen(t.knoten, next), text: mischen(saetze, next).join(" ") };
+  return {
+    tier: t.tier,
+    karten: mischen(t.knoten, next),
+    text: `Das Tier in diesem Text heißt ${t.tier}. ${mischen(saetze, next).join(" ")}`,
+  };
 }
 
 /** Ebene eines Knotens: Mitte 0, Ast 1, Unterast oder Blatt tiefer. */

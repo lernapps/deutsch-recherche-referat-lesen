@@ -49,7 +49,7 @@ blocks:
     blocks:
       - type: single-choice
         id: vt-zeit
-        text: "Du hast 4 Minuten. Beim Üben: Einleitung 1 Minute, drei Punkte mit je anderthalb Minuten, Schluss 1 Minute. Welche Kürzung reicht und lässt das Referat vollständig?"
+        text: "Du hast 4 Minuten. Beim Üben: Einleitung 1 Minute, drei Punkte mit je anderthalb Minuten, Schluss 1 Minute. Welche Kürzung reicht und behält Einleitung, Hauptteil und Schluss?"
         options:
           - text: Einleitung und Schluss auf je eine halbe Minute kürzen.
             correct: false

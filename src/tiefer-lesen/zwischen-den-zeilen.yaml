@@ -11,7 +11,7 @@ blocks:
     title: Was steht da nicht?
     blocks:
       - type: text
-        text: Lies zuerst. Du darfst markieren, musst aber nicht.
+        text: Lies zuerst. Du darfst markieren, musst aber nicht. Eine Andeutung sagt etwas, ohne es auszusprechen.
       - type: vue-component
         id: morgen-lesen
         component: TextReader
@@ -91,7 +91,7 @@ blocks:
             - { seed: 1, answer: [{ from: 0, to: 0 }] }
       - type: single-choice
         id: zz-biber
-        text: "„Sein Stumpf läuft spitz zu, und ringsum liegen helle Späne.“ Welcher Schluss folgt aus dieser Stelle?"
+        text: "Unterhalb der Brücke liegt ein Baum im Wasser. Welcher Schluss folgt aus den Spuren an ihm?"
         options:
           - text: Ein Biber hat den Baum vor nicht langer Zeit angenagt.
             correct: true
@@ -113,7 +113,7 @@ blocks:
           - text: Herr Weide weiß schon, dass die Stadt überflutet wird.
             correct: false
             info: Zu weit. Von der Stadt und einer Flut steht da nichts.
-          - text: Herr Weide hält den Wasserstand für beachtenswert.
+          - text: Herr Weide hält den Wasserstand für auffällig.
             correct: true
             info: Er prüft doppelt und meldet weiter. Mehr zeigen die Stellen nicht.
           - text: Die Messlatte ist kaputt und zeigt falsche Werte an.
@@ -143,17 +143,17 @@ blocks:
       - type: open-task
         answer: [text]
         id: zz-begruenden
-        task: "Warum kann heute am Steg niemand ein Kanu leihen? Schreib zwei Sätze: deinen Schluss und die Stellen, die ihn stützen."
+        task: "Ein neuer Fall: „Im Flur stehen nasse Gummistiefel. Auf dem Tisch steht eine halb volle Tasse Kakao, sie ist noch warm.“ Was kannst du schließen? Schreib zwei Sätze: deinen Schluss und die Stellen, die ihn stützen."
         points:
           - {
-              text: "Schluss: Der Verleih ist geschlossen, wohl wegen des hohen Wassers.",
+              text: "Ein Schluss, zum Beispiel: Jemand war gerade draußen und ist noch in der Nähe.",
               source: /tiefer-lesen/zwischen-den-zeilen/#regel,
             }
           - {
-              text: "Du nennst mindestens zwei Stellen, zum Beispiel Ketten und Schild.",
+              text: "Beide Stellen genannt: Stiefel und warmer Kakao.",
               source: /tiefer-lesen/zwischen-den-zeilen/#regel,
             }
-          - { text: "Du sagst „wohl“ oder „vermutlich“, weil der Grund nicht im Text steht.", kind: form }
+          - { text: "Du sagst „wohl“ oder „vermutlich“, weil es nicht im Text steht.", kind: form }
         solution: |
-          Vermutlich hat der Verleih heute zu, denn die Kanus sind angekettet und das Schild ist umgedreht. Der Grund
-          ist wohl das hohe, braune Wasser mit den Ästen.
+          Vermutlich ist gerade jemand aus dem Regen oder vom Wasser heimgekommen und noch in der Nähe, denn die Stiefel
+          sind nass und der Kakao ist noch warm.

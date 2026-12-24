@@ -73,15 +73,15 @@ blocks:
           - text: "„Was genau hat sich verändert?“"
             correct: true
             info: "Du holst die fehlenden Einzelheiten."
-          - text: "„Wann haben Sie heute angefangen?“"
+          - text: "„Was passiert sonst noch am Fluss?“"
             correct: false
-            info: "Damit verlässt du das Thema."
+            info: "Damit verlässt du die offene Stelle."
           - text: "„Also ist alles schlechter geworden?“"
             correct: false
             info: "Das legt die Antwort fest."
-          - text: "„Darf ich das so aufschreiben?“"
+          - text: "„Seit wann ist das denn so?“"
             correct: false
-            info: "Es gibt noch nichts, was sich lohnt."
+            info: "Du weißt noch nicht, was sich verändert hat."
         explanation: "Ist eine Antwort allgemein, fragst du nach Einzelheiten."
       - type: single-choice
         id: fu-stelle2
@@ -113,7 +113,7 @@ blocks:
           - text: "„Sind es wirklich sehr, sehr viele?“"
             correct: false
             info: "Du bekommst nur ein Ja."
-          - text: "„Haben Sie schon einmal einen gesehen?“"
+          - text: "„An welchen Tagen kommen Sie selbst?“"
             correct: false
             info: "Das beantwortet die Zahl nicht."
         explanation: "„Sehr viele“ ist keine Angabe, die du weitergeben kannst."

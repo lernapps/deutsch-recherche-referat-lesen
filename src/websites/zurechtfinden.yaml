@@ -32,14 +32,14 @@ blocks:
             menue: Menü
             suche: Suchfeld
             suchfeld: Wort eingeben
-            nichtsGefunden: Keine Seite gefunden. Versuch ein anderes Wort.
+            nichtsGefunden: Keine Seite gefunden. Versuch ein anderes, einzelnes Wort.
             gefunden: "Gefundene Seiten:"
             startseite: Startseite
             weg: "Dein Weg:"
             links: "Weiter:"
             falscheSeite:
               "Antwort {n}: Du bist auf der Seite „{seite}“. „{angabe}“ beantwortet die Frage nicht. Unter welchem
-              Menüpunkt würdest du die gesuchte Angabe erwarten? {hinweis} Kürzester Weg: {kurz}."
+              Menüpunkt oder mit welchem Suchwort würdest du die Angabe finden? {hinweis} Kürzester Weg: {kurz}."
             falscheAngabe:
               "Antwort {n}: Die Seite „{seite}“ ist gut gewählt, aber „{angabe}“ ist nicht gefragt. Vergleiche den Satz
               mit der Frage. {hinweis} Kürzester Weg: {kurz}."

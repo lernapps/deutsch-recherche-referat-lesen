@@ -117,11 +117,15 @@ export const seitenTitel = (seiten: readonly Seite[], ref: string) =>
 
 /** Die Seiten, die zu einem Suchwort passen: Titel, Text oder Angaben enthalten es. */
 export function suchen(seiten: readonly Seite[], wort: string): Seite[] {
-  const w = wort.trim().toLocaleLowerCase("de");
-  if (w.length < 3) return [];
-  return seiten.filter((s) =>
-    [s.titel, s.text, ...(s.angaben ?? []).map((a) => a.text)].some((t) => t.toLocaleLowerCase("de").includes(w)),
-  );
+  // Jedes Wort ab vier Buchstaben muss vorkommen; „ins“ oder „am“ zählen nicht mit.
+  const alle = wort.trim().toLocaleLowerCase("de").split(/\s+/);
+  const lang = alle.filter((w) => w.length >= 4);
+  const woerter = lang.length ? lang : alle.filter((w) => w.length >= 3);
+  if (woerter.length === 0) return [];
+  return seiten.filter((s) => {
+    const inhalt = [s.titel, s.text, ...(s.angaben ?? []).map((a) => a.text)].join(" ").toLocaleLowerCase("de");
+    return woerter.every((w) => inhalt.includes(w));
+  });
 }
 
 export function generate(seed: number, props: Props): Task {

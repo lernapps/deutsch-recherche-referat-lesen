@@ -40,7 +40,7 @@ blocks:
           - ["Verlauf", "Steigt, fällt oder wechselt die Zahl?"]
           - ["Besonderes", "Wo ist sie am höchsten oder niedrigsten?"]
           - ["Grenze", "Steht das wirklich in der Grafik, oder rate ich?"]
-          - ["Quelle", "Wer hat gezählt, in welchem Jahr, und steht eine Quellenzeile da?"]
+          - ["Quelle", "Wer gibt sie heraus, von wann sind die Zahlen, und steht eine Quellenzeile da?"]
       - type: example
         title: "Beispiel: Störche 4, 6, 9, 7"
         blocks:
@@ -83,7 +83,7 @@ blocks:
             info: Runden ändert nichts daran, woher die Zahlen kommen.
         explanation: Stell an die Quellenzeile die Fragen Wer? Wann? Belege?
       - type: text
-        text: "Jetzt der Quellen-Check an einer Grafik: Wer hat die Zahlen erhoben, wann, und was sagt die Quellenzeile?"
+        text: "Jetzt der Quellen-Check an einer Grafik: Wer gibt die Grafik heraus, wie alt sind die Zahlen, und was sagt die Quellenzeile?"
       - type: vue-component
         id: ia-check
         component: QuellenCheck
