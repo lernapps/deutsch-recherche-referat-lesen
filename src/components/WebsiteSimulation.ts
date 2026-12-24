@@ -72,6 +72,7 @@ export interface Texte {
   suche: string;
   suchfeld: string;
   nichtsGefunden: string;
+  gefunden: string;
   startseite: string;
   weg: string;
   links: string;

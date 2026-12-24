@@ -5,9 +5,9 @@
   adresse: www.flussschneckenmuseum.example
   werte:
     - id: zeit
-      auswahl: ["10 bis 16 Uhr", "11 bis 17 Uhr", "9 bis 15 Uhr", "12 bis 18 Uhr"]
+      auswahl: ["10 bis 16 Uhr", "11 bis 17 Uhr", "9 bis 15 Uhr", "10 bis 17 Uhr"]
     - id: uhr
-      auswahl: ["11", "12", "14", "15", "16"]
+      auswahl: ["11", "12", "14"]
     - id: preis
       auswahl: ["2 Euro", "3 Euro", "4 Euro"]
     - id: dauer
@@ -88,7 +88,7 @@
       text: Seit dem Frühling gibt es eine Lupenstation.
       angaben:
         - id: lupe
-          text: An der Lupenstation darf jedes Kind eine Schleimspur vermessen.
+          text: An der Lupenstation kannst du selbst eine Schleimspur vermessen.
     - id: impressum
       titel: Impressum
       wo: fuss
@@ -137,7 +137,7 @@
           hinweis: Öffnungszeiten braucht man, bevor man losgeht.
         - text: Um wie viel Uhr beginnt das Schnecken-Yoga?
           angabe: veranstaltungen.yoga
-          hinweis: Yoga ist etwas, das nur an bestimmten Tagen los ist.
+          hinweis: Yoga ist ein Termin, der im Haus stattfindet.
 
 - id: kanu
   name: Kanuverein Flussdorf
@@ -220,7 +220,7 @@
       fragen:
         - text: An welchem Tag und um wie viel Uhr trainiert die Kindergruppe?
           angabe: training.kinder
-          hinweis: Training und Feste sind verschiedene Dinge. Welche Gruppe ist gefragt?
+          hinweis: Es gibt mehrere Gruppen. Welche ist gefragt?
     - id: kanu-alter
       art: menue
       fragen:
@@ -309,7 +309,7 @@
     - id: messstelle
       titel: Messstelle
       wo: unter
-      text: Die Messlatte steht an der alten Brücke.
+      text: So kommt der Wert auf die Seite.
       angaben:
         - id: ort
           text: Gemessen wird an der alten Brücke, jeden Morgen.
@@ -343,7 +343,7 @@
     - id: flussamt-messstelle
       art: link
       fragen:
-        - text: Wo wird der Wasserstand gemessen?
+        - text: An welchem Bauwerk wird der Wasserstand gemessen?
           angabe: messstelle.ort
           hinweis: Gemessen wird für die Werte auf der Seite über das Wasser. Folge dem Link dort.
     - id: flussamt-leitung
@@ -351,7 +351,7 @@
       fragen:
         - text: Wer leitet das Amt?
           angabe: impressum.leitung
-          hinweis: Die verantwortliche Person steht meist ganz unten auf der Website.
+          hinweis: Gesucht ist, wer für die Website und das Amt verantwortlich ist. Welche Seite sagt das?
     - id: flussamt-zwei
       art: zwei
       fragen:
@@ -414,7 +414,7 @@
       text: Nur heute! Nur jetzt! Nur für dich!
       angaben:
         - id: klasse
-          text: "Schulklassen bekommen am Dienstag jedes Boot für {preisC}."
+          text: "Schulklassen zahlen am Dienstag für jedes Boot nur 3 Euro für {zeitA}."
     - id: regeln
       titel: Regeln
       wo: unter
@@ -430,7 +430,7 @@
     - id: verleih-preis
       art: menue
       fragen:
-        - text: Wie viel kostet ein Tretboot?
+        - text: Wie viel kostet ein Tretboot normalerweise?
           angabe: preise.tret
           hinweis: Auf zwei Seiten geht es um das Tretboot. Gefragt ist das Geld.
     - id: verleih-rueck
@@ -456,7 +456,7 @@
       fragen:
         - text: Wie viele Personen trägt das Tretboot?
           angabe: boote.tret
-          hinweis: Gefragt ist eine Zahl über das Boot, nicht über den Preis.
+          hinweis: Gefragt ist, wie viele Menschen in das Boot passen.
         - text: Bis wann müssen die Boote zurück sein?
           angabe: hilfe.rueckgabe
           hinweis: Das ist eine häufige Frage.

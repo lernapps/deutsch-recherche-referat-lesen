@@ -15,6 +15,7 @@ const props: Props = {
     suche: "",
     suchfeld: "",
     nichtsGefunden: "",
+    gefunden: "",
     startseite: "",
     weg: "",
     links: "",

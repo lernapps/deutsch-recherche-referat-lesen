@@ -15,8 +15,9 @@ blocks:
       - type: text
         text: |
           Für dein Referat brauchst du Angaben von Websites. Auf dieser Seite lernst du, sie **gezielt zu finden**,
-          ohne alles zu lesen. Die Website unten ist erfunden. Klick dich durch und tippe die Angabe an, die die Frage
-          beantwortet. Dann drücke „Prüfen“.
+          ohne alles zu lesen. Wie beim gezielten Suchen in einem Text schaust du nur nach dem, was du brauchst. Klick dich
+          durch die erfundene Website: oben das Menü, ganz unten die Fußzeile. Tippe dann den **Satz** an, der die Frage
+          beantwortet, und drücke „Prüfen“.
       - type: vue-component
         id: zf-los
         component: WebsiteSimulation
@@ -26,22 +27,23 @@ blocks:
           texte: &texte
             auftrag: Deine Suchaufträge
             antwort: "Deine Antwort:"
-            offen: noch nichts angetippt
-            nutze: Ich suche jetzt Antwort
+            offen: noch kein Satz angetippt
+            nutze: Jetzt Antwort
             menue: Menü
-            suche: Suchen
+            suche: Suchfeld
             suchfeld: Wort eingeben
             nichtsGefunden: Keine Seite gefunden. Versuch ein anderes Wort.
+            gefunden: "Gefundene Seiten:"
             startseite: Startseite
             weg: "Dein Weg:"
             links: "Weiter:"
             falscheSeite:
               "Antwort {n}: Du bist auf der Seite „{seite}“. „{angabe}“ beantwortet die Frage nicht. Unter welchem
-              Menüpunkt würdest du diese Angabe erwarten? {hinweis}"
+              Menüpunkt würdest du die gesuchte Angabe erwarten? {hinweis}"
             falscheAngabe:
-              "Antwort {n}: Die Seite „{seite}“ ist gut gewählt, aber „{angabe}“ ist nicht gefragt. Lies die Frage
-              Wort für Wort. {hinweis}"
-            unbeantwortet: Tippe zuerst für jeden Auftrag eine Angabe an.
+              "Antwort {n}: Die Seite „{seite}“ ist gut gewählt, aber „{angabe}“ ist nicht gefragt. Vergleiche ihn
+              mit der Frage. {hinweis}"
+            unbeantwortet: Tippe zuerst zu jeder Frage einen Satz an.
         examples:
           accepted:
             - seed: 1
@@ -57,7 +59,7 @@ blocks:
         text: |
           Eine Website ist wie ein Haus mit vielen Zimmern. Du gehst nicht durch alle Zimmer, sondern liest erst die
           Schilder. Dein Fahrplan: **1.** Frage lesen. **2.** Menüpunkte überfliegen. **3.** Links folgen.
-          **4.** Suchfeld nutzen. **5.** Wer verantwortlich ist, steht im Impressum. Diese Teile hat eine Website:
+          **4.** Suchfeld nutzen. **5.** Wer für die Website verantwortlich ist, steht im Impressum. Diese Teile hat eine Website:
       - type: table
         caption: Teile einer Website
         header: [Teil, Wozu er dient]
@@ -65,7 +67,7 @@ blocks:
           - [Startseite, "die erste Seite, von hier geht es los"]
           - [Menü, "die wichtigsten Bereiche auf einen Blick"]
           - [Unterseite, "eine Seite zu einem Thema"]
-          - [Link, "unterstrichene Wörter, die auf eine andere Seite führen"]
+          - [Link, "Wort oder Knopf, der dich an eine andere Stelle bringt, im Text oft unterstrichen"]
           - [Suchfeld, "durchsucht die Seiten nach einem Wort"]
           - [Impressum, "sagt, wer für die Website verantwortlich ist"]
       - type: definition
@@ -79,8 +81,9 @@ blocks:
         blocks:
           - type: text
             text: |
-              Du willst wissen, was der Eintritt kostet. Du liest das Menü und überlegst: Den Preis braucht man **vor**
-              dem Besuch. Also klickst du „Besuch planen“ und liest dort die Zeile zum Eintritt.
+              Auf der Website eines Zoos willst du wissen, wann die Otter gefüttert werden. Du liest das Menü und
+              überlegst: Eine Fütterung ist ein Termin. Also klickst du „Programm“. Steht dort nichts, nimmst du das
+              Suchfeld und das Wort „Otter“.
       - type: note
         title: Typischer Fehler
         blocks:
@@ -94,36 +97,36 @@ blocks:
     blocks:
       - type: matching
         id: zf-teile
-        text: Welcher Teil der Website hilft dir bei welchem Ziel?
+        text: Du bist auf der Website eines Vereins. Welcher Teil hilft dir jeweils?
         pairs:
-          - left: Ich will sehen, welche Bereiche es gibt.
-            right: Menü
-          - left: Ich lese über das Café und will direkt zur Seite dazu.
-            right: Link im Text
-          - left: Ich will alle Seiten nach dem Wort „Klassen“ durchsuchen.
-            right: Suchfeld
-          - left: Ich will wissen, wer hinter der Website steht.
+          - left: Du willst dem Verein einen Brief schreiben und brauchst die Anschrift der Verantwortlichen.
             right: Impressum
-        explanation: Das Menü zeigt die Bereiche, ein Link springt, das Suchfeld sucht Wörter, das Impressum nennt Verantwortliche.
+          - left: Du weißt nicht, auf welcher Seite etwas über Gewitter steht.
+            right: Suchfeld
+          - left: Du willst sehen, was der Verein alles anbietet.
+            right: Menü
+          - left: Mitten in einem Satz ist das Wort „Ausleihe“ unterstrichen.
+            right: Link im Text
+        explanation: Das Menü gibt den Überblick, ein Link führt weiter, das Suchfeld findet Wörter, das Impressum nennt Verantwortliche.
       - type: single-choice
         id: zf-bad
         text:
-          "Die Website eines Schwimmbads hat die Menüpunkte Aktuelles, Kurse, Preise und Über uns. Du willst wissen, ob
-          das Becken heute wegen eines Rohrbruchs zu ist. Wo liest du zuerst?"
+          "Die Website eines Schwimmbads hat die Menüpunkte Öffnungszeiten, Aktuelles, Preise und Über uns. Du willst
+          wissen, ob das Becken heute wegen eines Rohrbruchs zu ist. Wo liest du zuerst?"
         options:
+          - text: Öffnungszeiten
+            correct: false
+            info: Dort steht die Regel für jede Woche. Ein Schaden von heute ist eine Ausnahme.
           - text: Aktuelles
             correct: true
-            info: Was heute passiert, steht bei den Neuigkeiten.
-          - text: Kurse
-            correct: false
-            info: Dort stehen Kurstermine. Ein Schaden von heute ist eine Neuigkeit.
+            info: Ausnahmen und Neues von heute stehen dort.
           - text: Preise
             correct: false
             info: Dort steht, was der Eintritt kostet.
           - text: Über uns
             correct: false
             info: Dort stellt sich das Bad vor. Das ändert sich nicht jeden Tag.
-        explanation: Frage dich, wie alt die Angabe sein darf. Heute Passiertes steht bei Aktuelles.
+        explanation: Frage dich, ob du die Regel oder eine Ausnahme suchst.
       - type: vue-component
         id: zf-link
         component: WebsiteSimulation
@@ -152,25 +155,6 @@ blocks:
           rejected:
             - seed: 1
               answer: { funde: [sicherheit.wetter], weg: [start, sicherheit] }
-      - type: multiple-choice
-        id: zf-weg
-        text:
-          "Ein Freund findet auf einer Museumswebsite nicht, wie man eine Klasse anmeldet. Das Menü heißt Start, Besuch
-          planen, Ausstellung, Über uns. Welche Schritte sind sinnvoll?"
-        options:
-          - text: Unter „Besuch planen“ nachsehen und dort Links folgen.
-            correct: true
-            info: Anmelden gehört zum Besuch.
-          - text: Im Suchfeld nach „Klasse“ suchen.
-            correct: true
-            info: Die Suche findet auch Seiten ohne eigenen Menüpunkt.
-          - text: Die Startseite noch einmal von oben nach unten lesen.
-            correct: false
-            info: Die Startseite begrüßt. Einzelheiten stehen auf Unterseiten.
-          - text: Aufhören, weil es keinen Menüpunkt „Anmelden“ gibt.
-            correct: false
-            info: Nicht jede Angabe hat einen eigenen Menüpunkt.
-        explanation: Erst den passenden Bereich, dann Links, dann das Suchfeld.
       - type: vue-component
         id: zf-zwei
         component: WebsiteSimulation
@@ -185,6 +169,25 @@ blocks:
           rejected:
             - seed: 1
               answer: { funde: [training.kinder, mitmachen.beitrag], weg: [start, training] }
+      - type: single-choice
+        id: zf-widerspruch
+        text:
+          "Auf einer Museumswebsite steht unter „Besuch planen“: Sonntags 10 bis 16 Uhr. Unter „Aktuelles“ steht: Diesen
+          Sonntag wegen Rohrbruchs geschlossen. Was tust du am Sonntag?"
+        options:
+          - text: Ich gehe hin, denn die Öffnungszeit steht unter „Besuch planen“.
+            correct: false
+            info: Dort steht die Regel. Die Nachricht unter „Aktuelles“ ändert sie für diesen Sonntag.
+          - text: Ich traue der Website nicht, weil sie sich widerspricht.
+            correct: false
+            info: Es ist kein Widerspruch. Eine Angabe nennt die Regel, die andere die Ausnahme.
+          - text: Ich bleibe zu Hause, denn die neue Nachricht gilt für diesen Sonntag.
+            correct: true
+            info: Die Ausnahme für einen Tag geht der Regel für jede Woche vor.
+          - text: Ich gehe erst um 16 Uhr, weil dann beide Angaben passen.
+            correct: false
+            info: Geschlossen ist den ganzen Sonntag.
+        explanation: Lies zwei Angaben zusammen. Eine aktuelle Ausnahme gilt vor der allgemeinen Regel.
       - type: text
         text: |
           Du findest jetzt Angaben. Auf der nächsten Seite prüfst du, ob du einer Website **trauen** kannst.

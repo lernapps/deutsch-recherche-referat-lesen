@@ -222,8 +222,8 @@ page, which a link. -->
 - [x] (skipped: Komponenten und Daten werden je Kapitel kopiert, sobald eine Seite sie braucht; das Kapitelgerüst wächst mit) Kopien und Daten anlegen (QuellenCheck, Zufall, Sortieren, Ordnen, K-16-Hüllen, DiagrammAnsicht) und app.yaml mit Kapitelgerüst; Build grün
 - [x] WebsiteSimulation mit Generator und Tests bauen und die Musterseite websites/zurechtfinden schreiben
 <!-- tasks: pattern (2 added): the one page or screen that is the pattern for the others -->
-- [ ] Load skill `lernapps-learner-check` and do its learner check on the pattern page. Fix what it finds.
-- [ ] Do the subject check of skill `lernapps-learner-check` on the pattern page. Fix what it finds.
+- [x] Load skill `lernapps-learner-check` and do its learner check on the pattern page. Fix what it finds.
+- [x] Do the subject check of skill `lernapps-learner-check` on the pattern page. Fix what it finds.
 - [ ] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
       and wait. A change: change the pattern first.
 - [ ] Kapitel 1: Wiederholung Lesetechniken und Seite pruefen (QuellenCheck mit Unterseiten)

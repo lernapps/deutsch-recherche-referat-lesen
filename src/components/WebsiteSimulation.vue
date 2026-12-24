@@ -58,6 +58,7 @@ const props = defineProps<{
     suche: string;
     suchfeld: string;
     nichtsGefunden: string;
+    gefunden: string;
     startseite: string;
     weg: string;
     links: string;
@@ -141,6 +142,7 @@ function nimm(ref_: string): void {
           <span>{{ texte.suche }}</span>
           <input v-model="wort" type="search" :placeholder="texte.suchfeld" autocomplete="off" />
         </label>
+        <p v-if="wort.trim().length >= 3 && treffer.length" class="ws-gefunden">{{ texte.gefunden }}</p>
         <ul v-if="wort.trim().length >= 3" class="ws-treffer">
           <li v-for="s in treffer" :key="s.id">
             <button type="button" class="ws-link" @click="gehe(s.id)">{{ s.titel }}</button>
@@ -261,6 +263,9 @@ function nimm(ref_: string): void {
   background: var(--page-background);
   color: var(--page-text);
   font: inherit;
+}
+.ws-gefunden {
+  margin: 0;
 }
 .ws-treffer {
   margin: 0;

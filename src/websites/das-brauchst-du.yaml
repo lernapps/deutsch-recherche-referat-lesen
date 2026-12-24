@@ -2,6 +2,8 @@
 title: Das brauchst du hier
 description: Drei Arten zu lesen, die du auf Websites brauchst.
 recap: deutsch/lesetechniken
+recapTitles:
+  deutsch/lesetechniken: Lesetechniken
 scope: |
   Wiederholung der Lesetechniken: überfliegen, um zu sehen, worum es geht; gezielt suchen, um eine bestimmte Angabe zu
   finden; genau lesen, um jede Aussage zu verstehen.
@@ -17,14 +19,17 @@ blocks:
       - [gezielt suchen, "Du suchst eine bestimmte Angabe, etwa eine Uhrzeit."]
       - [genau lesen, "Du willst jede Aussage verstehen, bevor du sie nutzt."]
   - type: self-test
-    question: Du willst nur die Öffnungszeit am Sonntag wissen. Wie liest du?
+    question: Du hast drei Seiten über Biber gefunden und willst eine Zahl für dein Referat übernehmen. Wie gehst du vor?
     options:
-      - text: gezielt suchen
+      - text: Alle drei Seiten sofort genau von oben bis unten lesen.
+        correct: false
+        info: Das kostet viel Zeit, bevor du weißt, welche Seite passt.
+      - text: Die erste Zahl suchen, die du findest, und sie abschreiben.
+        correct: false
+        info: Ohne den Satz darum weißt du nicht, was die Zahl zählt.
+      - text: Überfliegen, die Zahl gezielt suchen, den Satz darum genau lesen.
         correct: true
-        info: Du hältst Ausschau nach „Sonntag“ und überspringst den Rest.
-      - text: alles genau lesen
+        info: Erst wählst du die Seite, dann findest du die Stelle, dann verstehst du sie.
+      - text: Nur die Überschriften lesen und daraus eine Zahl übernehmen.
         correct: false
-        info: Das kostet Zeit und bringt hier nichts.
-      - text: nur überfliegen
-        correct: false
-        info: Beim Überfliegen siehst du das Thema, aber selten die genaue Uhrzeit.
+        info: Überschriften nennen das Thema, selten die genaue Angabe.
