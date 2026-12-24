@@ -21,6 +21,25 @@
       "competencies": [
         "hypertexte-lesen"
       ]
+    },
+    {
+      "path": "tiefer-lesen/das-brauchst-du/",
+      "title": "Das brauchst du hier",
+      "recap": "deutsch/kernaussagen-wiedergeben"
+    },
+    {
+      "path": "tiefer-lesen/zwischen-den-zeilen/",
+      "title": "Zwischen den Zeilen lesen",
+      "competencies": [
+        "zwischen-den-zeilen-lesen"
+      ]
+    },
+    {
+      "path": "tiefer-lesen/vergleichen/",
+      "title": "Zwei Texte vergleichen",
+      "competencies": [
+        "texte-vergleichend-lesen"
+      ]
     }
   ]
 }
