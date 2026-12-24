@@ -1,0 +1,35 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Das brauchst du hier
+description: Drei Arten zu lesen, die du auf Websites brauchst.
+recap: deutsch/lesetechniken
+recapTitles:
+  deutsch/lesetechniken: Lesetechniken
+scope: |
+  Wiederholung der Lesetechniken: überfliegen, um zu sehen, worum es geht; gezielt suchen, um eine bestimmte Angabe zu
+  finden; genau lesen, um jede Aussage zu verstehen.
+blocks:
+  - type: text
+    text: |
+      Kannst du das schon? Ich kann je nach Ziel eine passende Lesetechnik wählen. Auf Websites brauchst du alle drei:
+  - type: table
+    caption: Lesetechniken
+    header: [Technik, Wann du sie nimmst]
+    rows:
+      - [überfliegen, "Du willst wissen, worum es geht und ob die Seite passt."]
+      - [gezielt suchen, "Du suchst eine bestimmte Angabe, etwa eine Uhrzeit."]
+      - [genau lesen, "Du willst jede Aussage verstehen, bevor du sie nutzt."]
+  - type: self-test
+    question: Du hast drei Seiten über Biber gefunden und willst eine Zahl für dein Referat übernehmen. Wie gehst du vor?
+    options:
+      - text: Alle drei Seiten sofort genau von oben bis unten lesen.
+        correct: false
+        info: Das kostet viel Zeit, bevor du weißt, welche Seite passt.
+      - text: Die erste Zahl suchen, die du findest, und sie abschreiben.
+        correct: false
+        info: Ohne den Satz darum weißt du nicht, was die Zahl zählt.
+      - text: Überfliegen, die Zahl gezielt suchen, den Satz darum genau lesen.
+        correct: true
+        info: Erst wählst du die Seite, dann findest du die Stelle, dann verstehst du sie.
+      - text: Nur die Überschriften lesen und daraus eine Zahl übernehmen.
+        correct: false
+        info: Überschriften nennen das Thema, selten die genaue Angabe.

@@ -1,0 +1,124 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Deinen Beitrag prüfen
+description: "Die vier Fragen an eine Quelle drehen sich um: Du bist selbst die Quelle."
+competencies: [privatsphaere-im-netz]
+scope: |
+  Vier Fragen an den eigenen Beitrag: Wer sieht ihn? Wie lange bleibt er? Wozu teile ich ihn? Wen zeigt oder nennt er
+  außer mir? Urteil: „nicht teilen“, wenn Privates für alle sichtbar ist. „ändern“, wenn andere nicht gefragt wurden,
+  wenn Privates für die Freundesliste sichtbar ist oder ein Bild mit anderen oder mit dem eigenen Gesicht an alle geht. Sonst „so teilen“.
+blocks:
+  - type: section
+    id: einstieg
+    title: Erst prüfen, dann posten
+    blocks:
+      - type: single-choice
+        id: be-einstieg
+        text: "Ein Beitrag: „Kommt vorbei, ich wohne im Birkenweg 3“, sichtbar für alle. Was tust du?"
+        options:
+          - text: Ich teile ihn, denn meine Freunde sollen mich finden.
+            correct: false
+            info: Alle können die Adresse lesen, nicht nur deine Freunde.
+          - text: Ich teile ihn nicht und sage die Adresse direkt weiter.
+            correct: true
+            info: Wer sie braucht, bekommt sie, und Fremde lesen nichts.
+          - text: Ich teile ihn und lösche ihn nach einer Woche wieder.
+            correct: false
+            info: In einer Woche haben ihn viele gelesen.
+          - text: Ich teile ihn mit einem lustigen Bild dazu, dann ist er harmlos.
+            correct: false
+            info: Ein Bild ändert nichts an der Adresse.
+        explanation: Privates gehört nicht an alle.
+  - type: section
+    id: regel
+    title: Vier Fragen an dich
+    blocks:
+      - type: table
+        caption: Umgekehrter Quellen-Check
+        header: [Frage, Worauf du achtest]
+        rows:
+          - ["Wer sieht ihn?", "Freundesliste oder alle"]
+          - ["Wie lange bleibt er?", "Andere können ihn speichern"]
+          - ["Wozu teile ich ihn?", "informieren, unterhalten, verkaufen, überzeugen"]
+          - ["Wen zeigt er?", "Sind andere dabei, und haben sie zugestimmt?"]
+      - type: table
+        caption: Dein Urteil
+        header: [Urteil, Wann?]
+        rows:
+          - ["nicht teilen", "Privates, und alle sehen es"]
+          - [
+              "ändern",
+              "jemand ungefragt; Privates für die Freundesliste; für alle: Bild mit anderen oder mit deinem Gesicht",
+            ]
+          - ["so teilen", "nichts davon"]
+      - type: example
+        title: Zwei Beiträge
+        blocks:
+          - type: text
+            text: |
+              „Mein Bild vom Fluss, ohne Menschen“ an die Freundesliste: so teilen.
+
+              Dasselbe mit Toms Gesicht, ohne ihn zu fragen: ändern. Mit deiner Adresse für alle: nicht teilen.
+  - type: section
+    id: uebung
+    title: Prüfe die Beiträge
+    blocks:
+      - type: vue-component
+        id: be-check
+        component: BeitragsCheck
+        props:
+          daten: { data: beitraege-daten }
+          texte: { data: beitraege-texte }
+        examples:
+          accepted:
+            - { seed: 1, answer: { "wer": "alle", "dauer": "kurz", "wozu": "verkaufen", "wen": "ich", "urteil": "so" } }
+          rejected:
+            - {
+                seed: 1,
+                answer: { "wer": "alle", "dauer": "kurz", "wozu": "verkaufen", "wen": "ich", "urteil": "aendern" },
+              }
+      - type: single-choice
+        id: be-foto
+        text: "Pia erlaubt dir ein Foto für den Klassenchat, ihre Eltern auch. Dein Cousin bittet dich darum. Was tust du?"
+        options:
+          - text: "Ich schicke es ihm, denn erlaubt ist erlaubt."
+            correct: false
+            info: "Das Ja galt für den Klassenchat."
+          - text: "Ich frage noch einmal, weil es ein neuer Kreis ist."
+            correct: true
+            info: "Jedes Ja gilt nur so weit, wie gefragt wurde."
+          - text: "Ich schicke es ihm, wenn er es bald wieder löscht."
+            correct: false
+            info: "Ob er löscht, hast du nicht in der Hand."
+          - text: "Ich schicke nur einen Ausschnitt mit ihrem Gesicht."
+            correct: false
+            info: "Gerade am Gesicht erkennt man sie."
+        explanation: "Wer zu erkennen ist, entscheidet mit."
+      - type: open-task
+        answer: [text]
+        id: be-fall
+        task: "Im Klassenchat soll ein Foto vom Uferputz geteilt werden. Darauf sind Pia, Ali und Nele. Schreib drei Sätze: Was tust du vorher, was, wenn jemand Nein sagt, und was schreibst du darunter?"
+        points:
+          - {
+              text: "Alle, die zu erkennen sind, und ihre Eltern werden vorher gefragt.",
+              source: /privatsphaere/oeffentlich/#regel,
+            }
+          - { text: "Bei Nein: Bild nicht teilen oder die Person weglassen.", source: /privatsphaere/beitraege/#regel }
+          - { text: "Unter dem Bild steht nichts Privates.", source: /privatsphaere/oeffentlich/#regel }
+        solution: |
+          Ich frage zuerst Pia, Ali und Nele und ihre Eltern, ob ich das Foto im Klassenchat teilen darf. Sagt jemand Nein, schicke ich ein Bild ohne
+          diese Person oder gar keins. Darunter schreibe ich nur, dass wir das Ufer sauber gemacht haben.
+      - type: open-task
+        id: be-projekt
+        task: "Zum Abschluss des Projekttags: Du willst dein Referat als Plakat mit einem Foto der Gruppe teilen. Nenne in Stichwörtern eine geprüfte Quelle, deine drei Teile, eine Stichwortkarte und was du vor dem Teilen klärst."
+        answer: [text]
+        points:
+          - { text: "Quelle mit Wer und Wann, die du geprüft hast.", source: /websites/pruefen/#regel }
+          - { text: "Einleitung, Hauptteil, Schluss.", source: /referat/gliedern/#regel }
+          - { text: "Stichwörter statt Sätze auf der Karte.", source: /referat/vortragen/#regel }
+          - {
+              text: "Alle auf dem Foto und ihre Eltern fragen, Kreis nennen.",
+              source: /privatsphaere/oeffentlich/#regel,
+            }
+        solution: |
+          Quelle: Flussamt, Zählung März. Teile: Frage nach den nächtlichen Baumfällern; Nahrung, Damm, Schutz; Zusammenfassung
+          und Quelle. Karte: 12 Tiere – 4 Familien – März. Vorher: alle und ihre Eltern fragen, ob das Plakat ins Schulhaus darf.

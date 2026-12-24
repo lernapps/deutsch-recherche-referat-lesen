@@ -1,0 +1,107 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Die passende Skizze
+description: Mindmap, Ursache und Folge oder zeitliche Abfolge wählen.
+competencies: [textinhalt-visualisieren]
+scope: |
+  Die Form der Skizze hängt vom Text ab: Eine Mindmap ordnet Teile eines Themas. Pfeile von Ursache zu Folge zeigen,
+  warum etwas geschieht. Eine Reihe von Pfeilen zeigt die zeitliche Abfolge.
+blocks:
+  - type: section
+    id: einstieg
+    title: Teile oder Pfeile?
+    blocks:
+      - type: single-choice
+        id: sk-wahl
+        text: "Ein Text erklärt: Regen fällt, der Fluss steigt, der Weg wird gesperrt. Welche Skizze passt?"
+        options:
+          - text: "Eine Mindmap mit den Ästen „Regen“, „Fluss“ und „Weg“."
+            correct: false
+            info: "Die drei sind keine Teile eines Themas, sie folgen aufeinander."
+          - text: "Pfeile von Ursache zu Folge, also eine Kette."
+            correct: true
+            info: "Jeder Schritt bewirkt den nächsten."
+          - text: "Eine Zeitleiste mit drei Uhrzeiten ohne Pfeile."
+            correct: false
+            info: "Uhrzeiten nennt der Text nicht, und das Bewirken fehlt."
+          - text: "Zwei Spalten, „Wetter“ links und „Stadt“ rechts."
+            correct: false
+            info: "So geht die Verbindung verloren."
+        explanation: "Die Skizze zeigt, wie die Aussagen zusammenhängen."
+  - type: section
+    id: regel
+    title: Drei Formen
+    blocks:
+      - type: definition
+        term: Strukturskizze
+        explanation: "Eine Zeichnung mit Stichwörtern und Linien oder Pfeilen, die zeigt, wie Aussagen zusammenhängen."
+      - type: table
+        caption: Welche Form wann?
+        header: [Im Text steht, Skizze]
+        rows:
+          - ["Teile und Beispiele eines Themas", "Mindmap"]
+          - ["„weil“, „deshalb“, „dadurch“", "Ursache → Folge"]
+          - ["„zuerst“, „dann“, „zum Schluss“", "Abfolge von Schritten"]
+      - type: example
+        title: Beispiel und Gegenbeispiel
+        blocks:
+          - type: text
+            text: |
+              „Die Brücke ist nass, deshalb ist sie glatt.“ → Pfeil: nass → glatt.
+
+              „Die Brücke hat drei Bögen und ein Geländer.“ Hier bewirkt nichts etwas: Das sind Teile, also Mindmap.
+  - type: section
+    id: uebung
+    title: Skizziere
+    blocks:
+      - type: ordering
+        id: sk-ursache
+        text: "„Der Uferweg ist seit Montag gesperrt. Am Sonntag stand das Wasser knöchelhoch auf ihm. Am Samstag hatte es den ganzen Tag gegossen, und Herr Weide trug seine grüne Jacke. In der Nacht stieg die Flusse um einen halben Meter.“ Baue die Kette von der ersten Ursache zur letzten Folge. Eine Angabe im Text ist keine Ursache."
+        items:
+          - Es regnet den ganzen Tag.
+          - Die Flusse steigt um einen halben Meter.
+          - Wasser steht auf dem Uferweg.
+          - Der Weg wird gesperrt.
+        explanation: Die Reihenfolge im Text ist nicht die Reihenfolge des Geschehens. Die grüne Jacke bewirkt nichts.
+      - type: ordering
+        id: sk-abfolge
+        text: "„Die Weste bekommst du erst, wenn du dich am Steg angemeldet hast. Ins Boot darf nur, wer eine Weste trägt. Bezahlt wird, sobald das Boot wieder am Steg liegt.“ Skizziere die Schritte in der richtigen Folge."
+        items:
+          - Am Steg anmelden.
+          - Weste anziehen.
+          - Ins Boot steigen.
+          - Bezahlen.
+        explanation: Die Bedingungen im Text geben die Folge vor, auch ohne „zuerst“ und „dann“.
+      - type: single-choice
+        id: sk-pfeil
+        text: "„Das Ufer ist abgerutscht. Wochenlang waren viele Menschen auf dem Trampelpfad direkt am Wasser gelaufen.“ Wie zeichnest du den Zusammenhang?"
+        options:
+          - text: "viele Schritte am Wasser → Ufer rutscht ab"
+            correct: true
+            info: Was wochenlang vorher geschah, ist hier die Ursache.
+          - text: "Ufer rutscht ab → viele Schritte am Wasser"
+            correct: false
+            info: Die Menschen liefen schon vorher dort, nicht erst danach.
+          - text: "Ufer, Menschen, Wasser als drei Äste"
+            correct: false
+            info: Dann sieht man nicht, was was bewirkt hat.
+          - text: "Wasser → Trampelpfad → viele Menschen"
+            correct: false
+            info: Vom Abrutschen ist in dieser Kette gar nicht die Rede.
+        explanation: Die Reihenfolge der Sätze ist nicht immer die Reihenfolge des Geschehens.
+      - type: open-task
+        id: sk-referat
+        task: "Zeichne auf Papier eine Skizze zu diesem Text, wähle die Form selbst und schreib unten die Stichwörter auf: „Der Teichgleiter frisst Wasserlinsen. Er baut Nester aus Schilf. Die Jungen sind gestreift. Seine Flügel sind schmal, sein Schnabel ist blau.“ Nutze die Skizze dann als Gliederung für dein Referat."
+        answer: [text]
+        points:
+          - {
+              text: "Form passt: Mindmap, weil der Text Teile eines Themas nennt.",
+              source: /visualisieren/skizze/#regel,
+            }
+          - {
+              text: "Oberbegriffe wie Nahrung, Junge und Aussehen stehen über den Einzelheiten.",
+              source: /visualisieren/mindmap/#regel,
+            }
+          - { text: "Nur Stichwörter, keine ganzen Sätze.", kind: form }
+        solution: |
+          Mitte: Teichgleiter. Äste: Nahrung (Wasserlinsen), Junge (gestreift), Nest (aus Schilf), Aussehen (schmale Flügel,
+          blauer Schnabel). Für das Referat werden aus den Ästen die drei Punkte des Hauptteils.

@@ -1,0 +1,126 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Fragen vorbereiten
+description: Offene und geschlossene Fragen unterscheiden und ordnen.
+competencies: [interview]
+scope: |
+  Vor dem Interview steht das Ziel: Was will ich wissen? Offene Fragen laden zum Erzählen ein, geschlossene Fragen
+  lassen sich mit Ja, Nein, einem Wort oder einer Zahl beantworten. Man beginnt mit einer leichten Frage, geht vom Allgemeinen zum
+  Besonderen und schließt mit einer offenen Schlussfrage.
+blocks:
+  - type: section
+    id: einstieg
+    title: Zwei Fragen, zwei Antworten
+    blocks:
+      - type: single-choice
+        id: fg-einstieg
+        text: "Du willst für dein Referat etwas vom Alltag am Fluss erfahren. Welche Frage bringt dir am meisten?"
+        options:
+          - text: "Wie viele Tage in der Woche sind Sie am Fluss?"
+            correct: false
+            info: "Eine Zahl reicht."
+          - text: "Ist Ihre Arbeit am Wasser eher schwer oder eher leicht?"
+            correct: false
+            info: "Ein Wort reicht."
+          - text: "Wie sieht Ihr Tag am Fluss aus?"
+            correct: true
+            info: "Darauf erzählt die Person, und du bekommst Stoff."
+          - text: "Seit wann machen Sie diese Arbeit am Fluss?"
+            correct: false
+            info: "Eine Jahreszahl reicht, auch wenn die Frage mit W beginnt."
+        explanation: "Offene Fragen bringen Erzählungen. Ein W-Wort allein genügt nicht."
+  - type: section
+    id: regel
+    title: Offen, geschlossen und die Reihenfolge
+    blocks:
+      - type: definition
+        term: Geschlossene Frage
+        explanation: "Eine Frage, auf die ein Ja, ein Nein, ein Wort oder eine Zahl reicht."
+      - type: definition
+        term: Suggestivfrage
+        explanation: "Eine Frage, die die Antwort schon vorgibt, etwa „Sie finden doch auch …, oder?“"
+      - type: definition
+        term: Offene Frage
+        explanation: "Eine Frage, auf die ein Ja, ein Nein, ein Wort oder eine Zahl nicht reicht."
+      - type: table
+        caption: Zwei Arten
+        header: [Art, Erkennungsprobe]
+        rows:
+          - [offen, "Die Antwort braucht Erzählen. Oft mit Wie, Was, Warum."]
+          - [geschlossen, "Ja, Nein, ein Wort oder eine Zahl reichen."]
+      - type: note
+        title: Probe
+        blocks:
+          - type: text
+            text: Stell dir die kürzeste höfliche Antwort vor. Ist sie ein Wort oder eine Zahl, ist die Frage geschlossen.
+      - type: table
+        caption: Reihenfolge im Gespräch
+        header: [Teil, Beispiel]
+        rows:
+          - [leichter Einstieg, "Seit wann arbeiten Sie hier?"]
+          - [allgemein, "Was passiert am Fluss?"]
+          - [genauer, "Wie zählen Sie die Biber?"]
+          - [Schluss, "Was möchten Sie noch sagen?"]
+  - type: section
+    id: uebung
+    title: Sortiere und ordne
+    blocks:
+      - type: vue-component
+        id: fg-sortieren
+        component: Sortieren
+        props:
+          runden: { data: sortieren }
+          auswahl: fragen
+          anzahl: 6
+          texte:
+            karte: Wohin gehört jede Frage?
+            falsch: "Noch nicht: {n} Karte(n) falsch. Zum Beispiel liegt „{karte}“ nicht bei „{gewaehlt}“. {hinweis}"
+            unbeantwortet: Lege jede Frage in ein Fach.
+            grenzfall: Knifflige Fragen
+        examples:
+          accepted:
+            - {
+                seed: 1,
+                answer: { "o6": "offen", "o2": "offen", "z1": "zu", "o5": "offen", "o4": "offen", "g1": "offen" },
+              }
+          rejected:
+            - {
+                seed: 1,
+                answer: { "o6": "zu", "o2": "offen", "z1": "zu", "o5": "offen", "o4": "offen", "g1": "offen" },
+              }
+      - type: ordering
+        id: fg-ordnen
+        text: "Bring die vier Fragen an Frau Dorn in eine gute Reihenfolge für das Gespräch."
+        items:
+          - "Seit wann arbeiten Sie beim Flussamt?"
+          - "Was geschieht im Lauf eines Jahres am Fluss?"
+          - "Woran erkennen Sie, dass ein Biberrevier bewohnt ist?"
+          - "Was sollten wir unbedingt noch wissen?"
+        explanation: Leichter Einstieg, dann allgemein, dann genauer, zum Schluss offen für alles Weitere.
+      - type: single-choice
+        id: fg-umbauen
+        text: "„Ist die Flusse gefährlich?“ Wie wird daraus eine offene Frage, die nichts vorgibt?"
+        options:
+          - text: "Wie oft im Jahr ist die Flusse gefährlich?"
+            correct: false
+            info: "Eine Zahl reicht."
+          - text: "Wodurch kann die Flusse für Menschen gefährlich werden?"
+            correct: true
+            info: "Jetzt muss die Person erklären."
+          - text: "Warum ist die Flusse denn so schrecklich gefährlich?"
+            correct: false
+            info: "Offen, aber die Frage gibt die Antwort schon vor."
+          - text: "Welche Stelle an der Flusse ist die gefährlichste?"
+            correct: false
+            info: "Ein Ortsname reicht."
+        explanation: "Offen ist eine Frage, die zum Erzählen bringt und nichts vorgibt."
+      - type: open-task
+        answer: [text]
+        id: fg-eigene
+        task: "Du willst Herrn Weide nach seiner Arbeit am Wasser fragen. Schreib drei Fragen in der richtigen Reihenfolge: eine leichte zum Einstieg, eine offene zu seiner Arbeit, eine Schlussfrage."
+        points:
+          - { text: "Drei Fragen in der Folge Einstieg, Hauptfrage, Schluss.", source: /interview/fragen/#regel }
+          - { text: "Mindestens die Hauptfrage ist offen.", source: /interview/fragen/#regel }
+          - { text: "Höflich mit „Sie“ formuliert.", kind: form }
+        solution: |
+          Seit wann lesen Sie die Messlatte ab? Wie läuft ein Morgen am Fluss bei Ihnen ab? Was sollten wir unbedingt noch
+          wissen?

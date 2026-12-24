@@ -1,0 +1,35 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Das brauchst du hier
+description: "Titel, Achsen und Werte eines Säulendiagramms lesen."
+recap: deutsch/diagramme-lesen
+recapTitles:
+  deutsch/diagramme-lesen: Tabellen und Diagramme lesen
+scope: |
+  Wiederholung: Zuerst liest man den Titel, dann, was die Achsen zeigen, dann die einzelnen Werte. Die Höhe einer Säule
+  liest man am Rand ab.
+blocks:
+  - type: text
+    text: |
+      Kannst du das schon? Ich kann aus einem Säulendiagramm einen Wert ablesen und sagen, was er zählt.
+  - type: table
+    caption: Ein Diagramm in drei Schritten
+    header: [Schritt, Frage]
+    rows:
+      - [Titel, "Worum geht es?"]
+      - [Achsen, "Was steht unten, was zählt die Höhe?"]
+      - [Werte, "Wie hoch ist jede Säule? Lies am linken Rand ab."]
+  - type: self-test
+    question: "Ein Säulendiagramm zählt Kanus: 2024 reicht die Säule bis 12, 2025 bis 18. Welche Aussage stimmt?"
+    options:
+      - text: "2025 waren es 6 Kanus mehr als im Jahr davor."
+        correct: true
+        info: "18 minus 12 ergibt 6."
+      - text: "2025 waren es anderthalb Mal so viele Säulen."
+        correct: false
+        info: "Gezählt werden Kanus, nicht Säulen."
+      - text: "2025 waren es 18 Kanus mehr als im Jahr davor."
+        correct: false
+        info: "18 ist die ganze Höhe, nicht der Zuwachs."
+      - text: "In beiden Jahren zusammen waren es 18 Kanus."
+        correct: false
+        info: "Zusammen wären es 30."

@@ -1,0 +1,53 @@
+# Quellentypen (K-11). `website` mit Unterseiten ist neu für E24.
+- id: website
+  name: Website
+  adresse: true
+  datumWort: "Stand:"
+  impressumWort: "Verantwortlich:"
+  anschrift: "Uferweg 4, Flussdorf"
+  autorLeer: "Wir sind ein Team aus Flussdorf."
+  fussLeer: "Datenschutz · Kontaktformular"
+  stellen:
+    - { rolle: kopf, name: Überschrift, seite: Start }
+    - { rolle: text, name: Text, seite: Start }
+    - { rolle: rand, name: Seitenrand, seite: Start }
+    - { rolle: autor, name: "Wer wir sind", seite: Über uns }
+    - { rolle: beleg, name: "Woher wir das wissen", seite: Über uns }
+    - { rolle: datum, name: Datumszeile, seite: Aktuelles }
+    - { rolle: fuss, name: Impressum, seite: Impressum }
+# Interviewpartner als Quelle (neu für E24). „Belege“ heißt hier: eigene Messung oder eigene Erfahrung.
+- id: interview
+  name: Gespräch
+  adresse: false
+  datumWort: "Gespräch:"
+  impressumWort: "Verantwortlich:"
+  autorLeer: "Eine Person, die am Ufer vorbeikommt."
+  fussLeer: "–"
+  belegLeer: "Das weiß ich einfach."
+  belegeAls: { genannt: messung, vage: erfahrung }
+  stellen:
+    - { rolle: kopf, name: Thema }
+    - { rolle: autor, name: "Wer antwortet" }
+    - { rolle: text, name: Antwort }
+    - { rolle: beleg, name: "Auf die Frage: Woher weißt du das?" }
+# Infografik (K-11): Wer = Herausgeber der Daten, Wann = Jahr der Erhebung, Belege = Quellenzeile.
+- id: infografik
+  name: Infografik
+  adresse: false
+  datumWort: "Erhoben:"
+  impressumWort: "Herausgeber:"
+  anschrift: "Flussdorf"
+  autorLeer: "Ohne Angabe eines Herausgebers"
+  fussLeer: "Teilen · Speichern"
+  belegLeer: "Ohne Quellenzeile"
+  datumWerte: { neu: "2025", alt: "2016", kein: "Ohne Jahresangabe" }
+  vageText: "Quelle: Internet"
+  randText: "Alles ausgedacht."
+  stellen:
+    - { rolle: kopf, name: Titel }
+    - { rolle: text, name: Text zur Grafik }
+    - { rolle: autor, name: Herausgeber }
+    - { rolle: datum, name: Stand der Zahlen }
+    - { rolle: beleg, name: Quellenzeile }
+    - { rolle: rand, name: Rand }
+    - { rolle: fuss, name: Fuß der Grafik }

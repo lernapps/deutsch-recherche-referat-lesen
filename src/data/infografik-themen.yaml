@@ -1,0 +1,29 @@
+# Erfundene Themen für die Infografik (InfografikLeser). Alle Zahlen erzeugt die Komponente.
+- id: enten
+  titel: Gummienten im Flussrennen
+  dinge: Gummienten
+  derDinge: Gummienten
+  halbSatz: "{jahr} war jede zweite Gummiente gelb."
+  halbFrage: "Wie viele Gummienten waren {jahr} gelb?"
+  herausgeber: Entenklubs Flussdorf
+- id: kanus
+  titel: Kanus beim Verleih
+  dinge: ausgeliehene Kanus
+  derDinge: ausgeliehenen Kanus
+  halbSatz: "{jahr} war jedes zweite ausgeliehene Kanu rot."
+  halbFrage: "Wie viele rote Kanus wurden {jahr} ausgeliehen?"
+  herausgeber: Bootsverleihs am Steg
+- id: saecke
+  titel: Uferputz an der Flusse
+  dinge: volle Müllsäcke
+  derDinge: vollen Müllsäcke
+  halbSatz: "{jahr} war in jedem zweiten Sack vor allem Plastik."
+  halbFrage: "In wie vielen Säcken war {jahr} vor allem Plastik?"
+  herausgeber: Uferputz-Teams Flussdorf
+- id: reiher
+  titel: Graureiher am Ufer
+  dinge: gezählte Graureiher
+  derDinge: gezählten Graureiher
+  halbSatz: "{jahr} war jeder zweite gezählte Graureiher ein Jungtier."
+  halbFrage: "Wie viele der Graureiher waren {jahr} Jungtiere?"
+  herausgeber: Vogelvereins Flussdorf

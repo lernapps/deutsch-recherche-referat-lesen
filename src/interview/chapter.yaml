@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Interview
+summary: Fragen vorbereiten, nachfragen und auswerten.
+pages: [das-brauchst-du, fragen, fuehren, auswerten]
+selfAssessment:
+  pages:
+    - exercises:
+        - /interview/fragen/#fg-sortieren
+        - /interview/fuehren/#fu-paare
+        - /interview/auswerten/#aw-quelle

@@ -1,0 +1,221 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Auf einer Website finden
+description: Menü, Links, Suchfeld und Impressum nutzen, um gezielt eine Angabe zu finden.
+competencies: [hypertexte-lesen]
+scope: |
+  Eine Website liest man nicht von oben bis unten. Man sucht gezielt: zuerst das Menü lesen und überlegen, unter
+  welchem Punkt die Angabe steht, dann Links im Text folgen, dann das Suchfeld nutzen. Wer für die Website
+  verantwortlich ist, steht im Impressum, meist ganz unten. Teile einer Website: Startseite, Menü, Unterseite, Link,
+  Suchfeld, Impressum.
+blocks:
+  - type: section
+    id: einstieg
+    title: Such einmal los
+    blocks:
+      - type: text
+        text: |
+          Für dein Referat brauchst du Angaben von Websites. Auf dieser Seite lernst du, sie **gezielt zu finden**,
+          ohne alles zu lesen. Wie beim gezielten Suchen in einem Text schaust du nur nach dem, was du brauchst. Klick dich
+          durch die erfundene Website: oben das Menü, ganz unten die Fußzeile. Tippe dann den **Satz** an, der die Frage
+          beantwortet, und drücke „Prüfen“.
+      - type: vue-component
+        id: zf-los
+        component: WebsiteSimulation
+        props:
+          websites: { data: websites }
+          art: menue
+          texte: &texte
+            auftrag: Deine Suchaufträge
+            antwort: "Deine Antwort:"
+            offen: noch kein Satz angetippt
+            nutze: Jetzt Antwort
+            menue: Menü
+            suche: Suchfeld
+            suchfeld: Wort eingeben
+            nichtsGefunden: Keine Seite gefunden. Versuch ein anderes, einzelnes Wort.
+            gefunden: "Gefundene Seiten:"
+            startseite: Startseite
+            weg: "Dein Weg:"
+            links: "Weiter:"
+            falscheSeite:
+              "Antwort {n}: Du bist auf der Seite „{seite}“. „{angabe}“ beantwortet die Frage nicht. Unter welchem
+              Menüpunkt oder mit welchem Suchwort würdest du die Angabe finden? {hinweis} Kürzester Weg: {kurz}."
+            falscheAngabe:
+              "Antwort {n}: Die Seite „{seite}“ ist gut gewählt, aber „{angabe}“ ist nicht gefragt. Vergleiche den Satz
+              mit der Frage. {hinweis} Kürzester Weg: {kurz}."
+            unbeantwortet: Tippe zuerst zu jeder Frage einen Satz an.
+        examples:
+          accepted:
+            - seed: 1
+              answer: { funde: [besuch.eintritt], weg: [start, besuch] }
+          rejected:
+            - seed: 1
+              answer: { funde: [besuch.sonntag], weg: [start, besuch] }
+  - type: section
+    id: regel
+    title: So ist eine Website gebaut
+    blocks:
+      - type: definition
+        term: Unterseite
+        explanation: "Eine Seite der Website zu einem Thema."
+      - type: definition
+        term: Link
+        explanation: "Ein Wort oder Knopf, der dich an eine andere Stelle bringt."
+      - type: text
+        text: |
+          Eine Website ist wie ein Haus mit vielen Zimmern. Du gehst nicht durch alle Zimmer, sondern liest erst die
+          Schilder. Dein Fahrplan: **1.** Frage lesen. **2.** Menüpunkte überfliegen. **3.** Links folgen.
+          **4.** Suchfeld nutzen. **5.** Wer für die Website verantwortlich ist, steht im Impressum. Diese Teile hat eine Website:
+      - type: table
+        caption: Teile einer Website
+        header: [Teil, Wozu er dient]
+        rows:
+          - [Startseite, "die erste Seite, von hier geht es los"]
+          - [Menü, "die wichtigsten Bereiche auf einen Blick"]
+          - [Unterseite, "eine Seite zu einem Thema"]
+          - [Link, "Wort oder Knopf, der dich an eine andere Stelle bringt, im Text oft unterstrichen"]
+          - [Suchfeld, "durchsucht die Seiten nach einem Wort"]
+          - [Impressum, "sagt, wer für die Website verantwortlich ist"]
+          - [Fußzeile, "der Streifen ganz unten auf jeder Seite, oft mit dem Impressum"]
+      - type: definition
+        term: Menü
+        explanation: Die Liste der wichtigsten Bereiche einer Website, meist oben.
+      - type: definition
+        term: Impressum
+        explanation: Die Seite, auf der steht, wer für eine Website verantwortlich ist. Du findest sie meist ganz unten.
+      - type: example
+        title: Beispiel
+        blocks:
+          - type: text
+            text: |
+              Auf der Website eines Zoos willst du wissen, wann die Otter gefüttert werden. Du liest das Menü und
+              überlegst: Eine Fütterung ist ein Termin. Also klickst du „Programm“. Steht dort nichts, nimmst du das
+              Suchfeld und das Wort „Otter“.
+      - type: note
+        title: Typischer Fehler
+        blocks:
+          - type: text
+            text: |
+              Auf der Startseite alles lesen und aufgeben. Oder die erstbeste ähnliche Zahl nehmen: Eine Führung am
+              Sonntag ist nicht dasselbe wie die Öffnungszeit am Sonntag. Lies genau, **wonach** gefragt ist.
+  - type: section
+    id: uebung
+    title: Übung
+    blocks:
+      - type: matching
+        id: zf-teile
+        text: Du bist auf der Website eines Vereins. Welcher Teil hilft dir jeweils?
+        pairs:
+          - left: Du willst dem Verein einen Brief schreiben und brauchst die Anschrift der Verantwortlichen.
+            right: Impressum
+          - left: Du weißt nicht, auf welcher Seite etwas über Gewitter steht.
+            right: Suchfeld
+          - left: Du willst sehen, was der Verein alles anbietet.
+            right: Menü
+          - left: Mitten in einem Satz ist das Wort „Ausleihe“ unterstrichen.
+            right: Link im Text
+        explanation: Das Menü gibt den Überblick, ein Link führt weiter, das Suchfeld findet Wörter, das Impressum nennt Verantwortliche.
+      - type: single-choice
+        id: zf-bad
+        text:
+          "Die Website eines Schwimmbads hat die Menüpunkte Öffnungszeiten, Aktuelles, Preise und Über uns. Du willst
+          wissen, ob das Becken heute wegen eines Rohrbruchs zu ist. Wo liest du zuerst?"
+        options:
+          - text: Öffnungszeiten
+            correct: false
+            info: Dort steht die Regel für jede Woche. Ein Schaden von heute ist eine Ausnahme.
+          - text: Aktuelles
+            correct: true
+            info: Ausnahmen und Neues von heute stehen dort.
+          - text: Preise
+            correct: false
+            info: Dort steht, was der Eintritt kostet.
+          - text: Über uns
+            correct: false
+            info: Dort stellt sich das Bad vor. Das ändert sich nicht jeden Tag.
+        explanation: Frage dich, ob du die Regel oder eine Ausnahme suchst.
+      - type: text
+        text: "Nicht jede Seite steht im Menü. Manche erreichst du über ein unterstrichenes Wort, einen **Link**, im Text."
+      - type: vue-component
+        id: zf-link
+        component: WebsiteSimulation
+        props:
+          websites: { data: websites }
+          art: link
+          texte: *texte
+        examples:
+          accepted:
+            - seed: 1
+              answer: { funde: [cafe.zeiten], weg: [start, veranstaltungen, cafe] }
+          rejected:
+            - seed: 1
+              answer: { funde: [besuch.sonntag], weg: [start, besuch] }
+      - type: text
+        text: "Manche Seiten haben weder Menüpunkt noch Link. Dann hilft nur das **Suchfeld**: Gib ein Wort aus deiner Frage ein."
+      - type: vue-component
+        id: zf-suche
+        component: WebsiteSimulation
+        props:
+          websites: { data: websites }
+          art: suche
+          texte: *texte
+        examples:
+          accepted:
+            - { seed: 1, answer: { "funde": ["verlorenes.schuhe"], "weg": ["start", "verlorenes"] } }
+          rejected:
+            - { seed: 1, answer: { "funde": ["training.kinder"], "weg": ["start"] } }
+      - type: text
+        text: "Jetzt brauchst du **zwei** Angaben von verschiedenen Seiten, und erst beide zusammen helfen dir weiter."
+      - type: vue-component
+        id: zf-zwei
+        component: WebsiteSimulation
+        props:
+          websites: { data: websites }
+          art: zwei
+          texte: *texte
+        examples:
+          accepted:
+            - {
+                seed: 1,
+                answer:
+                  { "funde": ["training.jugend", "sicherheit.weste"], "weg": ["start", "training", "sicherheit"] },
+              }
+          rejected:
+            - { seed: 1, answer: { "funde": ["training.kinder", "training.kinder"], "weg": ["start"] } }
+      - type: single-choice
+        id: zf-widerspruch
+        text:
+          "Auf einer Museumswebsite steht unter „Besuch planen“: Sonntags 10 bis 16 Uhr. Unter „Aktuelles“ steht: Diesen
+          Sonntag wegen Rohrbruchs geschlossen. Was tust du am Sonntag?"
+        options:
+          - text: Ich gehe hin, denn die Öffnungszeit steht unter „Besuch planen“.
+            correct: false
+            info: Dort steht die Regel. Die Nachricht unter „Aktuelles“ ändert sie für diesen Sonntag.
+          - text: Ich traue der Website nicht, weil sie sich widerspricht.
+            correct: false
+            info: Es ist kein Widerspruch. Eine Angabe nennt die Regel, die andere die Ausnahme.
+          - text: Ich bleibe zu Hause, denn die neue Nachricht gilt für diesen Sonntag.
+            correct: true
+            info: Die Ausnahme für einen Tag geht der Regel für jede Woche vor.
+          - text: Ich gehe erst um 16 Uhr, weil dann beide Angaben passen.
+            correct: false
+            info: Geschlossen ist den ganzen Sonntag.
+        explanation: Lies zwei Angaben zusammen. Eine aktuelle Ausnahme gilt vor der allgemeinen Regel.
+      - type: text
+        text: |
+          Du findest jetzt Angaben. Auf der nächsten Seite prüfst du, ob du einer Website **trauen** kannst.
+      - type: open-task
+        id: zf-offen
+        task: "Du willst auf der Website eines Tierparks wissen, ob Hunde mitkommen dürfen. Im Menü stehen Start, Tiere, Preise und Über uns. Beschreib in zwei Sätzen deinen Suchweg und was du tust, wenn er nicht klappt."
+        answer: [text]
+        points:
+          - {
+              text: "Du nennst zuerst einen passenden Menüpunkt oder Link und warum.",
+              source: /websites/zurechtfinden/#regel,
+            }
+          - {
+              text: "Du nennst das Suchfeld mit einem Wort als nächsten Schritt.",
+              source: /websites/zurechtfinden/#regel,
+            }
+        solution: |
+          Zuerst schaue ich unter „Preise“, weil dort oft Regeln zum Eintritt stehen. Steht dort nichts, gebe ich im Suchfeld „Hund“ ein.

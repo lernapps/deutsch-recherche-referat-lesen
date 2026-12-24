@@ -1,0 +1,38 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Das brauchst du hier
+description: Wissen, wozu du Medien nutzt.
+recap: deutsch/eigene-mediennutzung
+recapTitles:
+  deutsch/eigene-mediennutzung: Eigene Mediennutzung
+scope: |
+  Wiederholung: Man nutzt Medien zu verschiedenen Zwecken, zum Beispiel sich informieren, sich unterhalten, mit
+  anderen Kontakt halten oder etwas zeigen.
+blocks:
+  - type: text
+    text: |
+      Kannst du das schon? Ich kann sagen, wozu ich ein Medium nutze.
+  - type: table
+    caption: Wozu man ein Medium nutzt
+    header: [Zweck, Beispiel]
+    rows:
+      - [informieren, "Nachsehen, wann das Uferfest ist"]
+      - [unterhalten, "Ein lustiges Video ansehen"]
+      - [Kontakt halten, "Mit der Klasse schreiben"]
+      - [zeigen, "Ein Bild der eigenen Zeichnung teilen"]
+      - [verkaufen, "Das alte Fahrrad anbieten"]
+      - [überzeugen, "Für den Uferputz werben"]
+  - type: self-test
+    question: "Du stellst einen Text ins Netz: „Warum wir am Ufer keinen Müll liegen lassen sollten.“ Wozu nutzt du das Medium?"
+    options:
+      - text: "Um andere zu überzeugen."
+        correct: true
+        info: "Du willst, dass sie etwas tun oder lassen."
+      - text: "Um dich zu informieren."
+        correct: false
+        info: "Du gibst etwas, du suchst nichts."
+      - text: "Um etwas zu verkaufen."
+        correct: false
+        info: "Du bietest nichts an."
+      - text: "Um Kontakt zu halten."
+        correct: false
+        info: "Es geht nicht um ein Gespräch mit Bekannten."

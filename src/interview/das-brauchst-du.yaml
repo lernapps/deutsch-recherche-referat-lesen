@@ -1,0 +1,35 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Das brauchst du hier
+description: Beim Zuhören Stichwörter und Zitate mitschreiben.
+recap: deutsch/mitschreiben
+recapTitles:
+  deutsch/mitschreiben: Mitschreiben beim Zuhören
+scope: |
+  Wiederholung: Beim Zuhören notiert man Stichwörter statt ganzer Sätze, nutzt Abkürzungen und schreibt wörtliche
+  Zitate genau mit Anführungszeichen auf.
+blocks:
+  - type: text
+    text: |
+      Kannst du das schon? Ich kann beim Zuhören kurz mitschreiben. Das brauchst du gleich beim Interview.
+  - type: table
+    caption: So schreibst du mit
+    header: [Du notierst, Beispiel]
+    rows:
+      - [Stichwörter, "Biber – Familie – 4 – Flussamt zählt"]
+      - [Abkürzungen, "z. B. „J.“ für Jahr, „→“ für führt zu"]
+      - [Zitate, "„Wir zählen im März.“ mit Anführungszeichen, Wort für Wort"]
+  - type: self-test
+    question: "Frau Dorn sagt: „Im Sommer kommen sehr viele Kanus an den Biberburgen vorbei.“ Was notierst du als Stichwörter?"
+    options:
+      - text: "Sommer → viele Kanus an Biberburgen"
+        correct: true
+        info: Kurz, mit den wichtigen Wörtern und der Verbindung.
+      - text: "Im Sommer kommen sehr viele Kanus an den Biberburgen vorbei."
+        correct: false
+        info: Ganze Sätze zu schreiben dauert, und du verpasst die nächste Aussage.
+      - text: "Sommer, sehr, viele, kommen, vorbei"
+        correct: false
+        info: Die Füllwörter helfen nicht. Es fehlt, worum es geht.
+      - text: "Biber sind im Sommer schön"
+        correct: false
+        info: Das hat sie nicht gesagt. Notizen geben wieder, was gesagt wurde.

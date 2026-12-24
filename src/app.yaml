@@ -1,0 +1,20 @@
+# yaml-language-server: $schema=../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+format: 2
+subject: deutsch
+title: Recherche, Interview und Referat
+intro: |
+  In Flussdorf ist Projekttag: **Leben am Fluss**. Du hältst ein Referat und führst dafür ein Interview. Du
+  findest Material, prüfst jede Quelle, ordnest den Stoff und trägst ihn vor. Alle Websites, Personen, Zahlen und
+  Einrichtungen in dieser App sind erfunden. Die App fragt nichts über dich und sendet nichts.
+languages: [de]
+chapters: [websites, tiefer-lesen, infografiken, visualisieren, interview, referat, privatsphaere]
+scope:
+  text: |
+    Die App übt, ein Referat vorzubereiten: auf Websites Angaben finden, Quellen mit vier Fragen prüfen (Wer? Wann?
+    Wozu? Belege?), zwischen den Zeilen lesen, Texte vergleichen, Infografiken auswerten, Inhalte in Mindmaps und
+    Strukturskizzen ordnen, ein Interview führen, ein Referat gliedern und vortragen, eigene Daten und die Rechte
+    anderer schützen. Alle Websites, Personen, Zahlen und Einrichtungen sind erfunden.
+  out:
+    - Präsentation mit Folien
+    - Quellen korrekt angeben, Falschmeldungen und Algorithmen
+    - Rechtsberatung

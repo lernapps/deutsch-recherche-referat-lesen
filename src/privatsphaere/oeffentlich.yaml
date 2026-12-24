@@ -1,0 +1,129 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Was sehen andere?
+description: Profileinstellungen lesen und Angaben richtig einordnen.
+competencies: [privatsphaere-im-netz]
+scope: |
+  In sozialen Netzwerken legt man fest, wer etwas sieht: die Freundesliste oder alle. Manches teilt man nicht
+  öffentlich (Adresse, Telefonnummer, Standort, Abwesenheit). Fotos, auf denen andere zu erkennen sind, teilt man nur,
+  wenn sie zugestimmt haben. Was geteilt ist, kann gespeichert und weitergeleitet werden.
+blocks:
+  - type: section
+    id: einstieg
+    title: Wer sieht was?
+    blocks:
+      - type: multiple-choice
+        id: oe-einstieg
+        text: "Leas Profil: Profilbild, für alle sichtbar: Lea im Trikot „SV Flussdorf“. Infozeile, für alle: „Training immer dienstags um 17 Uhr“. Beiträge nur für die Freundesliste. Was kann eine fremde Person erfahren?"
+        options:
+          - text: Wie Lea aussieht.
+            correct: true
+            info: Das Profilbild ist für alle sichtbar.
+          - text: Wo und wann man Lea antreffen kann.
+            correct: true
+            info: Verein und Trainingszeit zusammen verraten das.
+          - text: Was Lea gestern in einem Beitrag geschrieben hat.
+            correct: false
+            info: Beiträge sieht nur die Freundesliste.
+          - text: In welcher Straße Lea wohnt.
+            correct: false
+            info: Davon steht in diesem Profil nichts.
+        explanation: Einzelne Angaben verraten zusammen oft mehr als jede für sich.
+  - type: section
+    id: regel
+    title: Drei Arten von Angaben
+    blocks:
+      - type: table
+        caption: Vor dem Teilen
+        header: [Art, Beispiele]
+        rows:
+          - ["nicht öffentlich", "Adresse, Telefonnummer, Standort, wann niemand zu Hause ist"]
+          - ["nur mit Erlaubnis", "Fotos oder Videos, auf denen andere zu erkennen sind"]
+          - ["unbedenklich", "eigene Zeichnung, Bild vom Ort ohne Menschen"]
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: |
+              **Frag erst, dann poste.** Auch eine Klassengruppe zählt.
+              - Ist die abgebildete Person noch nicht 16, fragst du auch ihre Eltern.
+              - Ein Ja gilt nur für den Kreis, nach dem du gefragt hast.
+              - Gelöschtes kann schon jemand gespeichert haben.
+              - Unsicher? Frag Eltern oder eine Lehrkraft.
+  - type: section
+    id: uebung
+    title: Ordne ein
+    blocks:
+      - type: vue-component
+        id: oe-sortieren
+        component: Sortieren
+        props:
+          runden: { data: sortieren }
+          auswahl: daten
+          anzahl: 6
+          texte:
+            karte: Wohin gehört jede Karte?
+            falsch: "Noch nicht: {n} Karte(n) falsch. Zum Beispiel liegt „{karte}“ nicht bei „{gewaehlt}“. {hinweis}"
+            unbeantwortet: Lege jede Karte in ein Fach.
+            grenzfall: Knifflige Karten
+        examples:
+          accepted:
+            - {
+                seed: 1,
+                answer:
+                  { "d2": "nie", "d9": "nie", "e2": "erlaubnis", "e1": "erlaubnis", "f9": "frei", "g2": "erlaubnis" },
+              }
+          rejected:
+            - {
+                seed: 1,
+                answer:
+                  {
+                    "d2": "erlaubnis",
+                    "d9": "nie",
+                    "e2": "erlaubnis",
+                    "e1": "erlaubnis",
+                    "f9": "frei",
+                    "g2": "erlaubnis",
+                  },
+              }
+      - type: matching
+        id: oe-risiko
+        text: Harmlos gemeint, und doch verraten diese Beiträge etwas. Was jeweils?
+        pairs:
+          - left: "„Endlich Ferien, morgen geht’s zwei Wochen ans Meer!“"
+            right: Das Haus steht bald leer.
+          - left: Ein Selfie vor der Haustür mit der großen 7 und dem Straßenschild
+            right: Wo man wohnt.
+          - left: "„Wie jeden Freitag um fünf allein am Bootssteg.“"
+            right: Wann und wo man allein anzutreffen ist.
+          - left: Ein Bild vom neuen Handy mit lesbarem Zettel mit Nummer
+            right: Wie man anrufen kann.
+        explanation: Frag bei jedem Beitrag, was jemand Fremdes daraus schließen kann.
+      - type: single-choice
+        id: oe-loeschen
+        text: "Pia und ihre Eltern erlauben ein Foto im Klassenchat. Am Abend steht es in einer Gruppe des Sportvereins, weitergeleitet von Sami. Was stimmt?"
+        options:
+          - text: Sami durfte das, denn im Klassenchat war es erlaubt.
+            correct: false
+            info: Das Ja galt für einen bestimmten Kreis.
+          - text: Sami hätte vorher neu fragen müssen, auch Pias Eltern.
+            correct: true
+            info: Ein neuer Kreis braucht ein neues Ja. Löschen holt Kopien nicht sicher zurück.
+          - text: Es ist in Ordnung, solange Pias Name nicht dabeisteht.
+            correct: false
+            info: Pia ist auf dem Bild zu erkennen.
+          - text: Es ist egal, weil beide Gruppen aus Bekannten bestehen.
+            correct: false
+            info: Wer zu erkennen ist, entscheidet, wer das Bild bekommt.
+        explanation: Eine Erlaubnis gilt nur so weit, wie gefragt wurde.
+      - type: open-task
+        id: oe-offen
+        task: "Schau dir ein erfundenes Profil an: „Mia, 13, Schule am Wehr, jeden Montag 16 Uhr beim Rudern.“ Alles ist für alle sichtbar. Schreib zwei Dinge auf, die Mia ändern sollte, jeweils mit Grund."
+        answer: [text]
+        points:
+          - {
+              text: "Zwei Angaben, die verraten, wo und wann man Mia antrifft.",
+              source: /privatsphaere/oeffentlich/#regel,
+            }
+          - { text: "Zu jeder ein Grund, was Fremde damit tun könnten.", source: /privatsphaere/oeffentlich/#regel }
+        solution: |
+          Die Trainingszeit soll weg, weil Fremde dann wissen, wann Mia wo ist. Auch die Schule soll nur die Freundesliste sehen, weil man Mia dort finden kann.

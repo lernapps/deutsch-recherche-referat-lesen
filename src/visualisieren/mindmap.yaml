@@ -1,0 +1,127 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Eine Mindmap bauen
+description: Stichwörter an Oberbegriff, Äste und Unteräste hängen.
+competencies: [textinhalt-visualisieren]
+scope: |
+  Eine Mindmap hat das Thema in der Mitte, Äste mit Oberbegriffen und Unteräste. Jedes Stichwort hängt an dem Begriff,
+  zu dem es als Teil oder Beispiel gehört. Ein Beispiel steht tiefer als sein Oberbegriff.
+blocks:
+  - type: section
+    id: einstieg
+    title: Was ist oben?
+    blocks:
+      - type: text
+        text: |
+          Beim Zusammenfassen hast du [Kernaussagen](/tiefer-lesen/das-brauchst-du/) gefunden. Hier ordnest du Stichwörter, mit ausgedachten Tieren wie dem Wolkenhasen.
+      - type: single-choice
+        id: mm-ober
+        text: "Ein Oberbegriff fasst andere Wörter zusammen. Du sollst „Löwenzahn“, „Nahrung“ und „Wolkenhase“ ordnen. Was ist der Oberbegriff von Löwenzahn?"
+        options:
+          - text: Wolkenhase, denn er ist das Thema in der Mitte.
+            correct: false
+            info: Das Thema steht in der Mitte, aber zwischen ihm und Löwenzahn liegt noch eine Stufe.
+          - text: Nahrung, denn Löwenzahn ist etwas, das er frisst.
+            correct: true
+            info: So steht das Beispiel eine Stufe tiefer als sein Begriff.
+          - text: Löwenzahn, denn ein Wort braucht keinen Oberbegriff.
+            correct: false
+            info: In der Mindmap hängt jedes Wort an einem anderen.
+          - text: Es gibt keinen, die Wörter stehen nebeneinander.
+            correct: false
+            info: Sie sind nicht gleich allgemein. Nahrung ist allgemeiner als Löwenzahn.
+        explanation: Allgemeines steht nah an der Mitte, Einzelnes weiter außen.
+  - type: section
+    id: regel
+    title: Drei Ebenen
+    blocks:
+      - type: definition
+        term: Mindmap
+        explanation: "Eine Skizze mit dem Thema in der Mitte, Ästen für Oberbegriffe und Unterästen für Einzelnes."
+      - type: definition
+        term: Oberbegriff
+        explanation: Ein Wort, das mehrere andere zusammenfasst, so wie „Nahrung“ für Gras und Löwenzahn.
+      - type: table
+        caption: Von innen nach außen
+        header: [Ebene, "Beispiel: Biber"]
+        rows:
+          - [Mitte, Biber]
+          - [Ast, "Nahrung: Was frisst er?"]
+          - [Unterast, "im Winter"]
+          - [Stichwort, "Rinde"]
+      - type: note
+        title: Typischer Fehler
+        blocks:
+          - type: text
+            text: Ein Beispiel direkt an die Mitte hängen oder einen Oberbegriff unter einen anderen Ast schieben.
+  - type: section
+    id: uebung
+    title: Baue sie
+    blocks:
+      - type: matching
+        id: mm-fragen
+        text: In einer neuen Mindmap fehlen die Namen der Äste. Welcher passt zu welcher Wortgruppe?
+        pairs:
+          - left: Mücken, Käfer, Schnecken
+            right: Nahrung
+          - left: gelbe Kehle, lange Beine
+            right: Aussehen
+          - left: Schilf, alte Gräben
+            right: Lebensraum
+          - left: Störche, Hechte
+            right: Feinde
+        explanation: Ein Astname passt zu allen Wörtern darunter.
+      - type: vue-component
+        id: mm-bauen
+        component: Mindmap
+        props:
+          tiere: { data: mindmap }
+          texte: { data: mindmap-texte }
+        examples:
+          accepted:
+            - {
+                seed: 1,
+                answer:
+                  {
+                    fuchs: land,
+                    hecht: wasser,
+                    feinde: mitte,
+                    fuss: aussehen,
+                    nahrung: mitte,
+                    nase: aussehen,
+                    wasser: feinde,
+                    land: feinde,
+                    algen: nahrung,
+                    aussehen: mitte,
+                  },
+              }
+          rejected:
+            - {
+                seed: 1,
+                answer:
+                  {
+                    fuchs: mitte,
+                    hecht: wasser,
+                    feinde: mitte,
+                    fuss: aussehen,
+                    nahrung: mitte,
+                    nase: aussehen,
+                    wasser: feinde,
+                    land: feinde,
+                    algen: nahrung,
+                    aussehen: mitte,
+                  },
+              }
+      - type: open-task
+        id: mm-selbst
+        task: "Jetzt ohne Vorgaben. Lies: „Der Schilfkiebitz ruft bei Regen laut und am Abend leise. Seine Jungen schlüpfen im Mai und bleiben drei Wochen im Nest. Im Herbst zieht er nach Süden, im März kommt er zurück.“ Suche die Stichwörter, gib den Ästen selbst Namen, zeichne die Mindmap auf Papier und schreib sie unten auf."
+        answer: [text]
+        points:
+          - { text: "In der Mitte steht das Tier.", source: /visualisieren/mindmap/#regel }
+          - {
+              text: "Jeder Ast hat einen Namen, der zu allen Wörtern daran passt.",
+              source: /visualisieren/mindmap/#regel,
+            }
+          - { text: "Alle Angaben aus dem Text stehen als Stichwörter da.", source: /visualisieren/mindmap/#regel }
+        solution: |
+          Mitte: Schilfkiebitz. Stimme: laut bei Regen, leise am Abend. Junge: schlüpfen im Mai, drei Wochen im Nest.
+          Reise: im Herbst nach Süden, im März zurück.

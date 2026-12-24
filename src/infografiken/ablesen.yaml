@@ -1,0 +1,112 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Teile einer Infografik
+description: Werte ablesen und zwei Teile einer Infografik verknüpfen.
+competencies: [infografiken-auswerten]
+scope: |
+  Eine Infografik besteht aus Titel, Diagramm, Zeichen (Piktogrammen), kurzem Text und Quellenzeile. Ein Wert steht an
+  einer Stelle. Manche Fragen brauchen zwei Teile: zum Beispiel den Text und eine Säule.
+blocks:
+  - type: section
+    id: einstieg
+    title: Zwei Teile, eine Antwort
+    blocks:
+      - type: single-choice
+        id: ig-einstieg
+        text: "Unter einer Grafik steht: „2024 war jede zweite Gummiente gelb.“ Du willst wissen, wie viele gelbe Enten es 2024 waren. Was brauchst du?"
+        options:
+          - text: Nur den Satz unter der Grafik, denn dort steht die Zahl.
+            correct: false
+            info: Der Satz sagt einen Anteil, keine Anzahl.
+          - text: Den Satz und die Säule für 2024, beide zusammen.
+            correct: true
+            info: Die Säule sagt, wie viele Enten es waren. Der Satz sagt, welcher Teil davon gelb war.
+          - text: Nur die Säule für 2024, denn sie zählt alles.
+            correct: false
+            info: Die Säule zählt alle Enten, nicht nur die gelben.
+          - text: Die Quellenzeile, weil dort jede Zahl steht.
+            correct: false
+            info: Die Quellenzeile sagt, wer gezählt hat.
+        explanation: Erst beide Teile zusammen geben die Antwort.
+  - type: section
+    id: regel
+    title: Die Teile
+    blocks:
+      - type: definition
+        term: Infografik
+        explanation: "Titel, Diagramm, Zeichen und kurzer Text, die zusammen über ein Thema informieren."
+      - type: definition
+        term: Quellenzeile
+        explanation: "Die Zeile unter einer Grafik, die sagt, woher die Zahlen stammen."
+      - type: definition
+        term: Piktogramm
+        explanation: "Ein kleines Bild, das für eine Menge steht. Die Legende sagt, für wie viel."
+      - type: table
+        caption: Was steht wo?
+        header: [Teil, Das findest du dort]
+        rows:
+          - [Titel, "das Thema"]
+          - [Diagramm, "Werte zum Vergleichen"]
+          - [Zeichen, "eine Menge in Bildern, mit Angabe, wofür ein Zeichen steht"]
+          - [Text, "eine Besonderheit, oft zu einem Jahr"]
+          - [Quellenzeile, "wer die Zahlen erhoben hat und wann"]
+      - type: example
+        title: "Beispiel: verbinden"
+        blocks:
+          - type: text
+            text: |
+              Zeichen: „■ ■ ■“, ein Zeichen steht für 2. Das sind 6. Im Diagramm hat nur die Säule für 2023 die Höhe 6.
+              Also zeigt die Reihe das Jahr 2023.
+      - type: matching
+        id: ig-teile
+        text: Du hast eine Infografik über Störche. Wo findest du die Antwort?
+        pairs:
+          - left: Worum geht es überhaupt?
+            right: Titel
+          - left: In welchem Jahr gab es die meisten Störche?
+            right: Diagramm
+          - left: Wie viele Störche stehen für ein kleines Storchenbild?
+            right: Legende bei den Zeichen
+          - left: Wer hat die Störche gezählt?
+            right: Quellenzeile
+        explanation: Jeder Teil hat eine Aufgabe. Erst wenn du sie kennst, suchst du gezielt.
+  - type: section
+    id: uebung
+    title: Lies und verbinde
+    blocks:
+      - type: text
+        text: "Zuerst: Lies einen Wert aus **einem** Teil."
+      - type: vue-component
+        id: ig-ablesen
+        component: InfografikLeser
+        props:
+          themen: { data: infografik-themen }
+          art: ablesen
+          texte: { data: infografik-texte }
+        examples:
+          accepted:
+            - { seed: 1, answer: "2024" }
+          rejected:
+            - { seed: 1, answer: "2022" }
+      - type: text
+        text: "Jetzt brauchst du **zwei** Angaben: zwei Säulen oder eine Säule und den Text."
+      - type: vue-component
+        id: ig-verknuepfen
+        component: InfografikLeser
+        props:
+          themen: { data: infografik-themen }
+          art: verknuepfen
+          texte: { data: infografik-texte }
+        examples:
+          accepted:
+            - { seed: 1, answer: "2024" }
+          rejected:
+            - { seed: 1, answer: "2022" }
+      - type: open-task
+        id: ig-offen
+        task: "Eine Infografik zeigt eine Säule je Jahr für gezählte Störche und darunter den Satz „2024 war jeder zweite Storch ein Jungtier.“ Schreib auf, wie du herausfindest, wie viele Jungtiere es 2024 waren."
+        answer: [text]
+        points:
+          - { text: "Du liest zuerst die Säule für 2024 ab.", source: /infografiken/ablesen/#regel }
+          - { text: "Du nimmst den Satz dazu und halbierst den Wert.", source: /infografiken/ablesen/#regel }
+        solution: |
+          Ich lese die Höhe der Säule für 2024 ab. Der Satz sagt, dass die Hälfte Jungtiere waren. Also halbiere ich die Zahl.

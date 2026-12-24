@@ -1,0 +1,10 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Referat
+summary: Material auswählen, gliedern und frei vortragen.
+pages: [das-brauchst-du, sammeln, gliedern, vortragen]
+selfAssessment:
+  pages:
+    - exercises:
+        - /referat/sammeln/#sm-sortieren
+        - /referat/gliedern/#gl-ordnen
+        - /referat/vortragen/#vt-fehler

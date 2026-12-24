@@ -1,0 +1,35 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Das brauchst du hier
+description: Kurz vortragen und gezielt recherchieren.
+recap: [deutsch/kurzvortrag, deutsch/recherchieren]
+recapTitles:
+  deutsch/kurzvortrag: Kurzvortrag
+  deutsch/recherchieren: Recherchieren
+scope: |
+  Wiederholung: Beim Recherchieren sucht man mit passenden Suchwörtern und prüft, was man findet. Beim Kurzvortrag
+  spricht man frei mit Blickkontakt, deutlich und in passendem Tempo.
+blocks:
+  - type: text
+    text: |
+      Kannst du das schon? Ich kann mit Suchwörtern Material finden und kurz frei darüber sprechen.
+  - type: table
+    caption: Zwei Werkzeuge
+    header: [Aufgabe, So gehst du vor]
+    rows:
+      - [Recherchieren, "Frage in zwei bis drei Suchwörter fassen, Treffer prüfen, Quelle notieren."]
+      - [Kurz vortragen, "Langsam, laut genug, Blick in die Klasse, kurze Pausen."]
+  - type: self-test
+    question: "Du willst wissen, wie tief die Flusse an der Brücke ist. Welche Suchwörter helfen am besten?"
+    options:
+      - text: "Flusse Brücke Wassertiefe"
+        correct: true
+        info: "Drei Wörter, die Ort und Frage nennen."
+      - text: "Flusse Brücke Geschichte"
+        correct: false
+        info: "Das führt zum Bau, nicht zum Wasser."
+      - text: "Flüsse Tiefe Deutschland"
+        correct: false
+        info: "Viel zu weit."
+      - text: "Brücke Baujahr Tiefbau"
+        correct: false
+        info: "Gleiche Wortteile, anderes Thema."

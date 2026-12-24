@@ -1,0 +1,129 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Die Aussage der Grafik
+description: Die Grafik zusammenfassen, ohne mehr zu behaupten, als sie zeigt, und die Quelle prüfen.
+competencies: [infografiken-auswerten]
+scope: |
+  Die Aussage einer Grafik fasst alle Werte zusammen: wie sich die Zahl entwickelt und wo sie am höchsten ist. Zu weit
+  geht, wer Grafiken eine Vorhersage oder einen Grund entnimmt, der nicht darin steht. Zur Grafik gehört der
+  Quellen-Check: Wer hat gezählt, wann, wozu, welche Belege?
+blocks:
+  - type: section
+    id: einstieg
+    title: Was sagt die Grafik?
+    blocks:
+      - type: single-choice
+        id: ia-einstieg
+        text: "Eine Grafik zeigt gezählte Frösche: 2022: 20, 2023: 12, 2024: 8, 2025: 16. Jemand fasst zusammen: „Bis 2024 wurden es weniger, 2025 haben sie sich verdoppelt und sind so viele wie noch nie.“ Was ist falsch?"
+        options:
+          - text: Von 2022 bis 2024 sind es gar nicht weniger geworden.
+            correct: false
+            info: 20, 12, 8 sinkt jedes Mal.
+          - text: Verdoppelt haben sie sich 2025 nicht.
+            correct: false
+            info: Von 8 auf 16 ist das Doppelte.
+          - text: So viele wie noch nie sind es nicht, 2022 waren es mehr.
+            correct: true
+            info: 16 ist weniger als 20.
+          - text: Die Zahl für 2025 steht gar nicht in der Grafik.
+            correct: false
+            info: Sie steht mit 16 darin.
+        explanation: Prüfe jeden Teil einer Zusammenfassung an den Zahlen.
+  - type: section
+    id: regel
+    title: So fasst du zusammen
+    blocks:
+      - type: table
+        caption: In vier Schritten
+        header: [Schritt, Frage]
+        rows:
+          - ["Thema", "Worum geht es? Lies den Titel."]
+          - ["Verlauf", "Steigt, fällt oder wechselt die Zahl?"]
+          - ["Besonderes", "Wo ist sie am höchsten oder niedrigsten?"]
+          - ["Grenze", "Steht das wirklich in der Grafik, oder rate ich?"]
+          - ["Quelle", "Wer gibt sie heraus, von wann sind die Zahlen, und steht eine Quellenzeile da?"]
+      - type: example
+        title: "Beispiel: Störche 4, 6, 9, 7"
+        blocks:
+          - type: text
+            text: |
+              Gut: „Die Zahl stieg bis zum dritten Jahr und sank zuletzt. Am höchsten war sie im dritten Jahr.“
+
+              Zu weit: „Sie sank, weil es kälter wurde.“ Ein Grund steht in keiner Säule.
+  - type: section
+    id: uebung
+    title: Aussage und Quelle
+    blocks:
+      - type: vue-component
+        id: ia-aussage
+        component: InfografikLeser
+        props:
+          themen: { data: infografik-themen }
+          art: aussage
+          texte: { data: infografik-texte }
+        examples:
+          accepted:
+            - { seed: 1, answer: "richtig" }
+          rejected:
+            - { seed: 1, answer: "max" }
+      - type: single-choice
+        id: ia-quelle
+        text: "Unter einer Grafik über Fische steht nur: „Quelle: Internet“. Was tust du?"
+        options:
+          - text: Die Zahlen nehmen, weil die Grafik ordentlich aussieht.
+            correct: false
+            info: Aussehen sagt nichts darüber, wer gezählt hat.
+          - text: Nachsehen, wer gezählt hat, sonst nicht verwenden.
+            correct: true
+            info: "„Internet“ nennt niemanden und keine Zeit."
+          - text: Die Zahlen nehmen und als Quelle „Internet“ nennen.
+            correct: false
+            info: Damit kann niemand die Zahlen nachprüfen.
+          - text: Die Zahlen runden, dann ist ein Fehler weniger schlimm.
+            correct: false
+            info: Runden ändert nichts daran, woher die Zahlen kommen.
+        explanation: Stell an die Quellenzeile die Fragen Wer? Wann? Belege?
+      - type: text
+        text: "Jetzt der Quellen-Check an einer Grafik: Wer gibt die Grafik heraus, wie alt sind die Zahlen, und was sagt die Quellenzeile?"
+      - type: vue-component
+        id: ia-check
+        component: QuellenCheck
+        props:
+          themen: { data: quellenthemen }
+          quellentypen: { data: quellentypen }
+          meldungen: { data: meldungen }
+          checkfragen: { data: checkfragen }
+          bisKapitel: 3
+          aktiv: "wer,wann,belege"
+          typen: infografik
+        examples:
+          accepted:
+            - {
+                seed: 1,
+                answer:
+                  {
+                    "wer": { "wert": "fach", "stelle": "autor" },
+                    "wann": { "wert": "kein", "stelle": "datum" },
+                    "belege": { "wert": "vage", "stelle": "beleg" },
+                  },
+              }
+          rejected:
+            - {
+                seed: 1,
+                answer:
+                  {
+                    "wer": { "wert": "ohne", "stelle": "autor" },
+                    "wann": { "wert": "kein", "stelle": "datum" },
+                    "belege": { "wert": "vage", "stelle": "beleg" },
+                  },
+              }
+      - type: open-task
+        answer: [text]
+        id: ia-zwei-saetze
+        task: "Fasse diese Grafik in zwei Sätzen zusammen: „Gezählte Frösche am Teich: 2022: 6, 2023: 11, 2024: 15, 2025: 9. Quelle: Zählung der Naturschutzgruppe, 2025.“"
+        points:
+          - { text: "Der Verlauf stimmt: erst gestiegen, 2025 wieder gesunken.", source: /infografiken/aussage/#regel }
+          - { text: "Du nennst die Quelle oder wer gezählt hat.", source: /infografiken/aussage/#regel }
+          - { text: "Du gibst keinen Grund und keine Vorhersage an.", source: /infografiken/aussage/#regel }
+        solution: |
+          Die Zahl der gezählten Frösche stieg von 2022 bis 2024 und sank 2025 auf 9. Gezählt hat die
+          Naturschutzgruppe.

@@ -1,0 +1,170 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Das Gespräch führen
+description: Bei unklaren Antworten die passende Nachfrage wählen.
+competencies: [interview]
+scope: |
+  Im Interview hört man zu, fragt nach, wenn etwas unklar oder unvollständig ist, und bleibt höflich. Eine gute
+  Nachfrage zielt auf das, was noch fehlt, und führt nicht schon zur Antwort.
+blocks:
+  - type: section
+    id: einstieg
+    title: Zuhören, dann nachfragen
+    blocks:
+      - type: single-choice
+        id: fu-einstieg
+        text: "Du interviewst Frau Dorn, die Leiterin des Flussamts. Sie sagt: „Die Biber haben es hier nicht leicht.“ Was tust du?"
+        options:
+          - text: "Du gehst sofort zur nächsten Frage auf deiner Liste."
+            correct: false
+            info: Dann weißt du nicht, was „nicht leicht“ bedeutet.
+          - text: "Du fragst: „Was macht es ihnen schwer?“"
+            correct: true
+            info: Du holst, was in der Antwort noch fehlt.
+          - text: "Du sagst: „Also sind die Kanus schuld, oder?“"
+            correct: false
+            info: Damit legst du ihr eine Antwort in den Mund.
+          - text: "Du schreibst: „Biber arm“."
+            correct: false
+            info: Das ist zu ungenau, und du hast nicht geklärt, warum.
+        explanation: Nachfragen holt, was noch fehlt.
+  - type: section
+    id: regel
+    title: Gute Nachfragen
+    blocks:
+      - type: definition
+        term: Nachfrage
+        explanation: "Eine weitere Frage, die klärt, was in einer Antwort noch fehlt oder unklar ist."
+      - type: table
+        caption: Wenn die Antwort …
+        header: [Wenn, Dann frag]
+        rows:
+          - ["zu allgemein ist", "Was meinen Sie genau mit …?"]
+          - ["kein Beispiel hat", "Haben Sie ein Beispiel?"]
+          - ["eine Zahl braucht", "Wie viele sind das ungefähr?"]
+          - ["nicht sagt, woher", "Woher wissen Sie das?"]
+      - type: note
+        title: Typischer Fehler
+        blocks:
+          - type: text
+            text: "Suggestivfragen wie „Sie finden das doch auch schlimm, oder?“ legen die Antwort fest."
+  - type: section
+    id: uebung
+    title: Führe das Gespräch
+    blocks:
+      - type: text
+        text: |
+          **Ein Interview zum Nachlesen.** Setz an den drei Stellen die passende Nachfrage ein.
+
+          Du: „Was hat sich am Fluss verändert?“
+
+          Frau Dorn: „So einiges.“ **(1)**
+
+          Frau Dorn: „Seit dem Frühling stehen beim Altarm zwei neue Dämme. Das Wasser steht dort höher.“
+
+          Du: „Und was bedeutet das für die Leute?“
+
+          Frau Dorn: „Manche beschweren sich.“ **(2)**
+
+          Frau Dorn: „Vor allem Spaziergänger, weil der Uferweg nass ist. Und im Sommer kommen übrigens sehr viele Kanus.“ **(3)**
+      - type: single-choice
+        id: fu-stelle1
+        text: "Stelle (1): „So einiges.“ Was fragst du?"
+        options:
+          - text: "„Was genau hat sich verändert?“"
+            correct: true
+            info: "Du holst die fehlenden Einzelheiten."
+          - text: "„Was passiert sonst noch am Fluss?“"
+            correct: false
+            info: "Damit verlässt du die offene Stelle."
+          - text: "„Also ist alles schlechter geworden?“"
+            correct: false
+            info: "Das legt die Antwort fest."
+          - text: "„Seit wann ist das denn so?“"
+            correct: false
+            info: "Du weißt noch nicht, was sich verändert hat."
+        explanation: "Ist eine Antwort allgemein, fragst du nach Einzelheiten."
+      - type: single-choice
+        id: fu-stelle2
+        text: "Stelle (2): „Manche beschweren sich.“ Was fragst du?"
+        options:
+          - text: "„Die sind sicher ziemlich unvernünftig?“"
+            correct: false
+            info: "Das bewertet und gibt die Antwort vor."
+          - text: "„Wer beschwert sich, und worüber?“"
+            correct: true
+            info: "Du klärst, wer „manche“ sind."
+          - text: "„Seit wann gibt es eigentlich das Amt?“"
+            correct: false
+            info: "Das hilft hier nicht weiter."
+          - text: "„Beschweren sich auch Sie selbst?“"
+            correct: false
+            info: "Eine Ja-Nein-Frage, die nichts klärt."
+        explanation: "Wörter wie „manche“ verlangen eine Nachfrage."
+      - type: single-choice
+        id: fu-stelle3
+        text: "Stelle (3): „Sehr viele Kanus.“ Was fragst du für dein Referat?"
+        options:
+          - text: "„Finden Sie das gut oder schlecht?“"
+            correct: false
+            info: "Die Zahl bleibt ungeklärt."
+          - text: "„Wie viele sind das, und woher wissen Sie das?“"
+            correct: true
+            info: "Du holst Zahl und Beleg."
+          - text: "„Sind es wirklich sehr, sehr viele?“"
+            correct: false
+            info: "Du bekommst nur ein Ja."
+          - text: "„An welchen Tagen kommen Sie selbst?“"
+            correct: false
+            info: "Das beantwortet die Zahl nicht."
+        explanation: "„Sehr viele“ ist keine Angabe, die du weitergeben kannst."
+      - type: single-choice
+        id: fu-woher
+        text: "Herr Brink, ein Angler, sagt: „Die Biber fressen alle Fische.“ Du willst das für dein Referat prüfen. Was fragst du?"
+        options:
+          - text: "Warum sind Biber so gefräßig?"
+            correct: false
+            info: Die Frage nimmt an, dass die Aussage stimmt.
+          - text: "Woher wissen Sie das?"
+            correct: true
+            info: So erfährst du, ob er es selbst gesehen oder nur gehört hat.
+          - text: "Welche Fische sind das denn?"
+            correct: false
+            info: Auch das setzt voraus, dass es stimmt.
+          - text: "Sind Sie sich da sicher?"
+            correct: false
+            info: Ein Ja sagt nichts darüber, woher er es weiß.
+        explanation: Bei erstaunlichen Aussagen fragt man nach dem Beleg. Biber fressen übrigens Pflanzen.
+      - type: matching
+        id: fu-paare
+        text: Welche Nachfrage passt zu welcher Antwort?
+        pairs:
+          - left: "„Menschen stören die Biber ganz unterschiedlich.“"
+            right: "Was tun sie denn zum Beispiel?"
+          - left: "„Im Frühling steigt das Wasser ziemlich.“"
+            right: "Um wie viel ungefähr?"
+          - left: "„Am Ufer passiert viel Interessantes.“"
+            right: "Was haben Sie zuletzt dort beobachtet?"
+          - left: "„Die Kanus sind ein Problem, sagt man.“"
+            right: "Wer sagt das, und woher weiß er es?"
+        explanation: Jede Nachfrage holt genau das, was der Antwort fehlt.
+      - type: ordering
+        id: fu-gespraech
+        text: "Die Zeilen eines Interviews sind durcheinander. Ordne sie so, dass jede auf die vorige antwortet."
+        items:
+          - "Du: „Was beobachten Sie morgens am Wehr?“"
+          - "Frau Dorn: „Oft sehe ich Spuren im Schlamm.“"
+          - "Du: „Was für Spuren sind das?“"
+          - "Frau Dorn: „Abdrücke mit Schwimmhäuten, die stammen vom Biber.“"
+          - "Du: „Woran erkennen Sie, dass sie frisch sind?“"
+          - "Frau Dorn: „Die Ränder sind noch scharf und feucht.“"
+        explanation: Jede Nachfrage knüpft an die letzte Antwort an.
+      - type: open-task
+        answer: [text]
+        id: fu-nachfrage
+        task: "Herr Weide sagt: „Früher war der Fluss anders.“ Schreib zwei Nachfragen, die klären, was er meint."
+        points:
+          - { text: "Eine Nachfrage zielt auf „anders“: was, wie oder woran.", source: /interview/fuehren/#regel }
+          - { text: "Keine Nachfrage legt die Antwort schon fest.", source: /interview/fuehren/#regel }
+          - { text: "Höflich mit „Sie“.", kind: form }
+        solution: |
+          Was war damals anders am Fluss? Können Sie ein Beispiel nennen, das Sie selbst erlebt haben?

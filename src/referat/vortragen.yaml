@@ -1,0 +1,120 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Frei vortragen
+description: Stichwortkarten schreiben und das Referat mit Uhr üben.
+competencies: [referat]
+scope: |
+  Auf eine Stichwortkarte gehören wenige Stichwörter in großer Schrift, keine ganzen Sätze. Beim Üben spricht man laut,
+  mit Blick zum Publikum, in passendem Tempo, mit Pausen, und achtet auf die Zeit.
+blocks:
+  - type: section
+    id: einstieg
+    title: Was steht auf der Karte?
+    blocks:
+      - type: single-choice
+        id: vt-karte
+        text: "Welche Karte hilft dir beim Sprechen am meisten?"
+        options:
+          - text: "Biber – Tiere – Fluss – Wasser – Ufer – Natur"
+            correct: false
+            info: "Lauter allgemeine Wörter, die Angaben fehlen."
+          - text: "An der Flusse leben rund um Flussdorf zwölf Biber in vier Familien, sagt das Flussamt."
+            correct: false
+            info: "Ein ganzer Satz verführt zum Ablesen."
+          - text: "Biber – 12 Tiere – 4 Familien – Flussamt März"
+            correct: true
+            info: "Wenige Wörter mit den Zahlen, die man vergisst."
+          - text: "Erst die Zahlen nennen, dann die Familien erklären"
+            correct: false
+            info: "Das sagt, wie, aber nicht was."
+        explanation: "Die Karte erinnert, sie ersetzt das Sprechen nicht."
+  - type: section
+    id: regel
+    title: So übst du
+    blocks:
+      - type: definition
+        term: Stichwortkarte
+        explanation: "Eine kleine Karte mit wenigen groß geschriebenen Wörtern und Zahlen als Gedächtnisstütze."
+      - type: table
+        caption: Frei sprechen
+        header: [Du übst, Probe]
+        rows:
+          - [Stichwortkarte, "Wenige Wörter und Zahlen, groß geschrieben, keine ganzen Sätze."]
+          - [Blickkontakt, "Sieh nach jedem Stichwort kurz hoch."]
+          - [Tempo, "So langsam, dass jedes Wort verständlich ist."]
+          - [Pausen, "Nach jedem Punkt kurz innehalten."]
+          - [Zeit, "Mit Uhr üben, dann kürzen oder ergänzen."]
+  - type: section
+    id: uebung
+    title: Üben
+    blocks:
+      - type: single-choice
+        id: vt-zeit
+        text: "Du hast 4 Minuten. Beim Üben: Einleitung 1 Minute, drei Punkte mit je anderthalb Minuten, Schluss 1 Minute. Welche Kürzung reicht und behält Einleitung, Hauptteil und Schluss?"
+        options:
+          - text: Einleitung und Schluss auf je eine halbe Minute kürzen.
+            correct: false
+            info: Rechne nach. So bleiben noch fünfeinhalb Minuten.
+          - text: Den ganzen Schluss streichen und etwas schneller reden.
+            correct: false
+            info: Ohne Schluss fehlen Zusammenfassung und Quellen.
+          - text: Einen Punkt streichen, Einleitung und Schluss halbieren.
+            correct: true
+            info: Eine halbe, zweimal anderthalb und eine halbe Minute ergeben vier.
+          - text: Nur einen der drei Punkte auf eine halbe Minute kürzen.
+            correct: false
+            info: Damit sparst du eine Minute, du brauchst aber zweieinhalb.
+        explanation: Rechne die Teile zusammen und kürze so, dass Einleitung, Hauptteil und Schluss bleiben.
+      - type: multiple-choice
+        id: vt-fehler
+        text: "Auf einer Karte steht in kleiner Schrift: „Die Biber fressen im Winter gern Rinde und deswegen fällen sie ganze Bäume, und das sind wirklich sehr viele.“ Was verbesserst du?"
+        options:
+          - text: Aus dem Satz werden wenige Stichwörter.
+            correct: true
+            info: Einen ganzen Satz liest man ab, statt frei zu sprechen.
+          - text: Die Schrift wird groß genug für einen Blick.
+            correct: true
+            info: Kleine Schrift zwingt dich, lange zu suchen.
+          - text: "„Sehr viele“ wird zu einer Zahl oder fällt weg."
+            correct: true
+            info: Mit „sehr viele“ kann sich niemand etwas merken.
+          - text: Die Rinde wird gestrichen, denn Essen ist unwichtig.
+            correct: false
+            info: Was die Biber fressen, erklärt gerade, warum sie Bäume fällen.
+          - text: Der Satz wird auf drei Karten verteilt und abgelesen.
+            correct: false
+            info: Ablesen bleibt Ablesen, auch auf drei Karten.
+        explanation: Eine Karte erinnert dich mit einem Blick.
+      - type: open-task
+        answer: [text]
+        id: vt-probe
+        task: "Schreib Stichwortkarten zu diesem Absatz und halte dann ein kurzes Referat laut: „Die Flusse ist 48 Kilometer lang. An der alten Brücke ist sie im Schnitt 120 Zentimeter tief. Im Frühling steigt der Wasserstand. Biber leben am Ufer und stehen unter Schutz.“"
+        points:
+          - { text: "Nur Stichwörter auf der Karte, keine ganzen Sätze.", source: /referat/vortragen/#regel }
+          - { text: "Alle wichtigen Zahlen und Namen stehen richtig darauf.", source: /referat/vortragen/#regel }
+          - { text: "Laut geübt und auf die Zeit geachtet.", source: /referat/vortragen/#regel }
+        solution: |
+          Karte: Flusse – 48 km – Brücke 120 cm – Frühling ↑ – Biber, geschützt
+      - type: text
+        text: |
+          Stelle die Zielzeit ein, starte die Uhr und halte dein Referat mit den Stichwortkarten laut. Hak danach selbst
+          ab, was schon gelungen ist. Die App speichert nichts und hört nicht zu.
+      - type: vue-component
+        id: vt-uhr
+        component: Vortragsuhr
+        props:
+          ziele: "2,3,5"
+          texte:
+            ziel: Zielzeit
+            minuten: Minuten
+            start: Start
+            pause: Pause
+            neu: Neu
+            erreicht: Die Zielzeit ist erreicht.
+            pruefen: So lief es
+            punkte:
+              - Ich habe oft ins Publikum geschaut.
+              - Ich habe nicht zu schnell gesprochen.
+              - Ich habe Pausen gemacht.
+              - Ich war rechtzeitig fertig.
+        nojs: |
+          Die Vortragsuhr braucht JavaScript. Nimm stattdessen eine Uhr und prüfe: Blickkontakt, Tempo, Pausen, Zeit.

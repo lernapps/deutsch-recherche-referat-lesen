@@ -1,0 +1,103 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Material sammeln und auswählen
+description: Was passt zum Thema, und was stammt aus einer verlässlichen Quelle?
+competencies: [referat]
+scope: |
+  Aus gesammeltem Material kommt nur ins Referat, was zum Thema passt und aus einer geprüften Quelle stammt. Unsicheres
+  prüft man zuerst, Fremdes lässt man weg.
+blocks:
+  - type: section
+    id: einstieg
+    title: Nicht alles muss hinein
+    blocks:
+      - type: single-choice
+        id: sm-einstieg
+        text: "Du hast 30 Notizen für 4 Minuten Referat über Biber. Wie wählst du aus?"
+        options:
+          - text: "Ich nehme alles, was ich selbst spannend fand."
+            correct: false
+            info: "Spannend heißt noch nicht passend oder geprüft."
+          - text: "Ich nehme, was zu meinen Fragen passt und geprüft ist."
+            correct: true
+            info: "Weniger Stoff, den man sicher kennt, ist besser."
+          - text: "Ich nehme, was auf den meisten Websites steht."
+            correct: false
+            info: "Oft abgeschrieben ist nicht dasselbe wie geprüft."
+          - text: "Ich nehme die neuesten Notizen, egal wozu sie sind."
+            correct: false
+            info: "Neu allein passt nicht zum Thema."
+        explanation: "Sammeln heißt noch nicht vortragen."
+  - type: section
+    id: regel
+    title: Zwei Filter
+    blocks:
+      - type: table
+        caption: Jede Notiz durch beide Filter
+        header: [Filter, Frage]
+        rows:
+          - [Thema, "Beantwortet das eine Frage meines Referats?"]
+          - [Quelle, "Wer, wann, wozu, Belege: Ist es geprüft?"]
+      - type: text
+        text: "Wo findest du was? Feste Daten im Lexikon, Messwerte bei der Messstelle, Erlebtes im Interview."
+      - type: example
+        title: Beispiel und Gegenbeispiel
+        blocks:
+          - type: text
+            text: |
+              Referat über Biber: „Im März wurden zwölf gezählt (Flussamt).“ Passt und ist belegt: hinein.
+
+              „Das Lexikon nennt 48 Kilometer Flusslänge.“ Belegt, aber nicht zum Thema: heraus.
+  - type: section
+    id: uebung
+    title: Wähle aus
+    blocks:
+      - type: matching
+        id: sm-quellen
+        text: Wo suchst du die Antwort am besten?
+        pairs:
+          - left: Wie lang ist die Flusse?
+            right: Lexikonartikel
+          - left: Wie fühlt es sich an, frühmorgens Tiere zu beobachten?
+            right: Gespräch mit Frau Dorn
+          - left: Wie hoch stand das Wasser in diesem Frühling?
+            right: Messbuch des Flussamts
+          - left: Darf man heute mit dem Kanu aufs Wasser?
+            right: Seite des Verleihs von heute
+        explanation: Jede Frage hat eine Quelle, die es am besten weiß.
+      - type: vue-component
+        id: sm-sortieren
+        component: Sortieren
+        props:
+          runden: { data: sortieren }
+          auswahl: material
+          anzahl: 6
+          texte:
+            karte: Wohin gehört jede Notiz?
+            falsch: "Noch nicht: {n} Notiz(en) falsch. Zum Beispiel liegt „{karte}“ nicht bei „{gewaehlt}“. {hinweis}"
+            unbeantwortet: Lege jede Notiz in ein Fach.
+            grenzfall: Knifflige Notizen
+        examples:
+          accepted:
+            - {
+                seed: 1,
+                answer: { "r3": "rein", "p1": "pruefen", "x8": "raus", "r2": "rein", "p3": "pruefen", "g1": "raus" },
+              }
+          rejected:
+            - {
+                seed: 1,
+                answer: { "r3": "pruefen", "p1": "pruefen", "x8": "raus", "r2": "rein", "p3": "pruefen", "g1": "raus" },
+              }
+      - type: open-task
+        answer: [text]
+        id: sm-auswahl
+        task: "Dein Thema ist „Die Flusse in Flussdorf“. Nenne drei Fragen, die dein Referat beantworten soll, und zu jeder, wo du die Antwort suchst."
+        points:
+          - { text: "Drei Fragen, die zum Thema gehören.", source: /referat/sammeln/#regel }
+          - {
+              text: "Zu jeder Frage eine passende Quelle, zum Beispiel Lexikon, Flussamt oder Interview.",
+              source: /referat/sammeln/#regel,
+            }
+          - { text: "Fragen als ganze Fragen formuliert.", kind: form }
+        solution: |
+          Wie lang ist die Flusse? (Lexikon) Wie hoch steht sie im Frühling? (Messbuch des Flussamts) Welche Tiere leben dort?
+          (Interview mit Frau Dorn)
