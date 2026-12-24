@@ -2,3 +2,13 @@
 title: Referat
 summary: Material auswählen, gliedern und frei vortragen.
 pages: [das-brauchst-du, sammeln, gliedern, vortragen]
+selfAssessment:
+  pages:
+    - exercises:
+        - /referat/sammeln/#sm-sortieren
+        - /referat/sammeln/#sm-quellen
+        - /referat/gliedern/#gl-ordnen
+    - exercises:
+        - /referat/gliedern/#gl-teile
+        - /referat/vortragen/#vt-karte
+        - /referat/vortragen/#vt-karten

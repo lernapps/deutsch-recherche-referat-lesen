@@ -2,3 +2,10 @@
 title: Privatsphäre im Netz
 summary: Prüfen, bevor du etwas teilst.
 pages: [das-brauchst-du, oeffentlich, beitraege]
+selfAssessment:
+  pages:
+    - exercises:
+        - /privatsphaere/oeffentlich/#oe-sortieren
+        - /privatsphaere/oeffentlich/#oe-risiko
+        - /privatsphaere/beitraege/#be-check
+        - /privatsphaere/beitraege/#be-check

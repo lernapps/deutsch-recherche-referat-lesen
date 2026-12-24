@@ -2,3 +2,10 @@
 title: Websites lesen
 summary: Menü, Links, Suchfeld und Impressum nutzen und eine Seite prüfen.
 pages: [das-brauchst-du, zurechtfinden, pruefen]
+selfAssessment:
+  pages:
+    - exercises:
+        - /websites/zurechtfinden/#zf-suche
+        - /websites/zurechtfinden/#zf-zwei
+        - /websites/pruefen/#website-urteil
+        - /websites/pruefen/#website-knapp

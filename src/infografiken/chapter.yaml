@@ -2,3 +2,10 @@
 title: Infografiken auswerten
 summary: Werte ablesen, Teile verbinden und die Aussage zusammenfassen.
 pages: [das-brauchst-du, ablesen, aussage]
+selfAssessment:
+  pages:
+    - exercises:
+        - /infografiken/ablesen/#ig-ablesen
+        - /infografiken/ablesen/#ig-verknuepfen
+        - /infografiken/aussage/#ia-aussage
+        - /infografiken/aussage/#ia-aussage

@@ -2,3 +2,10 @@
 title: Text sichtbar machen
 summary: Mindmap, Ursache und Folge, Abfolge.
 pages: [mindmap, skizze]
+selfAssessment:
+  pages:
+    - exercises:
+        - /visualisieren/mindmap/#mm-bauen
+        - /visualisieren/mindmap/#mm-bauen
+        - /visualisieren/skizze/#sk-ursache
+        - /visualisieren/skizze/#sk-abfolge

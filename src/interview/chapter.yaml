@@ -2,3 +2,13 @@
 title: Interview
 summary: Fragen vorbereiten, nachfragen und auswerten.
 pages: [das-brauchst-du, fragen, fuehren, auswerten]
+selfAssessment:
+  pages:
+    - exercises:
+        - /interview/fragen/#fg-sortieren
+        - /interview/fragen/#fg-ordnen
+        - /interview/fuehren/#fu-paare
+    - exercises:
+        - /interview/fuehren/#fu-zahl
+        - /interview/auswerten/#aw-quelle
+        - /interview/auswerten/#aw-quelle

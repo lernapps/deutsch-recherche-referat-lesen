@@ -37,10 +37,11 @@ Einheiten-App `subject: deutsch`; jede Seite ein Strang. Wiederholungsseiten in 
 Komponenten in `src/components/`, Herkunft im Dateikopf; Daten in `src/data/`, alle Texte für Kinder als Props; keine Komponente speichert etwas.
 
 - Website-Suche: `WebsiteSimulation` (neu hier), generiert aus `websites.yaml`; Klickweg und gefundene Angabe.
-- Quellen-Check: `QuellenCheck` (K-11, Kopie aus E13), erweitert um Stellen mit `seite`, Typen Website/Infografik/Interview, Belege „Messung“ (zählt wie genannt) und „eigene Erfahrung“ (wie vage, höchstens „mit Vorsicht“), Modus `umgekehrt` (so teilen / ändern / nicht teilen).
+- Quellen-Check: `QuellenCheck` (K-11, Kopie aus E13), erweitert um Stellen mit `seite`, Typen Website/Infografik/Interview, Belege „Messung“ (zählt wie genannt) und „eigene Erfahrung“ (wie vage, höchstens „mit Vorsicht“), Zwei-Quellen-Vergleich aus E13.
 - Infografik: `InfografikLeser` mit `DiagrammAnsicht` (neu / Kopie E12), generiert.
 - Mindmap: `Mindmap` (neu hier), prüft die Struktur (Oberbegriff, Äste, Unteräste); in jeder Aufgabe steht ein Begriff, den man leicht auf die falsche Ebene setzt.
-- Zuordnen: `Sortieren`; Reihenfolge: `Ordnen`; Texte: `TextReader`, Stellen: `MarkingExercise` (K-16); Uhr: `Vortragsuhr` (Anzeige).
+- Zuordnen in Fächer: `Sortieren` (Kopie aus E13, Runden in `sortieren.yaml`); Reihenfolge und Paare: eingebaute Typen `ordering` und `matching`; Texte: `TextReader`, Stellen: `MarkingExercise` (K-16); Uhr: `Vortragsuhr` (Anzeige).
+- Eigene Beiträge: `BeitragsCheck` (neu hier) ist der Modus „umgekehrt“ aus K-11, als eigene Komponente, weil Aufgabe und Antworten anders sind. Urteilsregel dort im Dateikopf; Daten `beitraege-daten.yaml`, `beitraege-texte.yaml`.
 - Zwischen den Zeilen: jede richtige Folgerung hat einen Beleg im Text; falsche Optionen sind Überinterpretationen, die zu weit gehen, nie offensichtlich falsche Sätze.
 - Feste Fragen: gleich viele Optionen, Ablenker aus demselben Text, etwa gleich lang; ein Test prüft, dass die richtige Option an allen Plätzen vorkommt.
 - Rückmeldung sagt warum (Probe, Signal) und verrät die Lösung nicht.
@@ -51,11 +52,11 @@ Website, Infografik, Mindmap als Komponenten (nur Farbvariablen der Laufzeit, ni
 
 ## Sources
 
-Lernlandkarte, Bauauftrag #1499, Regeln #488, K-11 und K-16 (lernapps/app-templates, Branch `konzepte/deutsch`). Texte selbst geschrieben, CC BY 4.0. Aussagen zu Datenschutz und Recht am eigenen Bild an Primärquellen geprüft (DSGVO auf EUR-Lex, § 22 KunstUrhG bei einer amtlichen Stelle oder Landesmedienanstalt); im Kindertext ohne Paragrafen. Sachtatsachen an genannter Quelle geprüft, sonst erfunden gekennzeichnet.
+Lernlandkarte, Bauauftrag #1499, Regeln #488, K-11 und K-16 (lernapps/app-templates, Branch `konzepte/deutsch`). Texte selbst geschrieben, CC BY 4.0. Recht am eigenen Bild: § 22 KunstUrhG (https://www.gesetze-im-internet.de/kunsturhg/__22.html, gelesen 24.12.2026) und Merkblatt der BLM „Recht am eigenen Bild“ (https://www.blm.de/files/pdf2/blm_recht-am-eigenen-bild.pdf: ohne Einwilligung nicht veröffentlichen, auch im Gruppenchat). Personenbezogene Daten: DSGVO Art. 4 Nr. 1, VO (EU) 2016/679 (https://eur-lex.europa.eu/eli/reg/2016/679/oj; beim letzten Abruf nicht erreichbar, Wortlaut noch nachprüfen). Im Kindertext nur das Prinzip („Frag erst, dann poste“), ohne Paragrafen und ohne Altersgrenzen. Sachtatsachen an genannter Quelle geprüft, sonst erfunden gekennzeichnet.
 
 ## Adding a chapter or round
 
-1. Baustein und Strang auf der Karte; Karte nicht ändern. 2. Fakten prüfen. 3. Daten in `src/data/`, Texte in `src/texts/`. 4. Seite nach Muster `src/websites/zurechtfinden.yaml`, in `chapter.yaml` und `app.yaml` eintragen. 5. Übungen in `selfAssessment` (Skill `lernapps-explainer-self-assessment`). 6. `npx --no -- lernapps check`, Commit.
+1. Baustein und Strang auf der Karte; Karte nicht ändern. 2. Fakten prüfen. 3. Daten in `src/data/`, Texte in `src/texts/`. 4. Seite nach Muster `src/websites/zurechtfinden.yaml`, in `chapter.yaml` und `app.yaml` eintragen. 5. 1 bis 3 ihrer Übungen in `selfAssessment` aufnehmen, wie Skill `lernapps-explainer-self-assessment` sagt. 6. `npx --no -- lernapps check`, Commit.
 
 ## Rules learned from mistakes
 
