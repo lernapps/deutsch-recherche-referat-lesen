@@ -40,6 +40,14 @@ blocks:
           - ["Verlauf", "Steigt, fällt oder wechselt die Zahl?"]
           - ["Besonderes", "Wo ist sie am höchsten oder niedrigsten?"]
           - ["Grenze", "Steht das wirklich in der Grafik, oder rate ich?"]
+          - ["Quelle", "Wer hat gezählt, in welchem Jahr, und steht eine Quellenzeile da?"]
+      - type: example
+        title: "Beispiel: Störche 4, 6, 9, 7"
+        blocks:
+          - type: text
+            text: |
+              Gut: „Die Zahl stieg bis zum dritten Jahr und sank zuletzt. Am höchsten war sie im dritten Jahr.“
+              Zu weit: „Sie sank, weil es kälter wurde.“ Ein Grund steht in keiner Säule.
   - type: section
     id: uebung
     title: Aussage und Quelle
@@ -56,6 +64,40 @@ blocks:
             - { seed: 1, answer: "richtig" }
           rejected:
             - { seed: 1, answer: "max" }
+      - type: text
+        text: "Jetzt der Quellen-Check an einer Grafik: Wer hat die Zahlen erhoben, wann, und was sagt die Quellenzeile?"
+      - type: vue-component
+        id: ia-check
+        component: QuellenCheck
+        props:
+          themen: { data: quellenthemen }
+          quellentypen: { data: quellentypen }
+          meldungen: { data: meldungen }
+          checkfragen: { data: checkfragen }
+          bisKapitel: 3
+          aktiv: "wer,wann,belege"
+          typen: infografik
+        examples:
+          accepted:
+            - {
+                seed: 1,
+                answer:
+                  {
+                    "wer": { "wert": "fach", "stelle": "autor" },
+                    "wann": { "wert": "kein", "stelle": "datum" },
+                    "belege": { "wert": "vage", "stelle": "beleg" },
+                  },
+              }
+          rejected:
+            - {
+                seed: 1,
+                answer:
+                  {
+                    "wer": { "wert": "ohne", "stelle": "autor" },
+                    "wann": { "wert": "kein", "stelle": "datum" },
+                    "belege": { "wert": "vage", "stelle": "beleg" },
+                  },
+              }
       - type: single-choice
         id: ia-quelle
         text: "Unter einer Grafik über Fische steht nur: „Quelle: Internet“. Was tust du?"
@@ -74,12 +116,13 @@ blocks:
             info: Runden ändert nichts daran, woher die Zahlen kommen.
         explanation: Stell an die Quellenzeile die Fragen Wer? Wann? Belege?
       - type: open-task
+        answer: [text]
         id: ia-zwei-saetze
-        task: "Fasse diese Grafik in zwei Sätzen zusammen: „Gezählte Frösche am Teich: 2022: 20, 2023: 12, 2024: 8, 2025: 14. Quelle: Zählung der Naturschutzgruppe, 2025.“"
+        task: "Fasse diese Grafik in zwei Sätzen zusammen: „Gezählte Frösche am Teich: 2022: 6, 2023: 11, 2024: 15, 2025: 9. Quelle: Zählung der Naturschutzgruppe, 2025.“"
         points:
-          - { text: "Der Verlauf stimmt: erst gesunken, 2025 wieder gestiegen.", source: /infografiken/aussage/#regel }
+          - { text: "Der Verlauf stimmt: erst gestiegen, 2025 wieder gesunken.", source: /infografiken/aussage/#regel }
           - { text: "Du nennst die Quelle oder wer gezählt hat.", source: /infografiken/aussage/#regel }
           - { text: "Du gibst keinen Grund und keine Vorhersage an.", source: /infografiken/aussage/#regel }
         solution: |
-          Die Zahl der gezählten Frösche sank von 2022 bis 2024 und stieg 2025 wieder auf 14. Gezählt hat die
+          Die Zahl der gezählten Frösche stieg von 2022 bis 2024 und sank 2025 auf 9. Gezählt hat die
           Naturschutzgruppe.

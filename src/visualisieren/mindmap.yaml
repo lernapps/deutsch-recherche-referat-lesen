@@ -35,6 +35,9 @@ blocks:
     title: Drei Ebenen
     blocks:
       - type: definition
+        term: Mindmap
+        explanation: "Eine Skizze mit dem Thema in der Mitte, Ästen für Oberbegriffe und Unterästen für Einzelnes."
+      - type: definition
         term: Oberbegriff
         explanation: Ein Wort, das mehrere andere zusammenfasst, so wie „Nahrung“ für Gras und Löwenzahn.
       - type: table
@@ -54,6 +57,19 @@ blocks:
     id: uebung
     title: Baue sie
     blocks:
+      - type: matching
+        id: mm-fragen
+        text: In einer neuen Mindmap fehlen die Namen der Äste. Welcher passt zu welcher Wortgruppe?
+        pairs:
+          - left: Mücken, Käfer, Schnecken
+            right: Nahrung
+          - left: gelbe Kehle, lange Beine
+            right: Aussehen
+          - left: Schilf, alte Gräben
+            right: Lebensraum
+          - left: Störche, Hechte
+            right: Feinde
+        explanation: Ein Astname passt zu allen Wörtern darunter.
       - type: vue-component
         id: mm-bauen
         component: Mindmap
@@ -95,33 +111,16 @@ blocks:
                     aussehen: mitte,
                   },
               }
-      - type: matching
-        id: mm-fragen
-        text: Zu welcher Frage gehört der Ast?
-        pairs:
-          - left: Wo lebt die Nebelotter?
-            right: Lebensraum
-          - left: Was frisst die Nebelotter?
-            right: Nahrung
-          - left: Wie sieht die Nebelotter aus?
-            right: Aussehen
-          - left: Wer jagt die Nebelotter?
-            right: Feinde
-        explanation: Jeder Ast beantwortet eine Frage.
-      - type: single-choice
-        id: mm-ast
-        text: "In deiner Mindmap zum Flussmops hängen „Hecht“, „Fuchs“ und „Reiher“ an einem Ast. Wie heißt er?"
-        options:
-          - text: Nahrung
-            correct: false
-            info: Dann müssten die drei von dem Tier gefressen werden.
-          - text: Aussehen
-            correct: false
-            info: Die drei sind Tiere, keine Merkmale.
-          - text: Feinde
-            correct: true
-            info: Alle drei jagen kleine Tiere. Der Name beschreibt, was sie gemeinsam haben.
-          - text: Lebensraum
-            correct: false
-            info: Die drei sind keine Orte.
-        explanation: Ein Astname passt zu allen Wörtern darunter.
+      - type: open-task
+        id: mm-selbst
+        task: "Jetzt ohne Vorgaben. Lies: „Der Moorhüpfer hat lange Beine und eine gelbe Kehle. Er lebt zwischen Schilf und in alten Gräben. Er fängt Mücken und Käfer.“ Suche die Stichwörter, gib den Ästen selbst Namen und zeichne die Mindmap."
+        answer: [text]
+        points:
+          - { text: "In der Mitte steht das Tier.", source: /visualisieren/mindmap/#regel }
+          - {
+              text: "Jeder Ast hat einen Namen, der zu allen Wörtern daran passt.",
+              source: /visualisieren/mindmap/#regel,
+            }
+          - { text: "Alle Angaben aus dem Text stehen als Stichwörter da.", source: /visualisieren/mindmap/#regel }
+        solution: |
+          Mitte: Moorhüpfer. Aussehen: lange Beine, gelbe Kehle. Lebensraum: Schilf, alte Gräben. Nahrung: Mücken, Käfer.

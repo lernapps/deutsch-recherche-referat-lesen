@@ -91,6 +91,7 @@ blocks:
             info: Das sagt nichts über heute.
         explanation: Frag bei jeder Notiz, woher die Person es weiß und von wann es ist.
       - type: open-task
+        answer: [text]
         id: aw-zitat
         task: "Aus dem Gespräch: „Biber sind fleißig, aber scheu. Ich habe sie oft erst in der Dämmerung gesehen“, sagte Herr Weide. Schreib zwei Sätze für dein Referat: einen mit wörtlichem Zitat und einen sinngemäß."
         points:

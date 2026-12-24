@@ -15,23 +15,29 @@ blocks:
         id: fg-einstieg
         text: "Du willst für dein Referat etwas vom Alltag am Fluss erfahren. Welche Frage bringt dir am meisten?"
         options:
-          - text: Arbeiten Sie jeden Tag am Fluss?
+          - text: "Wie viele Tage in der Woche sind Sie am Fluss?"
             correct: false
-            info: Darauf kommt wahrscheinlich nur ein Ja oder Nein.
-          - text: Ist es im Winter kalt am Wasser?
+            info: "Eine Zahl reicht."
+          - text: "Ist Ihre Arbeit am Wasser eher schwer oder eher leicht?"
             correct: false
-            info: Das weiß man meist schon, und ein Wort reicht.
-          - text: Wie sieht Ihr Tag am Fluss aus?
+            info: "Ein Wort reicht."
+          - text: "Wie sieht Ihr Tag am Fluss aus?"
             correct: true
-            info: Darauf erzählt die Person, und du bekommst Stoff.
-          - text: Mögen Sie Ihre Arbeit am Fluss?
+            info: "Darauf erzählt die Person, und du bekommst Stoff."
+          - text: "Seit wann machen Sie diese Arbeit am Fluss?"
             correct: false
-            info: Auch hier genügt ein Ja.
-        explanation: Offene Fragen bringen Erzählungen.
+            info: "Eine Jahreszahl reicht, auch wenn die Frage mit W beginnt."
+        explanation: "Offene Fragen bringen Erzählungen. Ein W-Wort allein genügt nicht."
   - type: section
     id: regel
     title: Offen, geschlossen und die Reihenfolge
     blocks:
+      - type: definition
+        term: Geschlossene Frage
+        explanation: "Eine Frage, auf die ein Ja, ein Nein, ein Wort oder eine Zahl reicht."
+      - type: definition
+        term: Suggestivfrage
+        explanation: "Eine Frage, die die Antwort schon vorgibt, etwa „Sie finden doch auch …, oder?“"
       - type: definition
         term: Offene Frage
         explanation: "Eine Frage, auf die man nicht nur mit Ja, Nein oder einem Wort antworten kann."
@@ -74,48 +80,41 @@ blocks:
           accepted:
             - {
                 seed: 1,
-                answer: { "o2": "offen", "o3": "offen", "z4": "zu", "g1": "offen", "z2": "zu", "o4": "offen" },
+                answer: { "o6": "offen", "o2": "offen", "z1": "zu", "o5": "offen", "o4": "offen", "g1": "offen" },
               }
           rejected:
-            - { seed: 1, answer: { "o2": "zu", "o3": "offen", "z4": "zu", "g1": "offen", "z2": "zu", "o4": "offen" } }
-      - type: multiple-choice
+            - {
+                seed: 1,
+                answer: { "o6": "zu", "o2": "offen", "z1": "zu", "o5": "offen", "o4": "offen", "g1": "offen" },
+              }
+      - type: ordering
         id: fg-ordnen
-        text: "Dein Ziel: erfahren, wie die Biber in Flussdorf leben. Welche Fragen bringen dich diesem Ziel näher, ohne eine Antwort vorzugeben?"
-        options:
-          - text: Was beobachten Sie an einer Biberburg?
-            correct: true
-            info: Offen und nah am Ziel.
-          - text: Wie verändert sich das Leben der Biber im Winter?
-            correct: true
-            info: Offen, und es geht um ihr Leben.
-          - text: Sie finden doch auch, dass Biber zu viel kaputt machen, oder?
-            correct: false
-            info: Die Frage legt die Antwort fest.
-          - text: Welches Auto fahren Sie zur Arbeit?
-            correct: false
-            info: Das hat mit den Bibern nichts zu tun.
-          - text: Woran merken Sie, dass ein Revier bewohnt ist?
-            correct: true
-            info: Holt eine Beobachtung, die du weitergeben kannst.
-        explanation: Gute Fragen führen zum Ziel und lassen die Antwort offen.
+        text: "Bring die vier Fragen an Frau Dorn in eine gute Reihenfolge für das Gespräch."
+        items:
+          - "Seit wann arbeiten Sie beim Flussamt?"
+          - "Was geschieht im Lauf eines Jahres am Fluss?"
+          - "Woran erkennen Sie, dass ein Biberrevier bewohnt ist?"
+          - "Was sollten wir unbedingt noch wissen?"
+        explanation: Leichter Einstieg, dann allgemein, dann genauer, zum Schluss offen für alles Weitere.
       - type: single-choice
         id: fg-umbauen
-        text: "„Ist die Flusse gefährlich?“ Wie wird daraus eine offene Frage?"
+        text: "„Ist die Flusse gefährlich?“ Wie wird daraus eine offene Frage, die nichts vorgibt?"
         options:
-          - text: "Ist die Flusse sehr gefährlich?"
+          - text: "Wie oft im Jahr ist die Flusse gefährlich?"
             correct: false
-            info: Auch das lässt sich mit Ja oder Nein beantworten.
-          - text: "Wodurch wird die Flusse für Menschen gefährlich?"
+            info: "Eine Zahl reicht."
+          - text: "Wodurch kann die Flusse für Menschen gefährlich werden?"
             correct: true
-            info: Jetzt muss die Person erklären.
-          - text: "Stimmt es, dass die Flusse gefährlich ist?"
+            info: "Jetzt muss die Person erklären."
+          - text: "Warum ist die Flusse denn so schrecklich gefährlich?"
             correct: false
-            info: Auch hier reicht ein Ja.
-          - text: "Ist die Flusse gefährlich oder nicht?"
+            info: "Offen, aber die Frage gibt die Antwort schon vor."
+          - text: "Welche Stelle an der Flusse ist die gefährlichste?"
             correct: false
-            info: Zwei Möglichkeiten, ein Wort reicht.
-        explanation: Ein W-Wort, das zum Erzählen zwingt, öffnet die Frage.
+            info: "Ein Ortsname reicht."
+        explanation: "Offen ist eine Frage, die zum Erzählen bringt und nichts vorgibt."
       - type: open-task
+        answer: [text]
         id: fg-eigene
         task: "Du willst Herrn Weide nach seiner Arbeit am Wasser fragen. Schreib drei Fragen in der richtigen Reihenfolge: eine leichte zum Einstieg, eine offene zu seiner Arbeit, eine Schlussfrage."
         points:

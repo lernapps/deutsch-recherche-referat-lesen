@@ -5,7 +5,7 @@
   anlaesse:
     - { id: fest, wozu: informieren, text: "Am Samstag ist Uferfest an der alten Brücke." }
     - { id: hund, wozu: unterhalten, text: "Mein Hund hat versucht, eine Ente anzubellen. Die Ente hat gewonnen." }
-    - { id: rad, wozu: verkaufen, text: "Ich verkaufe mein altes Kinderrad für 20 Euro." }
+    - { id: rad, wozu: verkaufen, text: "Wer will einen Abzug von diesem Foto? Ich verkaufe ihn für 1 Euro." }
     - { id: muell, wozu: ueberzeugen, text: "Macht alle beim Uferputz mit, die Flusse braucht uns!" }
   privat:
     - { id: adresse, text: "Kommt vorbei, ich wohne in der Ahornstraße 7." }

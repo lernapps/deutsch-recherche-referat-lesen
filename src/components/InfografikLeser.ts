@@ -41,6 +41,8 @@ export interface Texte {
   dazuMeiste: string;
   dazuPrognose: string;
   dazuGrund: string;
+  dazuPrognose2: string;
+  dazuGrund2: string;
   rWert: string;
   rMeiste: string;
   rUnterschied: string;
@@ -54,6 +56,9 @@ export interface Texte {
   unbeantwortet: string;
   eingabe: string;
 }
+
+const einer = <T>(xs: readonly T[], next: () => number): T => xs[Math.floor(next() * xs.length)] as T;
+const einerText = einer<string>;
 
 export interface Props {
   themen: Thema[];
@@ -164,23 +169,33 @@ export function generate(seed: number, props: Props): Task {
       erstFaellt: "faellt",
     };
     richtig = "richtig";
-    // Drei von vier Fehlerarten, damit man die richtige Aussage nicht am Muster erkennt.
     const falschesJahr = JAHRE.filter((j) => j !== meiste)[Math.floor(next() * 3)] as number;
-    const falsche = mischen(
+    const hoch = fuellen(t.dazuMeiste, { jahr: meiste });
+    const hochFalsch = fuellen(t.dazuMeiste, { jahr: falschesJahr });
+    // Zwei Verläufe, je zweimal: So verrät der erste Satz nicht, welche Aussage richtig ist.
+    const zweiter = einer(
       [
-        { key: "trend", text: `${satz(anders[trend])} ${meisteSatz}` },
-        { key: "max", text: `${satz(trend)} ${fuellen(t.dazuMeiste, { jahr: falschesJahr })}` },
-        { key: "prognose", text: `${satz(trend)} ${t.dazuPrognose}` },
-        { key: "grund", text: `${satz(trend)} ${t.dazuGrund}` },
+        { key: "max", text: hochFalsch },
+        { key: "prognose", text: einerText([t.dazuPrognose, t.dazuPrognose2], next) },
+        { key: "grund", text: einerText([t.dazuGrund, t.dazuGrund2], next) },
       ],
       next,
-    ).slice(0, 3);
-    optionen = mischen([{ key: "richtig", text: `${satz(trend)} ${meisteSatz}` }, ...falsche], next);
+    );
+    optionen = mischen(
+      [
+        { key: "richtig", text: `${satz(trend)} ${meisteSatz}` },
+        { key: zweiter.key, text: `${satz(trend)} ${zweiter.text}` },
+        { key: "trend", text: `${satz(anders[trend])} ${hoch}` },
+        { key: "trend2", text: `${satz(anders[trend])} ${zweiter.text}` },
+      ],
+      next,
+    );
   }
   return { thema, werte, trend, kind, textJahr, piktoJahr, jahre: [j1, j2], frage, optionen, richtig };
 }
 
-const norm = (s: string) => s.trim().replace(",", ".");
+// „12 Enten“ zählt wie „12“.
+const norm = (s: string) => /-?\d+(?:[.,]\d+)?/.exec(s)?.[0]?.replace(",", ".") ?? "";
 
 export function check(task: Task, answer: Answer | undefined): boolean {
   if (answer === undefined || answer === null) return false;

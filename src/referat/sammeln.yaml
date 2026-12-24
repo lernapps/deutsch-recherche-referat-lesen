@@ -12,21 +12,21 @@ blocks:
     blocks:
       - type: single-choice
         id: sm-einstieg
-        text: "Du hast 30 Notizen für 4 Minuten Referat. Was tust du?"
+        text: "Du hast 30 Notizen für 4 Minuten Referat über Biber. Womit wählst du aus?"
         options:
-          - text: Alle 30 vortragen, dafür sehr schnell sprechen.
+          - text: "Ich nehme alles, was ich selbst spannend fand."
             correct: false
-            info: Dann versteht niemand etwas.
-          - text: Auswählen, was zum Thema passt und geprüft ist.
+            info: "Spannend heißt noch nicht passend oder geprüft."
+          - text: "Ich nehme, was zu meinen Fragen passt und geprüft ist."
             correct: true
-            info: Weniger Stoff, den man sicher kennt, ist besser.
-          - text: Die 30 Notizen nach dem Alphabet sortieren.
+            info: "Weniger Stoff, den man sicher kennt, ist besser."
+          - text: "Ich nehme, was auf den meisten Websites steht."
             correct: false
-            info: Die Reihenfolge wählt noch nichts aus.
-          - text: Die längsten Notizen nehmen, sie sind wichtig.
+            info: "Oft abgeschrieben ist nicht dasselbe wie geprüft."
+          - text: "Ich nehme die neuesten Notizen, egal wozu sie sind."
             correct: false
-            info: Länge sagt nichts darüber, was wichtig ist.
-        explanation: Sammeln heißt noch nicht vortragen.
+            info: "Neu allein passt nicht zum Thema."
+        explanation: "Sammeln heißt noch nicht vortragen."
   - type: section
     id: regel
     title: Zwei Filter
@@ -37,6 +37,14 @@ blocks:
         rows:
           - [Thema, "Beantwortet das eine Frage meines Referats?"]
           - [Quelle, "Wer, wann, wozu, Belege: Ist es geprüft?"]
+          - [Fundort, "Feste Daten: Lexikon. Messwerte: Messstelle. Erlebtes: Interview."]
+      - type: example
+        title: Beispiel und Gegenbeispiel
+        blocks:
+          - type: text
+            text: |
+              Referat über Biber: „Im März wurden zwölf gezählt (Flussamt).“ Passt und ist belegt: hinein.
+              „Das Lexikon nennt 48 Kilometer Flusslänge.“ Belegt, aber nicht zum Thema: heraus.
   - type: section
     id: uebung
     title: Wähle aus
@@ -57,12 +65,12 @@ blocks:
           accepted:
             - {
                 seed: 1,
-                answer: { "x2": "raus", "p3": "pruefen", "r2": "rein", "p1": "pruefen", "g1": "raus", "r3": "rein" },
+                answer: { "r3": "rein", "p1": "pruefen", "x8": "raus", "r2": "rein", "p3": "pruefen", "g1": "raus" },
               }
           rejected:
             - {
                 seed: 1,
-                answer: { "x2": "pruefen", "p3": "pruefen", "r2": "rein", "p1": "pruefen", "g1": "raus", "r3": "rein" },
+                answer: { "r3": "pruefen", "p1": "pruefen", "x8": "raus", "r2": "rein", "p3": "pruefen", "g1": "raus" },
               }
       - type: matching
         id: sm-quellen
@@ -70,14 +78,15 @@ blocks:
         pairs:
           - left: Wie lang ist die Flusse?
             right: Lexikonartikel
-          - left: Was erlebt jemand beim Zählen der Biber?
-            right: Interview mit der Person, die zählt
+          - left: Wie fühlt es sich an, frühmorgens Tiere zu beobachten?
+            right: Gespräch mit Frau Dorn
           - left: Wie hoch stand das Wasser in diesem Frühling?
-            right: Messbuch der Messstelle
-          - left: Wann ist der Bootsverleih geöffnet?
-            right: Website des Verleihs
+            right: Messbuch des Flussamts
+          - left: Darf man heute mit dem Kanu aufs Wasser?
+            right: Seite des Verleihs von heute
         explanation: Jede Frage hat eine Quelle, die es am besten weiß.
       - type: open-task
+        answer: [text]
         id: sm-auswahl
         task: "Dein Thema ist „Die Flusse in Flussdorf“. Nenne drei Fragen, die dein Referat beantworten soll, und zu jeder, wo du die Antwort suchst."
         points:

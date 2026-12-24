@@ -42,18 +42,18 @@ blocks:
         id: vg-einstieg
         text: "Du willst vergleichen. Womit fängst du an?"
         options:
-          - text: Ich zähle, welcher der beiden Texte mehr Sätze hat.
+          - text: Ich notiere aus A alles und lese B danach ohne die Notizen.
             correct: false
-            info: Die Länge sagt nichts über den Inhalt.
+            info: Dann vergleichst du nichts Punkt für Punkt.
           - text: Ich suche zu jeder Aussage aus A eine passende in B.
             correct: true
             info: So findest du Gemeinsames und Fehlendes.
-          - text: Ich entscheide zuerst, welcher Text mir besser gefällt.
+          - text: Ich suche in beiden Texten nur die gleichen Wörter.
             correct: false
-            info: Gefallen ist kein Vergleich.
-          - text: Ich lese nur die beiden Überschriften nebeneinander.
+            info: Dasselbe kann mit anderen Wörtern gesagt sein.
+          - text: Ich prüfe zuerst, welche Angaben ich selbst schon weiß.
             correct: false
-            info: Überschriften zeigen den Ton, nicht alle Aussagen.
+            info: Verglichen wird, was in den Texten steht.
         explanation: Vergleiche Aussage für Aussage.
   - type: section
     id: regel
@@ -71,6 +71,13 @@ blocks:
         blocks:
           - type: text
             text: Etwas aus eigenem Wissen in die Tabelle schreiben, das in keinem der beiden Texte steht.
+      - type: example
+        title: "Beispiel: zwei Sätze"
+        blocks:
+          - type: text
+            text: |
+              A: „Der See ist 9 Meter tief.“ B: „Unser See: tief genug für große Sprünge!“
+              Gemeinsam: Der See ist tief. Nur A: die 9 Meter. Zu viel wäre: „B sagt, er ist 9 Meter tief.“
   - type: section
     id: uebung
     title: Sortiere und erkläre
@@ -81,7 +88,7 @@ blocks:
         props:
           runden: { data: sortieren }
           auswahl: vergleich
-          anzahl: 6
+          anzahl: 8
           texte:
             karte: Wohin gehört jede Karte?
             falsch: "Noch nicht: {n} Karte(n) falsch. Zum Beispiel liegt „{karte}“ nicht bei „{gewaehlt}“. {hinweis}"
@@ -91,12 +98,32 @@ blocks:
           accepted:
             - {
                 seed: 1,
-                answer: { "n3": "nurB", "a3": "nurA", "b2": "beide", "a1": "nurA", "b3": "beide", "n2": "nurB" },
+                answer:
+                  {
+                    "a2": "nurA",
+                    "k1": "keiner",
+                    "a1": "nurA",
+                    "b2": "beide",
+                    "b3": "beide",
+                    "n1": "nurB",
+                    "n2": "nurB",
+                    "k2": "keiner",
+                  },
               }
           rejected:
             - {
                 seed: 1,
-                answer: { "n3": "nurA", "a3": "nurA", "b2": "beide", "a1": "nurA", "b3": "beide", "n2": "nurB" },
+                answer:
+                  {
+                    "a2": "keiner",
+                    "k1": "keiner",
+                    "a1": "nurA",
+                    "b2": "beide",
+                    "b3": "beide",
+                    "n1": "nurB",
+                    "n2": "nurB",
+                    "k2": "keiner",
+                  },
               }
       - type: single-choice
         id: vg-zweck
@@ -115,6 +142,23 @@ blocks:
             correct: false
             info: B nennt selbst einen Biber.
         explanation: Frag bei Unterschieden nach Absender und Zweck.
+      - type: multiple-choice
+        id: vg-ab
+        text: "Stell an beide Texte die vier Fragen. Welche Sätze erklären, warum A und B verschieden sind?"
+        options:
+          - text: "A will informieren, darum stehen dort Maße und Regeln."
+            correct: true
+            info: "Wozu? bestimmt die Auswahl."
+          - text: "B will Boote vermieten, darum klingt alles nach Abenteuer."
+            correct: true
+            info: "Werbung wählt, was Lust macht."
+          - text: "A ist länger, darum ist A richtig und B falsch."
+            correct: false
+            info: "Länge sagt nichts über richtig oder falsch."
+          - text: "B hat keine Belege genannt, darum ist jeder Satz erfunden."
+            correct: false
+            info: "Ohne Beleg heißt ungeprüft, nicht erfunden."
+        explanation: "Absender und Zweck erklären, was ein Text erzählt und was er weglässt."
       - type: text
         text: "Nun an zwei Websites: Welche ist verlässlicher? Stell an beide die vier Fragen."
       - type: vue-component
@@ -136,6 +180,7 @@ blocks:
           rejected:
             - { seed: 1, answer: { wahl: B } }
       - type: open-task
+        answer: [text]
         id: vg-begruenden
         task: "Für dein Referat willst du etwas über die Flusse schreiben. Welchen Text nimmst du wofür? Schreib drei Sätze: eine Gemeinsamkeit, einen Unterschied und deine Entscheidung mit Grund."
         points:

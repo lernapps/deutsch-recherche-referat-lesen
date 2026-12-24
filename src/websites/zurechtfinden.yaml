@@ -55,6 +55,12 @@ blocks:
     id: regel
     title: So ist eine Website gebaut
     blocks:
+      - type: definition
+        term: Unterseite
+        explanation: "Eine Seite der Website zu einem Thema."
+      - type: definition
+        term: Link
+        explanation: "Ein Wort oder Knopf, der dich an eine andere Stelle bringt."
       - type: text
         text: |
           Eine Website ist wie ein Haus mit vielen Zimmern. Du gehst nicht durch alle Zimmer, sondern liest erst die
@@ -128,6 +134,8 @@ blocks:
             correct: false
             info: Dort stellt sich das Bad vor. Das ändert sich nicht jeden Tag.
         explanation: Frage dich, ob du die Regel oder eine Ausnahme suchst.
+      - type: text
+        text: "Nicht jede Seite steht im Menü. Manche erreichst du nur über ein unterstrichenes Wort, einen **Link**, im Text."
       - type: vue-component
         id: zf-link
         component: WebsiteSimulation
@@ -142,6 +150,8 @@ blocks:
           rejected:
             - seed: 1
               answer: { funde: [besuch.sonntag], weg: [start, besuch] }
+      - type: text
+        text: "Manche Seiten haben weder Menüpunkt noch Link. Dann hilft nur das **Suchfeld**: Gib ein Wort aus deiner Frage ein."
       - type: vue-component
         id: zf-suche
         component: WebsiteSimulation
@@ -151,11 +161,11 @@ blocks:
           texte: *texte
         examples:
           accepted:
-            - seed: 1
-              answer: { funde: [impressum.leitung], weg: [start, impressum] }
+            - { seed: 1, answer: { "funde": ["verlorenes.schuhe"], "weg": ["start", "verlorenes"] } }
           rejected:
-            - seed: 1
-              answer: { funde: [ueber.helfer], weg: [start, ueber] }
+            - { seed: 1, answer: { "funde": ["training.kinder"], "weg": ["start"] } }
+      - type: text
+        text: "Jetzt brauchst du **zwei** Angaben von verschiedenen Seiten, und erst beide zusammen helfen dir weiter."
       - type: vue-component
         id: zf-zwei
         component: WebsiteSimulation
@@ -165,11 +175,13 @@ blocks:
           texte: *texte
         examples:
           accepted:
-            - seed: 1
-              answer: { funde: [training.jugend, mitmachen.beitrag], weg: [start, training, mitmachen] }
+            - {
+                seed: 1,
+                answer:
+                  { "funde": ["training.jugend", "sicherheit.weste"], "weg": ["start", "training", "sicherheit"] },
+              }
           rejected:
-            - seed: 1
-              answer: { funde: [training.kinder, mitmachen.beitrag], weg: [start, training] }
+            - { seed: 1, answer: { "funde": ["training.kinder", "training.kinder"], "weg": ["start"] } }
       - type: single-choice
         id: zf-widerspruch
         text:

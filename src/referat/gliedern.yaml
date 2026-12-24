@@ -31,27 +31,27 @@ blocks:
     id: regel
     title: Drei Teile, drei Aufgaben
     blocks:
+      - type: definition
+        term: Gliederung
+        explanation: "Der Plan eines Referats: was in Einleitung, Hauptteil und Schluss in welcher Reihenfolge kommt."
       - type: table
         caption: Was das Publikum in jedem Teil braucht
         header: [Teil, Das Publikum soll]
         rows:
           - [Einleitung, "neugierig werden und das Thema kennen"]
-          - [Hauptteil, "etwas erfahren, Punkt für Punkt"]
-          - [Schluss, "sich etwas merken; wissen, woher es stammt"]
+          - [Hauptteil, "etwas erfahren, zwei bis vier Punkte nacheinander"]
+          - [Schluss, "sich das Wichtigste merken, einen Ausblick hören, die Quellen erfahren"]
+      - type: example
+        title: Guter und schwacher Schluss
+        blocks:
+          - type: text
+            text: |
+              Gut: „Biberdämme stauen das Wasser, ein Rohr kann helfen. Nächstes Jahr wird wieder gezählt. Quelle: Flussamt.“
+              Schwach: „Übrigens wiegen Biber viel. Das war’s.“ Neues statt Zusammenfassung, keine Quelle.
   - type: section
     id: uebung
     title: Gliedere
     blocks:
-      - type: ordering
-        id: gl-ordnen
-        text: "Referat „Biber in Flussdorf“: Die fünf Sätze sind durcheinander. Ordne sie so, dass jeder an den vorigen anschließt."
-        items:
-          - "Wisst ihr, wer nachts an unserem Ufer Bäume fällt?"
-          - "Biber fällen Bäume und bauen damit Dämme."
-          - "Hinter so einem Damm steigt das Wasser und läuft über den Uferweg."
-          - "Ein Rohr im Damm kann den Wasserstand niedrig halten, ohne die Biber zu vertreiben."
-          - "Merkt euch: Zwölf Biber leben hier. Das weiß ich vom Flussamt und aus dem Lexikon."
-        explanation: Neugier wecken, dann erst die Ursache, die Folge und die Lösung, zum Schluss Zusammenfassung mit Quellen.
       - type: matching
         id: gl-teile
         text: In welchen Teil gehört der Satz?
@@ -63,6 +63,16 @@ blocks:
           - left: "„Merkt euch: Biber brauchen im Frühling Ruhe.“"
             right: Schluss
         explanation: Jeder Teil hat eine eigene Aufgabe für das Publikum.
+      - type: ordering
+        id: gl-ordnen
+        text: "Referat „Biber in Flussdorf“: Die fünf Sätze sind durcheinander. Ordne sie so, dass jeder an den vorigen anschließt."
+        items:
+          - "Wisst ihr, wer nachts an unserem Ufer Bäume fällt?"
+          - "Biber fällen Bäume und bauen damit Dämme."
+          - "Hinter so einem Damm steigt das Wasser und läuft über den Uferweg."
+          - "Ein Rohr im Damm kann den Wasserstand niedrig halten, ohne die Biber zu vertreiben."
+          - "Merkt euch: Biberdämme stauen Wasser, und ein Rohr kann helfen. Das weiß ich vom Flussamt und aus dem Lexikon."
+        explanation: Neugier wecken, dann erst die Ursache, die Folge und die Lösung, zum Schluss Zusammenfassung mit Quellen.
       - type: multiple-choice
         id: gl-fehler
         text: "Ein Entwurf: Einleitung: „Mein Thema ist Biber.“ Hauptteil: Aussehen, Nahrung, das Baujahr der alten Brücke. Schluss: „Das war’s.“ Was solltest du ändern?"
@@ -84,6 +94,7 @@ blocks:
             info: Die Einleitung nennt das Thema, die Einzelheiten kommen im Hauptteil.
         explanation: Einleitung, Hauptteil und Schluss haben je eine eigene Aufgabe.
       - type: open-task
+        answer: [text]
         id: gl-eigene
         task: "Schreib zu „Die Flusse in Flussdorf“ eine Gliederung in Stichwörtern: Einleitung mit einer Neugierfrage, drei Punkte im Hauptteil, Schluss mit Quellen."
         points:

@@ -19,6 +19,8 @@
   dazuMeiste: "Am höchsten ist sie im Jahr {jahr}."
   dazuPrognose: "So geht es im nächsten Jahr weiter."
   dazuGrund: "Der Grund ist das Wetter im Sommer."
+  dazuPrognose2: "Im nächsten Jahr wird es genauso sein."
+  dazuGrund2: "Das liegt daran, dass mehr Leute am Fluss waren."
   rWert: "Such die Säule über {jahr} und lies ihre Höhe am linken Rand ab."
   rMeiste: "Vergleich die Höhe aller vier Säulen."
   rUnterschied: "Lies beide Säulen ({a} und {b}) ab und zieh die kleinere Zahl von der größeren ab."

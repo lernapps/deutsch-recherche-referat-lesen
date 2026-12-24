@@ -23,7 +23,7 @@ export interface Seite {
   /** @verbatim */
   id: string;
   titel: string;
-  /** `menue`: im Menü; `unter`: nur über einen Link oder die Suche; `fuss`: in der Fußzeile. @verbatim */
+  /** `menue`: im Menü; `unter`: nur über einen Link oder die Suche; `suche`: nur über die Suche; `fuss`: in der Fußzeile. @verbatim */
   wo: string;
   text: string;
   angaben?: Angabe[] | undefined;

@@ -13,7 +13,7 @@ blocks:
     blocks:
       - type: single-choice
         id: be-einstieg
-        text: "Ein Beitrag: „Kommt vorbei, ich wohne in der Birkenweg 3“, sichtbar für alle. Was tust du?"
+        text: "Ein Beitrag: „Kommt vorbei, ich wohne im Birkenweg 3“, sichtbar für alle. Was tust du?"
         options:
           - text: Ich teile ihn, denn meine Freunde sollen mich finden.
             correct: false
@@ -50,6 +50,13 @@ blocks:
               "jemand ungefragt; Privates für die Freundesliste; für alle: Bild mit anderen oder mit deinem Gesicht",
             ]
           - ["so teilen", "nichts davon"]
+      - type: example
+        title: Zwei Beiträge
+        blocks:
+          - type: text
+            text: |
+              „Mein Bild vom Fluss, ohne Menschen“ an die Freundesliste: so teilen.
+              Dasselbe mit Toms Gesicht, ohne ihn zu fragen: ändern. Mit deiner Adresse für alle: nicht teilen.
   - type: section
     id: uebung
     title: Prüfe die Beiträge
@@ -73,22 +80,23 @@ blocks:
               }
       - type: single-choice
         id: be-foto
-        text: "Du hast ein schönes Foto von Pia am Steg. Pia weiß nichts davon. Was tust du zuerst?"
+        text: "Pia erlaubt dir ein Foto für den Klassenchat, ihre Eltern auch. Dein Cousin bittet dich darum. Was tust du?"
         options:
-          - text: Ich poste es an die Freundesliste, das ist ein kleiner Kreis.
+          - text: "Ich schicke es ihm, denn erlaubt ist erlaubt."
             correct: false
-            info: Auch im kleinen Kreis braucht es ihre Zustimmung.
-          - text: Ich frage Pia und ihre Eltern, ob und wo ich es teilen darf.
+            info: "Das Ja galt für den Klassenchat."
+          - text: "Ich frage noch einmal, weil es ein neuer Kreis ist."
             correct: true
-            info: Erst fragen, dann posten.
-          - text: Ich poste es und schreibe, sie soll sich melden.
+            info: "Jedes Ja gilt nur so weit, wie gefragt wurde."
+          - text: "Ich schicke es ihm, wenn er es bald wieder löscht."
             correct: false
-            info: Dann ist es schon geteilt.
-          - text: Ich poste es ohne ihren Namen, dann ist es in Ordnung.
+            info: "Ob er löscht, hast du nicht in der Hand."
+          - text: "Ich schicke nur einen Ausschnitt mit ihrem Gesicht."
             correct: false
-            info: Man erkennt sie am Bild.
-        explanation: Wer zu erkennen ist, entscheidet mit.
+            info: "Gerade am Gesicht erkennt man sie."
+        explanation: "Wer zu erkennen ist, entscheidet mit."
       - type: open-task
+        answer: [text]
         id: be-fall
         task: "Im Klassenchat soll ein Foto vom Uferputz geteilt werden. Darauf sind Pia, Ali und Nele. Schreib drei Sätze: Was tust du vorher, was, wenn jemand Nein sagt, und was schreibst du darunter?"
         points:
@@ -101,3 +109,18 @@ blocks:
         solution: |
           Ich frage zuerst Pia, Ali und Nele und ihre Eltern, ob ich das Foto im Klassenchat teilen darf. Sagt jemand Nein, schicke ich ein Bild ohne
           diese Person oder gar keins. Darunter schreibe ich nur, dass wir das Ufer sauber gemacht haben.
+      - type: open-task
+        id: be-projekt
+        task: "Zum Abschluss des Projekttags: Du willst dein Referat als Plakat mit einem Foto der Gruppe teilen. Nenne in Stichwörtern eine geprüfte Quelle, deine drei Teile, eine Stichwortkarte und was du vor dem Teilen klärst."
+        answer: [text]
+        points:
+          - { text: "Quelle mit Wer und Wann, die du geprüft hast.", source: /websites/pruefen/#regel }
+          - { text: "Einleitung, Hauptteil, Schluss.", source: /referat/gliedern/#regel }
+          - { text: "Stichwörter statt Sätze auf der Karte.", source: /referat/vortragen/#regel }
+          - {
+              text: "Alle auf dem Foto und ihre Eltern fragen, Kreis nennen.",
+              source: /privatsphaere/oeffentlich/#regel,
+            }
+        solution: |
+          Quelle: Flussamt, Zählung März. Teile: Frage nach den nächtlichen Baumfällern; Nahrung, Damm, Schutz; Zusammenfassung
+          und Quelle. Karte: 12 Tiere – 4 Familien – März. Vorher: alle und ihre Eltern fragen, ob das Plakat ins Schulhaus darf.

@@ -57,7 +57,6 @@ function melde(): void {
   emit("answer", voll ? { ...wahl.value } : undefined);
 }
 // Als Oberbegriff zur Wahl steht, was in der fertigen Mindmap Unterpunkte hat, in der Reihenfolge der Karten.
-const oberbegriffe = computed(() => task.value.karten.filter((k) => task.value.karten.some((x) => x.eltern === k.id)));
 const zeilen = computed(() =>
   baum(task.value, wahl.value).map((z) => ({ tiefe: z.indexOf("-") / 2, wort: z.trim().slice(2) })),
 );
@@ -79,7 +78,7 @@ const offen = computed(() => {
         <select :id="`${id}-${k.id}`" v-model="wahl[k.id]" @change="melde">
           <option :value="undefined" disabled>{{ t.waehle }}</option>
           <option :value="MITTE">{{ task.tier }}</option>
-          <option v-for="o in oberbegriffe.filter((x) => x.id !== k.id)" :key="o.id" :value="o.id">{{ o.wort }}</option>
+          <option v-for="o in task.karten.filter((x) => x.id !== k.id)" :key="o.id" :value="o.id">{{ o.wort }}</option>
         </select>
       </li>
     </ul>

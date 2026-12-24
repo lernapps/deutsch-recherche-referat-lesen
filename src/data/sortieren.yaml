@@ -5,6 +5,7 @@
     - { id: beide, name: In beiden }
     - { id: nurA, name: Nur in A }
     - { id: nurB, name: Nur in B }
+    - { id: keiner, name: In keinem Text }
   karten:
     - {
         id: b1,
@@ -48,6 +49,18 @@
       }
     - { id: n2, fach: nurB, text: "Ein Boot kostet 12 Euro pro Stunde.", hinweis: "Welcher Text verkauft etwas?" }
     - { id: n3, fach: nurB, text: "Man soll sich beeilen.", hinweis: "Such einen Satz, der dich zum Kommen drängt." }
+    - {
+        id: k1,
+        fach: keiner,
+        text: "Die Flusse fließt ins Meer.",
+        hinweis: "Such den Satz in beiden Texten, nicht in deinem Kopf.",
+      }
+    - {
+        id: k2,
+        fach: keiner,
+        text: "Biber sind vor allem nachts unterwegs.",
+        hinweis: "Vielleicht weißt du das. Steht es auch da?",
+      }
 - id: fragen
   auftrag: Du interviewst Frau Dorn vom Flussamt. Offene Fragen laden zum Erzählen ein, geschlossene Fragen kann man mit Ja, Nein oder einem Wort beantworten.
   faecher:
@@ -101,6 +114,36 @@
         hinweis: "Was will die Frage: ein Ja oder eine Erzählung?",
         grenzfall: "Dem Wortlaut nach ginge auch ein Ja. Gemeint ist eine Erzählung. Darum gelten hier beide Fächer; im Gespräch fragst du besser gleich mit „Wie“.",
       }
+    - {
+        id: z5,
+        fach: zu,
+        text: "Wann haben Sie den letzten Biber gesehen?",
+        hinweis: "Stell dir die kürzeste höfliche Antwort vor.",
+      }
+    - {
+        id: z6,
+        fach: zu,
+        text: "Wer liest bei Ihnen die Messlatte ab?",
+        hinweis: "Stell dir die kürzeste höfliche Antwort vor.",
+      }
+    - {
+        id: z7,
+        fach: zu,
+        text: "Seit wann gibt es das Flussamt?",
+        hinweis: "Stell dir die kürzeste höfliche Antwort vor.",
+      }
+    - {
+        id: o5,
+        fach: offen,
+        text: "Beschreiben Sie bitte einen Morgen am Wehr.",
+        hinweis: "Stell dir die kürzeste höfliche Antwort vor.",
+      }
+    - {
+        id: o6,
+        fach: offen,
+        text: "Erzählen Sie von Ihrer letzten Zählung.",
+        hinweis: "Stell dir die kürzeste höfliche Antwort vor.",
+      }
 - id: material
   auftrag: "Dein Referat heißt „Biber in Flussdorf“. Du hast Notizen gesammelt. Was nimmst du hinein?"
   faecher:
@@ -147,6 +190,12 @@
         text: "Ein Zoo in einer anderen Stadt hat zwei Biber.",
         hinweis: "Wovon handelt dein Referat genau?",
         grenzfall: "Es geht um Biber, aber nicht um die in Flussdorf. Für dein Thema ist es nicht nötig.",
+      }
+    - {
+        id: x8,
+        fach: raus,
+        text: "Flussamt, neu: Die alte Brücke hat drei Bögen.",
+        hinweis: "Die Quelle ist gut. Frag zuerst, ob es zum Thema gehört.",
       }
 - id: daten
   auftrag: Lea will etwas ins Netz stellen. Was gilt für jede Angabe und jedes Bild?
@@ -195,4 +244,22 @@
         text: "Unter dem Teamfoto: „Wir trainieren immer dienstags um 17 Uhr am Steg.“",
         hinweis: "Was verraten Bild und Satz zusammen?",
         grenzfall: "Der Satz verrät Ort und Zeit, das Foto zeigt andere. Ohne den Satz und mit Erlaubnis aller ginge das Bild.",
+      }
+    - {
+        id: d8,
+        fach: nie,
+        text: "Ein Foto deiner neuen Fahrkarte mit Name und Wohnort",
+        hinweis: "Was kann man darauf lesen?",
+      }
+    - {
+        id: d9,
+        fach: nie,
+        text: "„Meine Eltern kommen heute erst spät heim.“",
+        hinweis: "Was verrät der Satz über die Wohnung?",
+      }
+    - {
+        id: f9,
+        fach: frei,
+        text: "Dein selbst gebautes Vogelhaus, ohne Fenster und Schild im Bild",
+        hinweis: "Ist jemand zu erkennen oder zu finden?",
       }

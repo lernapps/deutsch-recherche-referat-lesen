@@ -71,17 +71,17 @@ blocks:
           tasks:
             - task: "Markiere die Stelle, die andeutet, dass Herr Weide beim Ablesen stutzt."
               category: Andeutung
-              share: 0.5
+              share: 0.3
               passages:
-                - "liest die Messlatte am Brückenpfeiler ab, wartet kurz und liest sie noch einmal ab"
+                - "wartet kurz und liest sie noch einmal ab"
             - task: "Markiere die Stelle, die an der Hütte selbst andeutet, dass sie heute nicht geöffnet ist."
               category: Andeutung
-              share: 0.5
+              share: 0.3
               passages:
                 - "Das Schild an der Hütte ist auf die Rückseite gedreht"
             - task: "Markiere die Stelle, die andeutet, dass hier ein Biber am Werk war."
               category: Andeutung
-              share: 0.5
+              share: 0.3
               passages:
                 - "Sein Stumpf läuft spitz zu, und ringsum liegen helle Späne"
         examples:
@@ -119,28 +119,29 @@ blocks:
           - text: Die Messlatte ist kaputt und zeigt falsche Werte an.
             correct: false
             info: Zu weit. Zweimal ablesen kann auch Sorgfalt sein.
-          - text: Herr Weide arbeitet schon seit vielen Jahren beim Amt.
+          - text: Herr Weide findet das Wasser heute braun und voller Äste.
             correct: false
-            info: Zu weit. Er ruft dort an, mehr sagt der Text nicht.
+            info: Zu wenig. Das steht schon im Text, ein Schluss sagt mehr.
         explanation: Prüfe bei jedem Schluss, ob er über die Stellen hinausgeht.
       - type: single-choice
         id: zz-wissen
         text: "Herr Weide lächelt und macht ein Foto. Welches eigene Wissen erklärt das am besten?"
         options:
-          - text: Wer jeden Tag draußen arbeitet, lächelt dabei meistens sehr viel.
+          - text: "Wer draußen arbeitet, fotografiert oft, was am Ufer beschädigt ist."
             correct: false
-            info: Das hilft nicht zu erklären, warum er gerade hier lächelt.
-          - text: Biber sind selten zu sehen, und ihre Spuren freuen Menschen.
+            info: "Dazu passt das Lächeln nicht."
+          - text: "Biber sind selten zu sehen, und ihre Spuren freuen Menschen."
             correct: true
-            info: So verbindest du die Späne mit seiner Freude.
-          - text: Fotos vom Ufer braucht man immer für die Zeitung.
+            info: "So verbindest du die Späne mit seiner Freude."
+          - text: "Nach Regen sehen Ufer und Wasser auf Fotos besonders schön aus."
             correct: false
-            info: Von einer Zeitung steht nichts im Text, und dein Satz passt nicht immer.
-          - text: Umgestürzte Bäume sind für jeden Fluss ein großes Glück.
+            info: "Er kniet sich zum Baumstumpf, nicht zum Wasser."
+          - text: "Ein umgestürzter Baum muss gemeldet werden, am besten mit Bild."
             correct: false
-            info: Das stimmt so nicht. Die Freude passt zu dem, was den Baum gefällt hat.
-        explanation: Ein Schluss entsteht aus Textstellen und eigenem Wissen.
+            info: "Auch das erklärt nicht, warum er sich freut."
+        explanation: "Ein Schluss entsteht aus Textstellen und eigenem Wissen."
       - type: open-task
+        answer: [text]
         id: zz-begruenden
         task: "Warum kann heute am Steg niemand ein Kanu leihen? Schreib zwei Sätze: deinen Schluss und die Stellen, die ihn stützen."
         points:

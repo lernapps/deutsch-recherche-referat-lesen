@@ -37,10 +37,15 @@ describe("Websites", () => {
 
   test("jede Seite ist über Menü, Fußzeile oder Links erreichbar", () => {
     for (const w of websites) {
-      const erreicht = new Set(w.seiten.filter((s) => s.wo !== "unter").map((s) => s.id));
+      const erreicht = new Set(w.seiten.filter((s) => s.wo !== "unter" && s.wo !== "suche").map((s) => s.id));
       for (let i = 0; i < 3; i++)
         for (const s of w.seiten) if (erreicht.has(s.id)) for (const l of s.links ?? []) erreicht.add(l.zu);
-      expect([...erreicht].sort(), w.id).toEqual(w.seiten.map((s) => s.id).sort());
+      expect([...erreicht].sort(), w.id).toEqual(
+        w.seiten
+          .filter((s) => s.wo !== "suche")
+          .map((s) => s.id)
+          .sort(),
+      );
     }
   });
 

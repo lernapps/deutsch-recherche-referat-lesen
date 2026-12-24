@@ -19,17 +19,17 @@ blocks:
       - [Achsen, "Was steht unten, was zählt die Höhe?"]
       - [Werte, "Wie hoch ist jede Säule? Lies am linken Rand ab."]
   - type: self-test
-    question: In einem Diagramm heißt es unten „Jahr“, links „Anzahl“. Die Säule bei 2024 reicht bis 12. Was bedeutet das?
+    question: "Ein Säulendiagramm zählt Kanus: 2024 reicht die Säule bis 12, 2025 bis 18. Welche Aussage stimmt?"
     options:
-      - text: Im Jahr 2024 waren es 12 der Dinge, die der Titel nennt.
+      - text: "2025 waren es 6 Kanus mehr als im Jahr davor."
         correct: true
-        info: Unten steht das Jahr, die Höhe zählt die Dinge.
-      - text: Die Säule ist zum Zwölften des Monats gemessen worden.
+        info: "18 minus 12 ergibt 6."
+      - text: "2025 waren es anderthalb Mal so viele Säulen."
         correct: false
-        info: Die Höhe zählt eine Anzahl, keinen Tag.
-      - text: 2024 ist es zwölf Jahre her, dass gezählt wurde.
+        info: "Gezählt werden Kanus, nicht Säulen."
+      - text: "2025 waren es 18 Kanus mehr als im Jahr davor."
         correct: false
-        info: Die Höhe zählt nicht Jahre, sondern die Anzahl.
-      - text: Zwölf Säulen stehen für das Jahr 2024.
+        info: "18 ist die ganze Höhe, nicht der Zuwachs."
+      - text: "In beiden Jahren zusammen waren es 18 Kanus."
         correct: false
-        info: Eine Säule steht für ein Jahr. Ihre Höhe ist die Anzahl.
+        info: "Zusammen wären es 30."

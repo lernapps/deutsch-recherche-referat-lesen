@@ -12,25 +12,28 @@ blocks:
     blocks:
       - type: single-choice
         id: vt-karte
-        text: "Welche Karte kannst du beim Sprechen mit einem Blick lesen?"
+        text: "Welche Karte hilft dir beim Sprechen am meisten?"
         options:
-          - text: "Biber – 12 Tiere – 4 Familien – Flussamt März"
-            correct: true
-            info: Wenige Wörter, die dich erinnern.
+          - text: "Biber – Tiere – Fluss – Wasser – Ufer – Natur"
+            correct: false
+            info: "Lauter allgemeine Wörter, die Angaben fehlen."
           - text: "An der Flusse leben rund um Flussdorf zwölf Biber in vier Familien, sagt das Flussamt."
             correct: false
-            info: Ein ganzer Satz verführt zum Ablesen.
-          - text: "Biber und Fluss und alles andere, was ich noch weiß"
+            info: "Ein ganzer Satz verführt zum Ablesen."
+          - text: "Biber – 12 Tiere – 4 Familien – Flussamt März"
+            correct: true
+            info: "Wenige Wörter mit den Zahlen, die man vergisst."
+          - text: "Erst die Zahlen nennen, dann die Familien erklären"
             correct: false
-            info: Das sagt dir nicht, was du sagen wolltest.
-          - text: "Seite 1, 2, 3, 4, 5"
-            correct: false
-            info: Zahlen ohne Inhalt helfen nicht.
-        explanation: Die Karte erinnert, sie ersetzt das Sprechen nicht.
+            info: "Das sagt, wie, aber nicht was."
+        explanation: "Die Karte erinnert, sie ersetzt das Sprechen nicht."
   - type: section
     id: regel
     title: So übst du
     blocks:
+      - type: definition
+        term: Stichwortkarte
+        explanation: "Eine kleine Karte mit wenigen groß geschriebenen Wörtern und Zahlen als Gedächtnisstütze."
       - type: table
         caption: Frei sprechen
         header: [Du übst, Probe]
@@ -82,6 +85,7 @@ blocks:
             info: Ablesen bleibt Ablesen, auch auf drei Karten.
         explanation: Eine Karte erinnert dich mit einem Blick.
       - type: open-task
+        answer: [text]
         id: vt-probe
         task: "Schreib Stichwortkarten zu diesem Absatz und halte dann ein kurzes Referat laut: „Die Flusse ist 48 Kilometer lang. An der alten Brücke ist sie im Schnitt 120 Zentimeter tief. Im Frühling steigt der Wasserstand. Biber leben am Ufer und stehen unter Schutz.“"
         points:

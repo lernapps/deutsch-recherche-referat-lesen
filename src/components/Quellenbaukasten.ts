@@ -213,8 +213,8 @@ export function baue(plan: Bauplan, themen: Thema[], typen: Quellentyp[], texte:
     belegeWerte: als ? [als.genannt, als.vage, "keine"] : [...WERTE.belege],
     grund,
     orte: {
-      // Den Beruf nennt nur die Autorzeile; das Impressum zählt, wenn man dort nach einem Namen sucht und keinen findet.
-      wer: person ? ["autor"] : ["autor", "fuss"],
+      // Die Autorzeile ist die Lösung; auch das Impressum zählt, denn dort steht der Name (oder keiner).
+      wer: ["autor", "fuss"],
       wann: ["datum"],
       wozu:
         plan.wozu === "verkaufen"

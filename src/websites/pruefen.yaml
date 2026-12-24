@@ -35,6 +35,9 @@ blocks:
     title: Vier Fragen, verteilt auf die Unterseiten
     blocks:
       - type: definition
+        term: Fachbezug
+        explanation: "Beruf oder Aufgabe einer Person haben mit dem Thema zu tun."
+      - type: definition
         term: Quelle
         explanation: "Die Stelle, von der eine Angabe stammt, zum Beispiel eine Person, ein Buch oder eine Website."
       - type: text
@@ -59,6 +62,14 @@ blocks:
               "drei oder vier sind schlecht; oder niemand bekannt und kein Beleg; oder verkauft und kein Beleg",
             ]
           - ["! mit Vorsicht", "alles andere. Such eine zweite, bessere Quelle."]
+      - type: example
+        title: Drei Urteile
+        blocks:
+          - type: text
+            text: |
+              **verlässlich:** Seite des Flussamts, Name mit Fachbezug, neu, will informieren, nennt die Zählung.
+              **mit Vorsicht:** Ein Fischer erzählt neu und sachlich, nennt aber keine Quelle.
+              **nicht verlässlich:** Ein Laden ohne Namen verkauft Biberfutter und sagt nur „Fachleute raten“.
   - type: section
     id: pruefen
     title: Prüfe die Website
@@ -167,6 +178,7 @@ blocks:
     title: Entscheide selbst
     blocks:
       - type: open-task
+        answer: [text]
         id: pruefen-begruenden
         task: "Die Website „Biberfreund“: Ines Dorn vom Flussamt nennt die Zählung vom März als Quelle, die Seite ist neu und verkauft Biber-Pantoffeln. Darf die Zahl der Biber ins Referat? Schreib zwei bis drei Sätze: dein Urteil, warum, und was du noch tust."
         points:

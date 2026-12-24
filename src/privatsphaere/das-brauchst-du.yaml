@@ -22,17 +22,17 @@ blocks:
       - [verkaufen, "Das alte Fahrrad anbieten"]
       - [überzeugen, "Für den Uferputz werben"]
   - type: self-test
-    question: Du schickst deiner Klasse ein Bild deiner neuen Zeichnung. Wozu nutzt du das Medium?
+    question: "Du stellst einen Text ins Netz: „Warum wir am Ufer keinen Müll liegen lassen sollten.“ Wozu nutzt du das Medium?"
     options:
-      - text: Um etwas zu zeigen.
+      - text: "Um andere zu überzeugen."
         correct: true
-        info: Du willst, dass andere dein Werk sehen.
-      - text: Um dich zu informieren.
+        info: "Du willst, dass sie etwas tun oder lassen."
+      - text: "Um dich zu informieren."
         correct: false
-        info: Du gibst etwas, du suchst nichts.
-      - text: Um etwas zu verkaufen.
+        info: "Du gibst etwas, du suchst nichts."
+      - text: "Um etwas zu verkaufen."
         correct: false
-        info: Du bietest nichts an.
-      - text: Um dich nur zu unterhalten.
+        info: "Du bietest nichts an."
+      - text: "Um Kontakt zu halten."
         correct: false
-        info: Unterhaltung ist hier nicht dein Hauptziel.
+        info: "Es geht nicht um ein Gespräch mit Bekannten."

@@ -14,23 +14,26 @@ blocks:
         id: sk-wahl
         text: "Ein Text erklärt: Regen fällt, der Fluss steigt, der Weg wird gesperrt. Welche Skizze passt?"
         options:
-          - text: Eine Mindmap mit drei Ästen rund um das Wort „Regen“.
+          - text: "Eine Mindmap mit den Ästen „Regen“, „Fluss“ und „Weg“."
             correct: false
-            info: Die drei sind keine Teile eines Themas, sie folgen aufeinander.
-          - text: Pfeile von Ursache zu Folge, also eine Kette.
+            info: "Die drei sind keine Teile eines Themas, sie folgen aufeinander."
+          - text: "Pfeile von Ursache zu Folge, also eine Kette."
             correct: true
-            info: Jeder Schritt bewirkt den nächsten.
-          - text: Eine Liste, in der die drei Wörter nach dem ABC stehen.
+            info: "Jeder Schritt bewirkt den nächsten."
+          - text: "Eine Zeitleiste mit drei Uhrzeiten ohne Pfeile."
             correct: false
-            info: Dann sieht man nicht, was was bewirkt.
-          - text: Eine Tabelle, die nur die drei Wörter nebeneinander zeigt.
+            info: "Uhrzeiten nennt der Text nicht, und das Bewirken fehlt."
+          - text: "Zwei Spalten, „Wetter“ links und „Stadt“ rechts."
             correct: false
-            info: Auch dort fehlen die Verbindungen.
-        explanation: Die Skizze zeigt, wie die Aussagen zusammenhängen.
+            info: "So geht die Verbindung verloren."
+        explanation: "Die Skizze zeigt, wie die Aussagen zusammenhängen."
   - type: section
     id: regel
     title: Drei Formen
     blocks:
+      - type: definition
+        term: Strukturskizze
+        explanation: "Eine Zeichnung mit Stichwörtern und Linien oder Pfeilen, die zeigt, wie Aussagen zusammenhängen."
       - type: table
         caption: Welche Form wann?
         header: [Im Text steht, Skizze]
@@ -38,6 +41,13 @@ blocks:
           - ["Teile und Beispiele eines Themas", "Mindmap"]
           - ["„weil“, „deshalb“, „dadurch“", "Ursache → Folge"]
           - ["„zuerst“, „dann“, „zum Schluss“", "Abfolge von Schritten"]
+      - type: example
+        title: Beispiel und Gegenbeispiel
+        blocks:
+          - type: text
+            text: |
+              „Die Brücke ist nass, deshalb ist sie glatt.“ → Pfeil: nass → glatt.
+              „Die Brücke hat drei Bögen und ein Geländer.“ Hier bewirkt nichts etwas: Das sind Teile, also Mindmap.
   - type: section
     id: uebung
     title: Skizziere
@@ -79,8 +89,8 @@ blocks:
         explanation: Die Reihenfolge der Sätze ist nicht immer die Reihenfolge des Geschehens.
       - type: open-task
         id: sk-referat
-        task: "Zeichne auf Papier eine Skizze zu diesem Text und wähle die Form selbst: „Der Kieselschwan frisst Schnecken. Er legt Eier auf Kiesbänke. Die Eier sind grün getupft. Sein Hals ist kurz, seine Federn sind braun.“ Nutze die Skizze dann als Gliederung für dein Referat."
-        answer: [photo, text]
+        task: "Zeichne auf Papier eine Skizze zu diesem Text und wähle die Form selbst: „Der Teichgleiter frisst Wasserlinsen. Er baut Nester aus Schilf. Die Jungen sind gestreift. Seine Flügel sind schmal, sein Schnabel ist blau.“ Nutze die Skizze dann als Gliederung für dein Referat."
+        answer: [text]
         points:
           - {
               text: "Form passt: Mindmap, weil der Text Teile eines Themas nennt.",
@@ -92,5 +102,5 @@ blocks:
             }
           - { text: "Nur Stichwörter, keine ganzen Sätze.", kind: form }
         solution: |
-          Mitte: Kieselschwan. Äste: Nahrung (Schnecken), Junge (Kiesbank, Eier grün getupft), Aussehen (kurzer Hals,
-          braune Federn). Für das Referat werden aus den Ästen die drei Punkte des Hauptteils.
+          Mitte: Teichgleiter. Äste: Nahrung (Wasserlinsen), Junge (Nest aus Schilf, gestreift), Aussehen (schmale Flügel,
+          blauer Schnabel). Für das Referat werden aus den Ästen die drei Punkte des Hauptteils.

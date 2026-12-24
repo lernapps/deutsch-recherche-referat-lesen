@@ -44,8 +44,11 @@ blocks:
         blocks:
           - type: text
             text: |
-              **Frag erst, dann poste.** Auch eine Klassengruppe zählt. Ist die abgebildete Person noch nicht 16, fragst du auch ihre Eltern. Ein Ja gilt nur für den Kreis, nach dem du gefragt hast. Und: Löschst du etwas, kann es trotzdem jemand
-              gespeichert haben. Wenn du unsicher bist, frag Eltern oder eine Lehrkraft.
+              **Frag erst, dann poste.** Auch eine Klassengruppe zählt.
+              - Ist die abgebildete Person noch nicht 16, fragst du auch ihre Eltern.
+              - Ein Ja gilt nur für den Kreis, nach dem du gefragt hast.
+              - Gelöschtes kann schon jemand gespeichert haben.
+              - Unsicher? Frag Eltern oder eine Lehrkraft.
   - type: section
     id: uebung
     title: Ordne ein
@@ -66,12 +69,21 @@ blocks:
           accepted:
             - {
                 seed: 1,
-                answer: { "d2": "nie", "g3": "nie", "d4": "nie", "f1": "frei", "g2": "erlaubnis", "f2": "frei" },
+                answer:
+                  { "d2": "nie", "d9": "nie", "e2": "erlaubnis", "e1": "erlaubnis", "f9": "frei", "g2": "erlaubnis" },
               }
           rejected:
             - {
                 seed: 1,
-                answer: { "d2": "frei", "g3": "nie", "d4": "nie", "f1": "frei", "g2": "erlaubnis", "f2": "frei" },
+                answer:
+                  {
+                    "d2": "erlaubnis",
+                    "d9": "nie",
+                    "e2": "erlaubnis",
+                    "e1": "erlaubnis",
+                    "f9": "frei",
+                    "g2": "erlaubnis",
+                  },
               }
       - type: matching
         id: oe-risiko

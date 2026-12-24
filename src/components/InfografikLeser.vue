@@ -41,6 +41,8 @@ const props = defineProps<{
     dazuMeiste: string;
     dazuPrognose: string;
     dazuGrund: string;
+    dazuPrognose2: string;
+    dazuGrund2: string;
     rWert: string;
     rMeiste: string;
     rUnterschied: string;

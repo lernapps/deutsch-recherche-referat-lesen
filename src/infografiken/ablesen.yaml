@@ -31,6 +31,15 @@ blocks:
     id: regel
     title: Die Teile
     blocks:
+      - type: definition
+        term: Infografik
+        explanation: "Titel, Diagramm, Zeichen und kurzer Text, die zusammen über ein Thema informieren."
+      - type: definition
+        term: Quellenzeile
+        explanation: "Die Zeile unter einer Grafik, die sagt, wer die Zahlen erhoben hat und wann."
+      - type: definition
+        term: Piktogramm
+        explanation: "Ein kleines Bild, das für eine Menge steht. Die Legende sagt, für wie viel."
       - type: table
         caption: Was steht wo?
         header: [Teil, Das findest du dort]
@@ -79,7 +88,7 @@ blocks:
           rejected:
             - { seed: 1, answer: "2022" }
       - type: text
-        text: "Jetzt brauchst du **zwei** Teile."
+        text: "Jetzt brauchst du **zwei** Angaben: zwei Säulen oder eine Säule und den Text."
       - type: vue-component
         id: ig-verknuepfen
         component: InfografikLeser

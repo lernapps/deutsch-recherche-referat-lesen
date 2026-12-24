@@ -44,10 +44,11 @@
     - { id: aussehen, wort: Aussehen, eltern: mitte, frage: "Wie sieht er aus?" }
     - { id: hals, wort: kurzer Hals, eltern: aussehen, satz: "Der Kieselschwan hat einen erstaunlich kurzen Hals." }
     - { id: feder, wort: braune Federn, eltern: aussehen, satz: "Seine Federn sind braun wie Kiesel." }
-    - { id: brut, wort: Brut, eltern: mitte, frage: "Wie bekommt er Junge?" }
-    - { id: nest, wort: Nest, eltern: brut, frage: "Wo liegen die Eier?" }
-    - { id: ei, wort: Eier, eltern: brut, frage: "Wie sehen die Eier aus?" }
-    - { id: kies, wort: Kiesbank, eltern: nest, satz: "Sein Nest baut er auf einer Kiesbank." }
+    - { id: ei, wort: Eier, eltern: mitte, frage: "Was weißt du über seine Eier?" }
+    - { id: kies, wort: liegen auf Kies, eltern: ei, satz: "Seine Eier liegen auf einer Kiesbank." }
     - { id: gruen, wort: grün getupft, eltern: ei, satz: "Die Eier sind grün getupft." }
     - { id: nahrung, wort: Nahrung, eltern: mitte, frage: "Was frisst er?" }
-    - { id: schnecke, wort: Schnecken, eltern: nahrung, satz: "Er sucht im flachen Wasser nach Schnecken." }
+    - { id: sommer, wort: im Sommer, eltern: nahrung, frage: "Was frisst er, wenn es warm ist?" }
+    - { id: winter, wort: im Winter, eltern: nahrung, frage: "Was frisst er, wenn es kalt ist?" }
+    - { id: schnecke, wort: Schnecken, eltern: sommer, satz: "Im Sommer sucht er im flachen Wasser nach Schnecken." }
+    - { id: moos, wort: Moos, eltern: winter, satz: "Im Winter zupft er Moos von den Steinen." }

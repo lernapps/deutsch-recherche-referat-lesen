@@ -30,3 +30,21 @@
     - { rolle: autor, name: "Wer antwortet" }
     - { rolle: text, name: Antwort }
     - { rolle: beleg, name: "Auf die Frage: Woher weißt du das?" }
+# Infografik (K-11): Wer = Herausgeber der Daten, Wann = Jahr der Erhebung, Belege = Quellenzeile.
+- id: infografik
+  name: Infografik
+  adresse: false
+  datumWort: "Erhoben:"
+  impressumWort: "Herausgeber:"
+  anschrift: "Flussdorf"
+  autorLeer: "Ohne Angabe eines Herausgebers"
+  fussLeer: "Teilen · Speichern"
+  belegLeer: "Ohne Quellenzeile"
+  stellen:
+    - { rolle: kopf, name: Titel }
+    - { rolle: text, name: Text zur Grafik }
+    - { rolle: autor, name: Herausgeber }
+    - { rolle: datum, name: Jahr der Erhebung }
+    - { rolle: beleg, name: Quellenzeile }
+    - { rolle: rand, name: Rand }
+    - { rolle: fuss, name: Fuß der Grafik }

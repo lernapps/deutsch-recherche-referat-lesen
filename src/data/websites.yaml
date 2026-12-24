@@ -93,6 +93,13 @@
       angaben:
         - id: lupe
           text: An der Lupenstation kannst du selbst eine Schleimspur vermessen.
+    - id: fundsachen
+      titel: Fundsachen
+      wo: suche
+      text: Was im Haus liegen geblieben ist.
+      angaben:
+        - id: abholen
+          text: "Vergessene Jacken kann man mittwochs an der Kasse abholen."
     - id: impressum
       titel: Impressum
       wo: fuss
@@ -103,6 +110,13 @@
         - id: verein
           text: Träger ist der Museumsverein Flussdorf e. V., Uferweg 3.
   auftraege:
+    - id: museum-fundsachen
+      art: suche
+      fragen:
+        - text: Wann kann man eine vergessene Jacke abholen?
+          angabe: fundsachen.abholen
+          weg: "Suchfeld, Wort „Jacke“"
+          hinweis: Kein Menüpunkt und kein Link passt. Such nach einem Wort aus der Frage.
     - id: museum-sonntag
       art: menue
       fragen:
@@ -132,14 +146,14 @@
           weg: "Menü „Veranstaltungen“, dann der Link „Zum Café Schneckenhaus“"
           hinweis: Das Café hat keinen eigenen Menüpunkt. Welche Seite verlinkt darauf?
     - id: museum-klasse
-      art: suche
+      art: link
       fragen:
         - text: Wie lange dauert eine Führung für Klassen?
           angabe: fuehrungen.klasse
           weg: "Menü „Besuch planen“, dann der Link „Alle Führungen“"
           hinweis: Im Suchfeld findest du Seiten ohne eigenen Menüpunkt. Such nach einem Wort aus der Frage.
     - id: museum-leitung
-      art: suche
+      art: menue
       fragen:
         - text: Wer leitet das Museum?
           angabe: impressum.leitung
@@ -148,14 +162,14 @@
     - id: museum-zwei
       art: zwei
       fragen:
-        - text: Wann ist das Museum am Sonntag geöffnet?
-          angabe: besuch.sonntag
-          weg: "Menü „Besuch planen“"
-          hinweis: Öffnungszeiten braucht man, bevor man losgeht.
-        - text: Um wie viel Uhr beginnt das Schnecken-Yoga?
-          angabe: veranstaltungen.yoga
-          weg: "Menü „Veranstaltungen“"
-          hinweis: Yoga ist ein Termin, der im Haus stattfindet.
+        - text: Du kommst sonntags zur öffentlichen Führung. Wann beginnt sie?
+          angabe: fuehrungen.oeffentlich
+          weg: "Menü „Besuch planen“, dann „Alle Führungen“"
+          hinweis: Führungen gehören zum Besuch.
+        - text: Kannst du danach noch ins Café? Wann ist es sonntags offen?
+          angabe: cafe.zeiten
+          weg: "Menü „Veranstaltungen“, dann „Zum Café Schneckenhaus“"
+          hinweis: Das Café hat keinen eigenen Menüpunkt.
 
 - id: kanu
   name: Kanuverein Flussdorf
@@ -228,11 +242,25 @@
           text: Ohne Schwimmweste steigt niemand ins Boot.
         - id: wetter
           text: Bei Gewitter bleiben alle Boote an Land.
+    - id: verlorenes
+      titel: Kleiderkiste
+      wo: suche
+      text: Was nach dem Training liegen bleibt.
+      angaben:
+        - id: schuhe
+          text: "Vergessene Schuhe stehen bis zum Monatsende im Bootshaus."
     - id: impressum
       titel: Impressum
       wo: fuss
       text: Verantwortlich ist der Kanuverein Flussdorf e. V., Bootshaus am Wehr.
   auftraege:
+    - id: kanu-verlorenes
+      art: suche
+      fragen:
+        - text: Wo stehen vergessene Schuhe?
+          angabe: verlorenes.schuhe
+          weg: "Suchfeld, Wort „Schuhe“"
+          hinweis: Weder Menü noch Links führen hin. Das Suchfeld durchsucht alle Seiten.
     - id: kanu-training
       art: menue
       fragen:
@@ -255,7 +283,7 @@
           weg: "Menü „Mitmachen“, dann der Link „Boote ausleihen“"
           hinweis: Ein Boot leihen ist nicht dasselbe wie Mitglied werden, aber beides steht nah beieinander.
     - id: kanu-weste
-      art: suche
+      art: link
       fragen:
         - text: Was muss jeder im Boot tragen?
           angabe: sicherheit.weste
@@ -264,14 +292,14 @@
     - id: kanu-zwei
       art: zwei
       fragen:
-        - text: Wann trainiert die Jugendgruppe?
+        - text: Du willst in der Jugendgruppe paddeln. Wann trainiert sie?
           angabe: training.jugend
           weg: "Menü „Training“"
           hinweis: Achte darauf, welche Gruppe gefragt ist.
-        - text: Wie hoch ist der Jahresbeitrag für Kinder?
-          angabe: mitmachen.beitrag
-          weg: "Menü „Mitmachen“"
-          hinweis: Was kostet es, Mitglied zu sein?
+        - text: Was musst du dabei im Boot tragen?
+          angabe: sicherheit.weste
+          weg: "Menü „Training“, dann „Sicherheit im Boot“"
+          hinweis: Auf der Trainingsseite führt ein Link weiter.
 
 - id: flussamt
   name: Flussamt Flussdorf
@@ -346,6 +374,13 @@
       angaben:
         - id: melden
           text: Melde Biber nur aus der Ferne und geh nicht näher heran.
+    - id: angeln
+      titel: Angeln
+      wo: suche
+      text: Regeln für die Angelzeit.
+      angaben:
+        - id: schein
+          text: "Wer an der Flusse angelt, braucht einen Angelschein."
     - id: impressum
       titel: Impressum
       wo: fuss
@@ -354,6 +389,13 @@
         - id: leitung
           text: Amtsleiterin ist Ines Dorn, Gewässerfachfrau (ausgedacht).
   auftraege:
+    - id: flussamt-angeln
+      art: suche
+      fragen:
+        - text: Was braucht man zum Angeln an der Flusse?
+          angabe: angeln.schein
+          weg: "Suchfeld, Wort „Angel“"
+          hinweis: Im Menü steht nichts dazu. Nimm das Suchfeld.
     - id: flussamt-wasser
       art: menue
       fragen:
@@ -376,7 +418,7 @@
           weg: "Menü „Wasserstand“, dann der Link „So messen wir“"
           hinweis: Gemessen wird für die Werte auf der Seite über das Wasser. Folge dem Link dort.
     - id: flussamt-leitung
-      art: suche
+      art: menue
       fragen:
         - text: Wer leitet das Amt?
           angabe: impressum.leitung
@@ -385,14 +427,14 @@
     - id: flussamt-zwei
       art: zwei
       fragen:
-        - text: Wann ist die Uferputzaktion?
-          angabe: aktuelles.putz
-          weg: "Menü „Aktuelles“"
-          hinweis: Eine Aktion ist eine Neuigkeit, kein Messwert.
-        - text: Wann ist die Sprechstunde?
-          angabe: kontakt.sprech
-          weg: "Menü „Kontakt“"
-          hinweis: Wen man sprechen will, sucht man bei den Wegen zum Amt.
+        - text: Wie hoch steht die Flusse heute?
+          angabe: wasser.heute
+          weg: "Menü „Wasserstand“"
+          hinweis: Gefragt ist eine Zahl von heute.
+        - text: An welchem Bauwerk wurde dieser Wert gemessen?
+          angabe: messstelle.ort
+          weg: "Menü „Wasserstand“, dann „So messen wir“"
+          hinweis: Folge dem Link auf der Seite über das Wasser.
 
 - id: verleih
   name: Paddelzwerg Bootsverleih
@@ -456,11 +498,25 @@
       angaben:
         - id: alter
           text: Kinder unter 12 Jahren fahren nur mit einer erwachsenen Person.
+    - id: hunde
+      titel: Hunde an Bord
+      wo: suche
+      text: Vierbeiner auf dem Wasser.
+      angaben:
+        - id: mit
+          text: "Hunde dürfen mit, wenn sie eine Hundeweste tragen."
     - id: impressum
       titel: Impressum
       wo: fuss
       text: Verantwortlich ist Rudi Wellmann, Bootsverleiher (ausgedacht), Steg 2.
   auftraege:
+    - id: verleih-hunde
+      art: suche
+      fragen:
+        - text: Darf ein Hund mit ins Boot?
+          angabe: hunde.mit
+          weg: "Suchfeld, Wort „Hund“"
+          hinweis: Kein Menüpunkt nennt Hunde. Such nach dem Wort.
     - id: verleih-preis
       art: menue
       fragen:
@@ -483,7 +539,7 @@
           weg: "Menü „Preise“, dann der Link „Gutschein für Klassen“"
           hinweis: Es geht um Geld. Folge dem Link auf der Seite, die Preise nennt.
     - id: verleih-alter
-      art: suche
+      art: link
       fragen:
         - text: Wer darf nur mit einer erwachsenen Person fahren?
           angabe: regeln.alter

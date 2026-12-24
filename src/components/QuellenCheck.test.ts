@@ -106,7 +106,7 @@ test("die Website: Wer und Wann stehen auf Unterseiten, Belege-Werte eigener Typ
     const seite = (rolle: string) => q.stellen.find((s) => s.rolle === rolle)!.seite;
     expect(seite("autor")).toBe("Über uns");
     expect(seite("datum")).toBe("Aktuelles");
-    expect(q.orte.wer).toEqual(q.werte.wer === "unbekannt" ? ["autor", "fuss"] : ["autor"]);
+    expect(q.orte.wer).toEqual(["autor", "fuss"]);
     expect(q.grund.length).toBeGreaterThan(10);
   }
   expect(urteilAus({ wer: "fach", wann: "passt", wozu: "informieren", belege: "messung" })).toBe("verlaesslich");
