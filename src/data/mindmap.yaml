@@ -1,0 +1,53 @@
+# Erfundene Tiere für die Mindmap. Jeder Knoten: Wort, Eltern („mitte“ oder Kennung), Äste mit Leitfrage, Blätter mit Satz im Text.
+- id: wolkenhase
+  tier: Wolkenhase
+  knoten:
+    - { id: aussehen, wort: Aussehen, eltern: mitte, frage: "Wie sieht er aus?" }
+    - { id: fell, wort: weißes Fell, eltern: aussehen, satz: "Der Wolkenhase hat ein weißes Fell." }
+    - { id: ohren, wort: lange Ohren, eltern: aussehen, satz: "Seine Ohren sind lang und spitz." }
+    - { id: raum, wort: Lebensraum, eltern: mitte, frage: "Wo lebt er?" }
+    - { id: krone, wort: Baumkronen, eltern: raum, satz: "Er lebt hoch oben in Baumkronen." }
+    - { id: nahrung, wort: Nahrung, eltern: mitte, frage: "Was frisst er?" }
+    - { id: sommer, wort: im Sommer, eltern: nahrung, frage: "Was frisst er, wenn es warm ist?" }
+    - { id: winter, wort: im Winter, eltern: nahrung, frage: "Was frisst er, wenn es kalt ist?" }
+    - { id: zahn, wort: Löwenzahn, eltern: sommer, satz: "Im Sommer frisst er am liebsten Löwenzahn." }
+    - { id: rinde, wort: Rinde, eltern: winter, satz: "Wenn es schneit, nagt er an Rinde." }
+- id: flussmops
+  tier: Flussmops
+  knoten:
+    - { id: aussehen, wort: Aussehen, eltern: mitte, frage: "Wie sieht er aus?" }
+    - { id: nase, wort: platte Nase, eltern: aussehen, satz: "Der Flussmops hat eine platte Nase." }
+    - { id: fuss, wort: Schwimmhäute, eltern: aussehen, satz: "Zwischen seinen Zehen wachsen Schwimmhäute." }
+    - { id: nahrung, wort: Nahrung, eltern: mitte, frage: "Was frisst er?" }
+    - { id: algen, wort: Algen, eltern: nahrung, satz: "Er frisst vor allem Algen." }
+    - { id: feinde, wort: Feinde, eltern: mitte, frage: "Wer jagt ihn?" }
+    - { id: wasser, wort: im Wasser, eltern: feinde, frage: "Wer jagt ihn beim Schwimmen?" }
+    - { id: land, wort: an Land, eltern: feinde, frage: "Wer jagt ihn auf der Wiese?" }
+    - { id: hecht, wort: Hecht, eltern: wasser, satz: "Beim Schwimmen muss er sich vor dem Hecht hüten." }
+    - { id: fuchs, wort: Fuchs, eltern: land, satz: "Am Ufer lauert ihm der Fuchs auf." }
+- id: nebelotter
+  tier: Nebelotter
+  knoten:
+    - { id: raum, wort: Lebensraum, eltern: mitte, frage: "Wo lebt sie?" }
+    - { id: nest, wort: Schlafplatz, eltern: raum, frage: "Wo schläft sie?" }
+    - { id: jagd, wort: Jagdplatz, eltern: raum, frage: "Wo jagt sie?" }
+    - { id: hoehle, wort: Uferhöhle, eltern: nest, satz: "Die Nebelotter schläft in einer Höhle am Ufer." }
+    - { id: strom, wort: Stromschnelle, eltern: jagd, satz: "Zum Jagen taucht sie in die Stromschnellen." }
+    - { id: nahrung, wort: Nahrung, eltern: mitte, frage: "Was frisst sie?" }
+    - { id: fisch, wort: kleine Fische, eltern: nahrung, satz: "Sie frisst kleine Fische." }
+    - { id: krebs, wort: Krebse, eltern: nahrung, satz: "Manchmal knackt sie auch Krebse." }
+    - { id: aussehen, wort: Aussehen, eltern: mitte, frage: "Wie sieht sie aus?" }
+    - { id: pelz, wort: grauer Pelz, eltern: aussehen, satz: "Ihr Pelz ist grau wie Nebel." }
+- id: kieselschwan
+  tier: Kieselschwan
+  knoten:
+    - { id: aussehen, wort: Aussehen, eltern: mitte, frage: "Wie sieht er aus?" }
+    - { id: hals, wort: kurzer Hals, eltern: aussehen, satz: "Der Kieselschwan hat einen erstaunlich kurzen Hals." }
+    - { id: feder, wort: braune Federn, eltern: aussehen, satz: "Seine Federn sind braun wie Kiesel." }
+    - { id: brut, wort: Brut, eltern: mitte, frage: "Wie bekommt er Junge?" }
+    - { id: nest, wort: Nest, eltern: brut, frage: "Wo liegen die Eier?" }
+    - { id: ei, wort: Eier, eltern: brut, frage: "Wie sehen die Eier aus?" }
+    - { id: kies, wort: Kiesbank, eltern: nest, satz: "Er legt seine Eier auf eine Kiesbank." }
+    - { id: gruen, wort: grün getupft, eltern: ei, satz: "Die Eier sind grün getupft." }
+    - { id: nahrung, wort: Nahrung, eltern: mitte, frage: "Was frisst er?" }
+    - { id: schnecke, wort: Schnecken, eltern: nahrung, satz: "Er sucht im flachen Wasser nach Schnecken." }

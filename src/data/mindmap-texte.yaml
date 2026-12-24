@@ -1,0 +1,14 @@
+# Texte der Komponente Mindmap für Kinder.
+- id: kinder
+  auftrag: "Baue die Mindmap zum Text: Wähle bei jedem Stichwort, woran es hängt."
+  haengt: "{wort} hängt an:"
+  waehle: "– wählen –"
+  mindmap: Deine Mindmap
+  offen: "Noch nicht angehängt:"
+  zuHoch: "„{wort}“ hängt zu weit oben. Ist es wirklich so allgemein wie die anderen Begriffe auf dieser Ebene?"
+  zuTief: "„{wort}“ hängt zu weit unten. Gehört es wirklich unter „{gewaehlt}“?"
+  falsch: "„{wort}“ hängt am falschen Ast. Passt es zur Frage „{frage}“?"
+  imText: "Im Text steht: „{satz}“"
+  anzahl: "{n} Stichwörter hängen noch falsch."
+  unbeantwortet: Hänge jedes Stichwort an.
+  loesung: Die Mindmap

@@ -1,0 +1,96 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Die passende Skizze
+description: Mindmap, Ursache und Folge oder zeitliche Abfolge wählen.
+competencies: [textinhalt-visualisieren]
+scope: |
+  Die Form der Skizze hängt vom Text ab: Eine Mindmap ordnet Teile eines Themas. Pfeile von Ursache zu Folge zeigen,
+  warum etwas geschieht. Eine Reihe von Pfeilen zeigt die zeitliche Abfolge.
+blocks:
+  - type: section
+    id: einstieg
+    title: Teile oder Pfeile?
+    blocks:
+      - type: single-choice
+        id: sk-wahl
+        text: "Ein Text erklärt: Regen fällt, der Fluss steigt, der Weg wird gesperrt. Welche Skizze passt?"
+        options:
+          - text: Eine Mindmap mit drei Ästen rund um das Wort „Regen“.
+            correct: false
+            info: Die drei sind keine Teile eines Themas, sie folgen aufeinander.
+          - text: Pfeile von Ursache zu Folge, also eine Kette.
+            correct: true
+            info: Jeder Schritt bewirkt den nächsten.
+          - text: Eine Liste, in der die drei Wörter nach dem ABC stehen.
+            correct: false
+            info: Dann sieht man nicht, was was bewirkt.
+          - text: Eine Tabelle, die nur die drei Wörter nebeneinander zeigt.
+            correct: false
+            info: Auch dort fehlen die Verbindungen.
+        explanation: Die Skizze zeigt, wie die Aussagen zusammenhängen.
+  - type: section
+    id: regel
+    title: Drei Formen
+    blocks:
+      - type: table
+        caption: Welche Form wann?
+        header: [Im Text steht, Skizze]
+        rows:
+          - ["Teile und Beispiele eines Themas", "Mindmap"]
+          - ["„weil“, „deshalb“, „dadurch“", "Ursache → Folge"]
+          - ["„zuerst“, „dann“, „zum Schluss“", "Abfolge von Schritten"]
+  - type: section
+    id: uebung
+    title: Skizziere
+    blocks:
+      - type: ordering
+        id: sk-ursache
+        text: "„Weil es viel geregnet hat, schwillt die Flusse an. Dadurch überflutet sie den Uferweg. Deshalb sperrt die Stadt den Weg.“ Ordne von der ersten Ursache zur letzten Folge."
+        items:
+          - Es regnet stark.
+          - Die Flusse steigt.
+          - Der Uferweg wird überflutet.
+          - Die Stadt sperrt den Weg.
+        explanation: Jeder Pfeil bedeutet „führt zu“.
+      - type: ordering
+        id: sk-abfolge
+        text: "„Vor dem Paddeln meldet man sich am Steg an. Danach zieht man die Weste an. Erst dann steigt man ins Boot, und zum Schluss bringt man es zurück.“ Ordne die Schritte."
+        items:
+          - Am Steg anmelden.
+          - Weste anziehen.
+          - Ins Boot steigen.
+          - Das Boot zurückbringen.
+        explanation: "„Vor“, „danach“, „dann“ und „zum Schluss“ geben die Reihenfolge an."
+      - type: single-choice
+        id: sk-pfeil
+        text: "„Die Biber bauen einen Damm. Dadurch staut sich das Wasser.“ Wie zeichnest du das?"
+        options:
+          - text: "Damm → Wasser staut sich"
+            correct: true
+            info: Der Pfeil zeigt von der Ursache zur Folge.
+          - text: "Wasser staut sich → Damm"
+            correct: false
+            info: Dann wäre das Stauen die Ursache des Damms.
+          - text: "Damm und Wasser ohne Pfeil"
+            correct: false
+            info: Dann fehlt, was was bewirkt.
+          - text: "Biber → Wasser → Damm"
+            correct: false
+            info: Die Reihenfolge stimmt nicht mit dem Text überein.
+        explanation: Pfeile zeigen die Richtung von Ursache zu Folge.
+      - type: open-task
+        id: sk-referat
+        task: "Zeichne auf Papier eine Skizze zu diesem Text und wähle die Form selbst: „Der Kieselschwan frisst Schnecken. Er legt Eier auf Kiesbänke. Die Eier sind grün getupft. Sein Hals ist kurz, seine Federn sind braun.“ Nutze die Skizze dann als Gliederung für dein Referat."
+        answer: [photo, text]
+        points:
+          - {
+              text: "Form passt: Mindmap, weil der Text Teile eines Themas nennt.",
+              source: /visualisieren/skizze/#regel,
+            }
+          - {
+              text: "Oberbegriffe wie Nahrung, Brut und Aussehen stehen über den Einzelheiten.",
+              source: /visualisieren/mindmap/#regel,
+            }
+          - { text: "Nur Stichwörter, keine ganzen Sätze.", kind: form }
+        solution: |
+          Mitte: Kieselschwan. Äste: Nahrung (Schnecken), Brut (Kiesbank, Eier grün getupft), Aussehen (kurzer Hals,
+          braune Federn). Für das Referat werden aus den Ästen die drei Punkte des Hauptteils.
