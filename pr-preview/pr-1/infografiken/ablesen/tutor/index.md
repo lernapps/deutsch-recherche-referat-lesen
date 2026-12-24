@@ -51,7 +51,7 @@ Werte ablesen und zwei Teile einer Infografik verknüpfen.
 
 - **Infografik**: Titel, Diagramm, Zeichen und kurzer Text, die zusammen über ein Thema informieren.
 
-- **Quellenzeile**: Die Zeile unter einer Grafik, die sagt, wer die Zahlen erhoben hat und wann.
+- **Quellenzeile**: Die Zeile unter einer Grafik, die sagt, woher die Zahlen stammen.
 
 - **Piktogramm**: Ein kleines Bild, das für eine Menge steht. Die Legende sagt, für wie viel.
 
@@ -79,6 +79,8 @@ Zuerst: Lies einen Wert aus **einem** Teil.
 Jetzt brauchst du **zwei** Angaben: zwei Säulen oder eine Säule und den Text.
 
 - Aufgabe `ig-verknuepfen` (unten)
+
+- Aufgabe `ig-offen` (unten)
 
 ### Aufgabe ig-einstieg
 
@@ -173,9 +175,7 @@ Jetzt brauchst du **zwei** Angaben: zwei Säulen oder eine Säule und den Text.
   - Nr. 59: **Uferputz an der Flusse** - 2022: 22 volle Müllsäcke - 2023: 16 volle Müllsäcke - 2024: 12 volle Müllsäcke - 2025: 10 volle Müllsäcke 2025 war in jedem zweiten Sack vor allem Plastik. Reihe für 2022: 11 × ■ (steht für 2) Quelle: Zählung des Uferputz-Teams Flussdorf, 2025. Alles ausgedacht. In welchem Jahr ist die Zahl der vollen Müllsäcke am niedrigsten? - 2022 - 2023 - 2024 - 2025 → Lösung: 2025
   - Nr. 60: **Gummienten im Flussrennen** - 2022: 4 Gummienten - 2023: 6 Gummienten - 2024: 8 Gummienten - 2025: 12 Gummienten 2022 war jede zweite Gummiente gelb. Reihe für 2025: 6 × ■ (steht für 2) Quelle: Zählung des Entenklubs Flussdorf, 2025. Alles ausgedacht. Wie viele Gummienten waren es 2022? → Lösung: 4
   - Nr. 61: **Uferputz an der Flusse** - 2022: 24 volle Müllsäcke - 2023: 18 volle Müllsäcke - 2024: 10 volle Müllsäcke - 2025: 22 volle Müllsäcke 2025 war in jedem zweiten Sack vor allem Plastik. Reihe für 2022: 12 × ■ (steht für 2) Quelle: Zählung des Uferputz-Teams Flussdorf, 2025. Alles ausgedacht. In welchem Jahr ist die Zahl der vollen Müllsäcke am höchsten? - 2022 - 2023 - 2024 - 2025 → Lösung: 2022
-  - Nr. 62: **Gummienten im Flussrennen** - 2022: 10 Gummienten - 2023: 14 Gummienten - 2024: 20 Gummienten - 2025: 22 Gummienten 2025 war jede zweite Gummiente gelb. Reihe für 2024: 10 × ■ (steht für 2) Quelle: Zählung des Entenklubs Flussdorf, 2025. Alles ausgedacht. Wie viele Gummienten waren es 2025? → Lösung: 22
-  - Nr. 63: **Gummienten im Flussrennen** - 2022: 24 Gummienten - 2023: 20 Gummienten - 2024: 16 Gummienten - 2025: 14 Gummienten 2024 war jede zweite Gummiente gelb. Reihe für 2022: 12 × ■ (steht für 2) Quelle: Zählung des Entenklubs Flussdorf, 2025. Alles ausgedacht. In welchem Jahr ist die Zahl der Gummienten am niedrigsten? - 2022 - 2023 - 2024 - 2025 → Lösung: 2025
-- Hier stehen die Nummern 1 bis 63 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 61 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe ig-verknuepfen
 
@@ -250,6 +250,15 @@ Jetzt brauchst du **zwei** Angaben: zwei Säulen oder eine Säule und den Text.
   - Nr. 60: **Gummienten im Flussrennen** - 2022: 4 Gummienten - 2023: 6 Gummienten - 2024: 8 Gummienten - 2025: 12 Gummienten 2022 war jede zweite Gummiente gelb. Reihe für 2025: 6 × ■ (steht für 2) Quelle: Zählung des Entenklubs Flussdorf, 2025. Alles ausgedacht. Wie viele Gummienten waren 2022 gelb? → Lösung: 2
   - Nr. 61: **Uferputz an der Flusse** - 2022: 24 volle Müllsäcke - 2023: 18 volle Müllsäcke - 2024: 10 volle Müllsäcke - 2025: 22 volle Müllsäcke 2025 war in jedem zweiten Sack vor allem Plastik. Eine Reihe aus einem der Jahre: 12 × ■ (steht für 2) Quelle: Zählung des Uferputz-Teams Flussdorf, 2025. Alles ausgedacht. Welches Jahr zeigt die Reihe aus Zeichen? - 2022 - 2023 - 2024 - 2025 → Lösung: 2022
   - Nr. 62: **Gummienten im Flussrennen** - 2022: 10 Gummienten - 2023: 14 Gummienten - 2024: 20 Gummienten - 2025: 22 Gummienten 2025 war jede zweite Gummiente gelb. Reihe für 2024: 10 × ■ (steht für 2) Quelle: Zählung des Entenklubs Flussdorf, 2025. Alles ausgedacht. Wie groß ist der Unterschied zwischen 2025 und 2024 (Gummienten)? → Lösung: 2
-  - Nr. 63: **Gummienten im Flussrennen** - 2022: 24 Gummienten - 2023: 20 Gummienten - 2024: 16 Gummienten - 2025: 14 Gummienten 2024 war jede zweite Gummiente gelb. Reihe für 2022: 12 × ■ (steht für 2) Quelle: Zählung des Entenklubs Flussdorf, 2025. Alles ausgedacht. Wie viele Gummienten waren 2024 gelb? → Lösung: 8
-  - Nr. 64: **Kanus beim Verleih** - 2022: 4 ausgeliehene Kanus - 2023: 8 ausgeliehene Kanus - 2024: 12 ausgeliehene Kanus - 2025: 6 ausgeliehene Kanus 2025 war jedes zweite ausgeliehene Kanu rot. Eine Reihe aus einem der Jahre: 4 × ■ (steht für 2) Quelle: Zählung des Bootsverleihs am Steg, 2025. Alles ausgedacht. Welches Jahr zeigt die Reihe aus Zeichen? - 2022 - 2023 - 2024 - 2025 → Lösung: 2023
-- Hier stehen die Nummern 1 bis 64 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 62 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+
+### Aufgabe ig-offen
+
+- Aufgabe: Eine Infografik zeigt eine Säule je Jahr für gezählte Störche und darunter den Satz „2024 war jeder zweite Storch ein Jungtier.“ Schreib auf, wie du herausfindest, wie viele Jungtiere es 2024 waren.
+- Antwortformat: in eigenen Worten eintippen
+- Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
+  - P1 (Inhalt) Du liest zuerst die Säule für 2024 ab. Quelle: [/infografiken/ablesen/#regel](../../../infografiken/ablesen/#regel)
+  - P2 (Inhalt) Du nimmst den Satz dazu und halbierst den Wert. Quelle: [/infografiken/ablesen/#regel](../../../infografiken/ablesen/#regel)
+- Musterantwort: Ich lese die Höhe der Säule für 2024 ab. Der Satz sagt, dass die Hälfte Jungtiere waren. Also halbiere ich die Zahl.
+- So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
+- Link: [../?via=tutor#ig-offen](../?via=tutor#ig-offen)

@@ -60,6 +60,7 @@ Was das Publikum in jedem Teil braucht:
 **Beispiel: Guter und schwacher Schluss**
 
 Gut: „Biberdämme stauen das Wasser, ein Rohr kann helfen. Nächstes Jahr wird wieder gezählt. Quelle: Flussamt.“
+
 Schwach: „Übrigens wiegen Biber viel. Das war’s.“ Neues statt Zusammenfassung, keine Quelle.
 
 ### Gliedere
@@ -97,7 +98,7 @@ Schwach: „Übrigens wiegen Biber viel. Das war’s.“ Neues statt Zusammenfas
 
 - Aufgabe: Referat „Biber in Flussdorf“: Die fünf Sätze sind durcheinander. Ordne sie so, dass jeder an den vorigen anschließt.
 - Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
-- Lösung: 1. Wisst ihr, wer nachts an unserem Ufer Bäume fällt?, 2. Biber fällen Bäume und bauen damit Dämme., 3. Hinter so einem Damm steigt das Wasser und läuft über den Uferweg., 4. Ein Rohr im Damm kann den Wasserstand niedrig halten, ohne die Biber zu vertreiben., 5. Merkt euch: Biberdämme stauen Wasser, und ein Rohr kann helfen. Das weiß ich vom Flussamt und aus dem Lexikon.
+- Lösung: 1. Wisst ihr, wer nachts an unserem Ufer Bäume fällt?, 2. Biber fällen Bäume und bauen damit Dämme., 3. Hinter so einem Damm steigt das Wasser und läuft über den Uferweg., 4. Ein Rohr im Damm kann den Wasserstand niedrig halten, ohne die Biber zu vertreiben., 5. Merkt euch: Biberdämme stauen Wasser, und ein Rohr kann helfen. Im Herbst wird wieder gezählt. Das weiß ich vom Flussamt und aus dem Lexikon.
 - Erklärung: Neugier wecken, dann erst die Ursache, die Folge und die Lösung, zum Schluss Zusammenfassung mit Quellen.
 - Link: [../?via=tutor#gl-ordnen](../?via=tutor#gl-ordnen)
 
@@ -108,10 +109,10 @@ Schwach: „Übrigens wiegen Biber viel. Das war’s.“ Neues statt Zusammenfas
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Die Einleitung weckt noch keine Neugier. – Eine Frage oder ein kleines Erlebnis würde zum Zuhören einladen.
   - ✓ Das Baujahr der Brücke gehört nicht zum Thema. – Der Hauptteil bleibt bei den Bibern.
-  - ✓ Im Schluss fehlen Zusammenfassung und Quellen. – Das Publikum soll sich etwas merken und wissen, woher es stammt.
+  - ✓ Im Schluss fehlen Zusammenfassung, Ausblick und Quellen. – Das Publikum soll sich etwas merken und wissen, woher es stammt.
   - ✗ Im Hauptteil darf nur ein einziger Punkt stehen. – Zwei bis vier Punkte sind gut.
   - ✗ Die Nahrung muss in die Einleitung. – Die Einleitung nennt das Thema, die Einzelheiten kommen im Hauptteil.
-- Lösung: Die Einleitung weckt noch keine Neugier.; Das Baujahr der Brücke gehört nicht zum Thema.; Im Schluss fehlen Zusammenfassung und Quellen.
+- Lösung: Die Einleitung weckt noch keine Neugier.; Das Baujahr der Brücke gehört nicht zum Thema.; Im Schluss fehlen Zusammenfassung, Ausblick und Quellen.
 - Erklärung: Einleitung, Hauptteil und Schluss haben je eine eigene Aufgabe.
 - Link: [../?via=tutor#gl-fehler](../?via=tutor#gl-fehler)
 
@@ -122,7 +123,7 @@ Schwach: „Übrigens wiegen Biber viel. Das war’s.“ Neues statt Zusammenfas
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
   - P1 (Inhalt) Drei Teile: Einleitung, Hauptteil, Schluss. Quelle: [/referat/gliedern/#regel](../../../referat/gliedern/#regel)
   - P2 (Inhalt) Zwei bis vier Punkte, die alle zum Thema gehören. Quelle: [/referat/gliedern/#regel](../../../referat/gliedern/#regel)
-  - P3 (Inhalt) Am Ende stehen Quellen. Quelle: [/referat/gliedern/#regel](../../../referat/gliedern/#regel)
-- Musterantwort: Einleitung: Wie tief ist unser Fluss? Hauptteil: Länge und Verlauf, Tiere am Ufer, Schutz und Regeln. Schluss: Zusammenfassung; Quellen: Lexikon, Flussamt, Interview mit Frau Dorn.
+  - P3 (Inhalt) Der Schluss hat Zusammenfassung, Ausblick und Quellen. Quelle: [/referat/gliedern/#regel](../../../referat/gliedern/#regel)
+- Musterantwort: Einleitung: Wie tief ist unser Fluss? Hauptteil: Länge und Verlauf, Tiere am Ufer, Schutz und Regeln. Schluss: Zusammenfassung; Ausblick: Im Herbst wird wieder gezählt. Quellen: Lexikon, Flussamt, Interview mit Frau Dorn.
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#gl-eigene](../?via=tutor#gl-eigene)

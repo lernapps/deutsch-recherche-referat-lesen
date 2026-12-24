@@ -60,6 +60,7 @@ Welche Form wann?:
 **Beispiel: Beispiel und Gegenbeispiel**
 
 „Die Brücke ist nass, deshalb ist sie glatt.“ → Pfeil: nass → glatt.
+
 „Die Brücke hat drei Bögen und ein Geländer.“ Hier bewirkt nichts etwas: Das sind Teile, also Mindmap.
 
 ### Skizziere
@@ -116,7 +117,7 @@ Welche Form wann?:
 
 ### Aufgabe sk-referat
 
-- Aufgabe: Zeichne auf Papier eine Skizze zu diesem Text und wähle die Form selbst: „Der Teichgleiter frisst Wasserlinsen. Er baut Nester aus Schilf. Die Jungen sind gestreift. Seine Flügel sind schmal, sein Schnabel ist blau.“ Nutze die Skizze dann als Gliederung für dein Referat.
+- Aufgabe: Zeichne auf Papier eine Skizze zu diesem Text, wähle die Form selbst und schreib unten die Stichwörter auf: „Der Teichgleiter frisst Wasserlinsen. Er baut Nester aus Schilf. Die Jungen sind gestreift. Seine Flügel sind schmal, sein Schnabel ist blau.“ Nutze die Skizze dann als Gliederung für dein Referat.
 - Antwortformat: in eigenen Worten eintippen
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
   - P1 (Inhalt) Form passt: Mindmap, weil der Text Teile eines Themas nennt. Quelle: [/visualisieren/skizze/#regel](../../../visualisieren/skizze/#regel)

@@ -175,7 +175,7 @@ Ein Beispiel direkt an die Mitte hängen oder einen Oberbegriff unter einen ande
 
 ### Aufgabe mm-selbst
 
-- Aufgabe: Jetzt ohne Vorgaben. Lies: „Der Moorhüpfer hat lange Beine und eine gelbe Kehle. Er lebt zwischen Schilf und in alten Gräben. Er fängt Mücken und Käfer.“ Suche die Stichwörter, gib den Ästen selbst Namen und zeichne die Mindmap.
+- Aufgabe: Jetzt ohne Vorgaben. Lies: „Der Moorhüpfer hat lange Beine und eine gelbe Kehle. Er lebt zwischen Schilf und in alten Gräben. Er fängt Mücken und Käfer.“ Suche die Stichwörter, gib den Ästen selbst Namen zeichne die Mindmap auf Papier und schreib sie unten auf.
 - Antwortformat: in eigenen Worten eintippen
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
   - P1 (Inhalt) In der Mitte steht das Tier. Quelle: [/visualisieren/mindmap/#regel](../../../visualisieren/mindmap/#regel)

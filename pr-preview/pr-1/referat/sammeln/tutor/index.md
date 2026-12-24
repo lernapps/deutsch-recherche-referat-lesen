@@ -53,24 +53,26 @@ Jede Notiz durch beide Filter:
 - Filter | Frage
 - Thema | Beantwortet das eine Frage meines Referats?
 - Quelle | Wer, wann, wozu, Belege: Ist es geprüft?
-- Fundort | Feste Daten: Lexikon. Messwerte: Messstelle. Erlebtes: Interview.
+
+Wo findest du was? Feste Daten im Lexikon, Messwerte bei der Messstelle, Erlebtes im Interview.
 
 **Beispiel: Beispiel und Gegenbeispiel**
 
 Referat über Biber: „Im März wurden zwölf gezählt (Flussamt).“ Passt und ist belegt: hinein.
+
 „Das Lexikon nennt 48 Kilometer Flusslänge.“ Belegt, aber nicht zum Thema: heraus.
 
 ### Wähle aus
 
-- Aufgabe `sm-sortieren` (unten)
-
 - Aufgabe `sm-quellen` (unten)
+
+- Aufgabe `sm-sortieren` (unten)
 
 - Aufgabe `sm-auswahl` (unten)
 
 ### Aufgabe sm-einstieg
 
-- Aufgabe: Du hast 30 Notizen für 4 Minuten Referat über Biber. Womit wählst du aus?
+- Aufgabe: Du hast 30 Notizen für 4 Minuten Referat über Biber. Wie wählst du aus?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Ich nehme alles, was ich selbst spannend fand. – Spannend heißt noch nicht passend oder geprüft.
@@ -80,6 +82,14 @@ Referat über Biber: „Im März wurden zwölf gezählt (Flussamt).“ Passt und
 - Lösung: Ich nehme, was zu meinen Fragen passt und geprüft ist.
 - Erklärung: Sammeln heißt noch nicht vortragen.
 - Link: [../?via=tutor#sm-einstieg](../?via=tutor#sm-einstieg)
+
+### Aufgabe sm-quellen
+
+- Aufgabe: Wo suchst du die Antwort am besten?
+- Antwortformat: jedem Eintrag links den passenden rechts zuordnen
+- Lösung: Wie lang ist die Flusse? – Lexikonartikel; Wie fühlt es sich an, frühmorgens Tiere zu beobachten? – Gespräch mit Frau Dorn; Wie hoch stand das Wasser in diesem Frühling? – Messbuch des Flussamts; Darf man heute mit dem Kanu aufs Wasser? – Seite des Verleihs von heute
+- Erklärung: Jede Frage hat eine Quelle, die es am besten weiß.
+- Link: [../?via=tutor#sm-quellen](../?via=tutor#sm-quellen)
 
 ### Aufgabe sm-sortieren
 
@@ -148,14 +158,6 @@ Referat über Biber: „Im März wurden zwölf gezählt (Flussamt).“ Passt und
   - Nr. 56: Dein Referat heißt „Biber in Flussdorf“. Du hast Notizen gesammelt. Was nimmst du hinein? Kommt hinein · Erst prüfen · Passt nicht zum Thema - Flussamt, Zählung März: zwölf Biber in vier Familien. - Frau Dorn, Flussamt: Biber brauchen im Frühling Ruhe. - Flussamt, neu: Die alte Brücke hat drei Bögen. - Ein Zoo in einer anderen Stadt hat zwei Biber. - Jemand am Ufer: Biber fressen alle Fische. - Die alte Brücke wurde 1872 gebaut. → Lösung: - Flussamt, Zählung März: zwölf Biber in vier Familien. → Kommt hinein - Frau Dorn, Flussamt: Biber brauchen im Frühling Ruhe. → Kommt hinein - Flussamt, neu: Die alte Brücke hat drei Bögen. → Passt nicht zum Thema - Ein Zoo in einer anderen Stadt hat zwei Biber. → Passt nicht zum Thema - Jemand am Ufer: Biber fressen alle Fische. → Erst prüfen - Die alte Brücke wurde 1872 gebaut. → Passt nicht zum Thema
   - Nr. 57: Dein Referat heißt „Biber in Flussdorf“. Du hast Notizen gesammelt. Was nimmst du hinein? Kommt hinein · Erst prüfen · Passt nicht zum Thema - Flussamt, Zählung März: zwölf Biber in vier Familien. - Flussamt, neu: Die alte Brücke hat drei Bögen. - Der Bootsverleih kostet 12 Euro pro Stunde. - Die alte Brücke wurde 1872 gebaut. - Ein Zoo in einer anderen Stadt hat zwei Biber. - Werbung für Pantoffeln: Biber lieben Flussdorf besonders. → Lösung: - Flussamt, Zählung März: zwölf Biber in vier Familien. → Kommt hinein - Flussamt, neu: Die alte Brücke hat drei Bögen. → Passt nicht zum Thema - Der Bootsverleih kostet 12 Euro pro Stunde. → Passt nicht zum Thema - Die alte Brücke wurde 1872 gebaut. → Passt nicht zum Thema - Ein Zoo in einer anderen Stadt hat zwei Biber. → Passt nicht zum Thema - Werbung für Pantoffeln: Biber lieben Flussdorf besonders. → Erst prüfen
 - Hier stehen die Nummern 1 bis 57 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
-
-### Aufgabe sm-quellen
-
-- Aufgabe: Wo suchst du die Antwort am besten?
-- Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Wie lang ist die Flusse? – Lexikonartikel; Wie fühlt es sich an, frühmorgens Tiere zu beobachten? – Gespräch mit Frau Dorn; Wie hoch stand das Wasser in diesem Frühling? – Messbuch des Flussamts; Darf man heute mit dem Kanu aufs Wasser? – Seite des Verleihs von heute
-- Erklärung: Jede Frage hat eine Quelle, die es am besten weiß.
-- Link: [../?via=tutor#sm-quellen](../?via=tutor#sm-quellen)
 
 ### Aufgabe sm-auswahl
 

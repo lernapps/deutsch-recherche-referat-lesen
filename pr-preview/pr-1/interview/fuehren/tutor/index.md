@@ -67,13 +67,16 @@ Suggestivfragen wie „Sie finden das doch auch schlimm, oder?“ legen die Antw
 **Ein Interview zum Nachlesen.** Setz an den drei Stellen die passende Nachfrage ein.
 
 Du: „Was hat sich am Fluss verändert?“
+
 Frau Dorn: „So einiges.“ **(1)**
-Du: …
+
 Frau Dorn: „Seit dem Frühling stehen beim Altarm zwei neue Dämme. Das Wasser steht dort höher.“
+
 Du: „Und was bedeutet das für die Leute?“
+
 Frau Dorn: „Manche beschweren sich.“ **(2)**
-Du: …
-Frau Dorn: „Vor allem Spaziergänger, weil der Uferweg nass ist. Biber gibt es übrigens sehr viele.“ **(3)**
+
+Frau Dorn: „Vor allem Spaziergänger, weil der Uferweg nass ist. Und im Sommer kommen übrigens sehr viele Kanus.“ **(3)**
 
 - Aufgabe `fu-stelle1` (unten)
 
@@ -83,9 +86,9 @@ Frau Dorn: „Vor allem Spaziergänger, weil der Uferweg nass ist. Biber gibt es
 
 - Aufgabe `fu-woher` (unten)
 
-- Aufgabe `fu-gespraech` (unten)
-
 - Aufgabe `fu-paare` (unten)
+
+- Aufgabe `fu-gespraech` (unten)
 
 - Aufgabe `fu-nachfrage` (unten)
 
@@ -130,7 +133,7 @@ Frau Dorn: „Vor allem Spaziergänger, weil der Uferweg nass ist. Biber gibt es
 
 ### Aufgabe fu-stelle3
 
-- Aufgabe: Stelle (3): „Biber gibt es sehr viele.“ Was fragst du für dein Referat?
+- Aufgabe: Stelle (3): „Sehr viele Kanus.“ Was fragst du für dein Referat?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ „Finden Sie das gut oder schlecht?“ – Die Zahl bleibt ungeklärt.
@@ -154,14 +157,6 @@ Frau Dorn: „Vor allem Spaziergänger, weil der Uferweg nass ist. Biber gibt es
 - Erklärung: Bei erstaunlichen Aussagen fragt man nach dem Beleg. Biber fressen übrigens Pflanzen.
 - Link: [../?via=tutor#fu-woher](../?via=tutor#fu-woher)
 
-### Aufgabe fu-gespraech
-
-- Aufgabe: Die Zeilen eines Interviews sind durcheinander. Ordne sie so, dass jede auf die vorige antwortet.
-- Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
-- Lösung: 1. Du: „Was beobachten Sie morgens am Wehr?“, 2. Frau Dorn: „Oft sehe ich Spuren im Schlamm.“, 3. Du: „Was für Spuren sind das?“, 4. Frau Dorn: „Abdrücke mit Schwimmhäuten, die stammen vom Biber.“, 5. Du: „Woran erkennen Sie, dass sie frisch sind?“, 6. Frau Dorn: „Die Ränder sind noch scharf und feucht.“
-- Erklärung: Jede Nachfrage knüpft an ein Wort der letzten Antwort an.
-- Link: [../?via=tutor#fu-gespraech](../?via=tutor#fu-gespraech)
-
 ### Aufgabe fu-paare
 
 - Aufgabe: Welche Nachfrage passt zu welcher Antwort?
@@ -169,6 +164,14 @@ Frau Dorn: „Vor allem Spaziergänger, weil der Uferweg nass ist. Biber gibt es
 - Lösung: „Menschen stören die Biber ganz unterschiedlich.“ – Was tun sie denn zum Beispiel?; „Im Frühling steigt das Wasser ziemlich.“ – Um wie viel ungefähr?; „Am Ufer passiert viel Interessantes.“ – Was haben Sie zuletzt dort beobachtet?; „Die Kanus sind ein Problem, sagt man.“ – Wer sagt das, und woher weiß er es?
 - Erklärung: Jede Nachfrage holt genau das, was der Antwort fehlt.
 - Link: [../?via=tutor#fu-paare](../?via=tutor#fu-paare)
+
+### Aufgabe fu-gespraech
+
+- Aufgabe: Die Zeilen eines Interviews sind durcheinander. Ordne sie so, dass jede auf die vorige antwortet.
+- Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
+- Lösung: 1. Du: „Was beobachten Sie morgens am Wehr?“, 2. Frau Dorn: „Oft sehe ich Spuren im Schlamm.“, 3. Du: „Was für Spuren sind das?“, 4. Frau Dorn: „Abdrücke mit Schwimmhäuten, die stammen vom Biber.“, 5. Du: „Woran erkennen Sie, dass sie frisch sind?“, 6. Frau Dorn: „Die Ränder sind noch scharf und feucht.“
+- Erklärung: Jede Nachfrage knüpft an die letzte Antwort an.
+- Link: [../?via=tutor#fu-gespraech](../?via=tutor#fu-gespraech)
 
 ### Aufgabe fu-nachfrage
 

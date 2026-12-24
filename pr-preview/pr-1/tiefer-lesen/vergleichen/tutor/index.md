@@ -63,6 +63,7 @@ Beim Vergleichen:
 - Frage | So prüfst du
 - Sagen beide das? | Such in beiden Texten. Andere Wörter zählen auch.
 - Sagt es nur einer? | Dann notiere, welcher.
+- Steht es in keinem? | Dann gehört es nicht in den Vergleich, auch wenn du es weißt.
 - Warum der Unterschied? | Wer hat den Text geschrieben, und wozu?
 
 **Merke: Typischer Fehler**
@@ -72,6 +73,7 @@ Etwas aus eigenem Wissen in die Tabelle schreiben, das in keinem der beiden Text
 **Beispiel: Beispiel: zwei Sätze**
 
 A: „Der See ist 9 Meter tief.“ B: „Unser See: tief genug für große Sprünge!“
+
 Gemeinsam: Der See ist tief. Nur A: die 9 Meter. Zu viel wäre: „B sagt, er ist 9 Meter tief.“
 
 ### Sortiere und erkläre
