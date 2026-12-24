@@ -33,6 +33,7 @@ export interface Quellentyp {
   datumWort: string;
   impressumWort: string;
   anschrift?: string;
+  belegLeer?: string;
   autorLeer: string;
   fussLeer: string;
   /** Das Impressum gehört dem Betreiber, nie der Person, die schreibt (Netzwerk). */
@@ -183,7 +184,7 @@ export function baue(plan: Bauplan, themen: Thema[], typen: Quellentyp[], texte:
               ? v % 3 === 0
                 ? thema.vage
                 : text(texte, `vage.${v % 3}`)
-              : text(texte, "fueller.beleg"),
+              : (typ.belegLeer ?? text(texte, "fueller.beleg")),
     rand: plan.wozu === "verkaufen" ? thema.werbung : text(texte, "fueller.rand"),
     fuss:
       typ.fussFest ??

@@ -1,0 +1,110 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Fragen vorbereiten
+description: Offene und geschlossene Fragen unterscheiden und ordnen.
+competencies: [interview]
+scope: |
+  Vor dem Interview steht das Ziel: Was will ich wissen? Offene Fragen laden zum Erzählen ein, geschlossene Fragen
+  lassen sich mit Ja, Nein oder einem Wort beantworten. Man beginnt mit einer leichten Frage, geht vom Allgemeinen zum
+  Besonderen und schließt mit einer offenen Schlussfrage.
+blocks:
+  - type: section
+    id: einstieg
+    title: Zwei Fragen, zwei Antworten
+    blocks:
+      - type: single-choice
+        id: fg-einstieg
+        text: "Du willst für dein Referat etwas vom Alltag am Fluss erfahren. Welche Frage bringt dir am meisten?"
+        options:
+          - text: Arbeiten Sie jeden Tag am Fluss?
+            correct: false
+            info: Darauf kommt wahrscheinlich nur ein Ja oder Nein.
+          - text: Ist es im Winter kalt am Wasser?
+            correct: false
+            info: Das weiß man meist schon, und ein Wort reicht.
+          - text: Wie sieht Ihr Tag am Fluss aus?
+            correct: true
+            info: Darauf erzählt die Person, und du bekommst Stoff.
+          - text: Mögen Sie Ihre Arbeit am Fluss?
+            correct: false
+            info: Auch hier genügt ein Ja.
+        explanation: Offene Fragen bringen Erzählungen.
+  - type: section
+    id: regel
+    title: Offen, geschlossen und die Reihenfolge
+    blocks:
+      - type: table
+        caption: Zwei Arten
+        header: [Art, Erkennungsprobe]
+        rows:
+          - [offen, "Die Antwort braucht Erzählen. Oft mit Wie, Was, Warum."]
+          - [geschlossen, "Ja, Nein, ein Wort oder eine Zahl reichen."]
+      - type: note
+        title: Probe
+        blocks:
+          - type: text
+            text: Stell dir die kürzeste höfliche Antwort vor. Ist sie ein Wort oder eine Zahl, ist die Frage geschlossen.
+      - type: table
+        caption: Reihenfolge im Gespräch
+        header: [Teil, Beispiel]
+        rows:
+          - [leichter Einstieg, "Seit wann arbeiten Sie hier?"]
+          - [allgemein, "Was passiert am Fluss?"]
+          - [genauer, "Wie zählen Sie die Biber?"]
+          - [Schluss, "Was möchten Sie noch sagen?"]
+  - type: section
+    id: uebung
+    title: Sortiere und ordne
+    blocks:
+      - type: vue-component
+        id: fg-sortieren
+        component: Sortieren
+        props:
+          runden: { data: sortieren }
+          auswahl: fragen
+          anzahl: 6
+          texte:
+            karte: Wohin gehört jede Frage?
+            falsch: "Noch nicht: {n} Karte(n) falsch. Zum Beispiel „{karte}“ liegt nicht bei „{gewaehlt}“. {hinweis}"
+            unbeantwortet: Lege jede Frage in ein Fach.
+            grenzfall: Knifflige Fragen
+        examples:
+          accepted:
+            - { seed: 1, answer: { o2: offen, o3: offen, z4: zu, g1: offen, z2: zu, o4: offen } }
+          rejected:
+            - { seed: 1, answer: { o2: zu, o3: offen, z4: zu, g1: offen, z2: zu, o4: offen } }
+      - type: ordering
+        id: fg-ordnen
+        text: "Dein Ziel: erfahren, wie die Biber in Flussdorf leben. Ordne die Fragen für das Gespräch."
+        items:
+          - Seit wann arbeiten Sie beim Flussamt?
+          - Was beobachten Sie am Fluss alles?
+          - Wie leben die Biber in Flussdorf genau?
+          - Was möchten Sie uns zum Schluss noch mitgeben?
+        explanation: Erst leicht ins Gespräch, dann vom Allgemeinen zum Besonderen, zum Schluss offen.
+      - type: single-choice
+        id: fg-umbauen
+        text: "„Ist die Flusse gefährlich?“ Wie wird daraus eine offene Frage?"
+        options:
+          - text: "Ist die Flusse sehr gefährlich?"
+            correct: false
+            info: Auch das lässt sich mit Ja oder Nein beantworten.
+          - text: "Wann wird die Flusse gefährlich für Menschen?"
+            correct: true
+            info: Jetzt muss die Person erklären.
+          - text: "Stimmt es, dass die Flusse gefährlich ist?"
+            correct: false
+            info: Auch hier reicht ein Ja.
+          - text: "Ist die Flusse gefährlich oder nicht?"
+            correct: false
+            info: Zwei Möglichkeiten, ein Wort reicht.
+        explanation: Ein W-Wort, das zum Erzählen zwingt, öffnet die Frage.
+      - type: open-task
+        id: fg-eigene
+        task: "Du willst Herrn Weide nach seiner Arbeit am Wasser fragen. Schreib drei Fragen in der richtigen Reihenfolge: eine leichte zum Einstieg, eine offene zu seiner Arbeit, eine Schlussfrage."
+        points:
+          - { text: "Drei Fragen in der Folge Einstieg, Hauptfrage, Schluss.", source: /interview/fragen/#regel }
+          - { text: "Mindestens die Hauptfrage ist offen.", source: /interview/fragen/#regel }
+          - { text: "Höflich mit „Sie“ formuliert.", kind: form }
+        solution: |
+          Seit wann lesen Sie die Messlatte ab? Wie läuft ein Morgen am Fluss bei Ihnen ab? Was sollten wir unbedingt noch
+          wissen?

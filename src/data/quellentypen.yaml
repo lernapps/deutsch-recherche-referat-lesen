@@ -15,3 +15,18 @@
     - { rolle: beleg, name: "Woher wir das wissen", seite: Über uns }
     - { rolle: datum, name: Datumszeile, seite: Aktuelles }
     - { rolle: fuss, name: Impressum, seite: Impressum }
+# Interviewpartner als Quelle (neu für E24). „Belege“ heißt hier: eigene Messung oder eigene Erfahrung.
+- id: interview
+  name: Gespräch
+  adresse: false
+  datumWort: "Gespräch:"
+  impressumWort: "Verantwortlich:"
+  autorLeer: "Eine Person, die am Ufer vorbeikommt."
+  fussLeer: "–"
+  belegLeer: "Das weiß ich einfach."
+  belegeAls: { genannt: messung, vage: erfahrung }
+  stellen:
+    - { rolle: kopf, name: Thema }
+    - { rolle: autor, name: "Wer antwortet" }
+    - { rolle: text, name: Antwort }
+    - { rolle: beleg, name: "Auf die Frage: Woher weißt du das?" }

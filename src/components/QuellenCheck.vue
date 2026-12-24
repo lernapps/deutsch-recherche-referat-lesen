@@ -46,6 +46,7 @@ const props = defineProps<{
     datumWort: string;
     impressumWort: string;
     anschrift?: string;
+    belegLeer?: string;
     autorLeer: string;
     fussLeer: string;
     fussFest?: string;

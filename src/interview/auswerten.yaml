@@ -1,0 +1,98 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Das Interview auswerten
+description: Aussagen wählen, zitieren und die Person als Quelle einschätzen.
+competencies: [interview]
+scope: |
+  Nach dem Interview wählt man Aussagen, die zum Referat passen. Ein wörtliches Zitat steht in Anführungszeichen und
+  nennt, wer es gesagt hat. Sinngemäße Wiedergabe steht ohne Anführungszeichen. Die Person ist eine Quelle: Wer ist
+  sie, und woher weiß sie das? Eigene Erfahrung ist gut für das, was sie selbst erlebt hat; allgemeine Behauptungen
+  prüft man mit einer zweiten Quelle.
+blocks:
+  - type: section
+    id: einstieg
+    title: Zitat oder nicht?
+    blocks:
+      - type: single-choice
+        id: aw-einstieg
+        text: "Frau Dorn hat gesagt: „Wir zählen die Biber jedes Jahr im März.“ Was ist ein richtiges wörtliches Zitat?"
+        options:
+          - text: "Frau Dorn sagt, dass sie die Biber zählen."
+            correct: false
+            info: Das gibt sie sinngemäß wieder, nicht wörtlich.
+          - text: "„Wir zählen die Biber im März“, sagt Frau Dorn."
+            correct: false
+            info: Ein Wort fehlt. In Anführungszeichen steht alles genau.
+          - text: "„Wir zählen die Biber jedes Jahr im März“, sagt Frau Dorn."
+            correct: true
+            info: Wort für Wort, mit Anführungszeichen und Namen.
+          - text: "Wir zählen die Biber jedes Jahr im März, sagt Frau Dorn."
+            correct: false
+            info: Ohne Anführungszeichen wirkt es wie deine eigene Aussage.
+        explanation: Ein Zitat ist genau, steht in Anführungszeichen und nennt die Person.
+  - type: section
+    id: regel
+    title: Die Person als Quelle
+    blocks:
+      - type: table
+        caption: Zwei Fragen an die Person
+        header: [Frage, Worauf du achtest]
+        rows:
+          - ["**Wer?**", "Name und Fachbezug: Beruf oder Aufgabe passen zum Thema"]
+          - ["**Belege?**", "Hat sie selbst gezählt, gemessen oder nachgelesen? Oder selbst erlebt?"]
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: Selbst Erlebtes darfst du berichten. Sagt jemand etwas über alle Biber, prüf es mit einer zweiten Quelle.
+  - type: section
+    id: uebung
+    title: Werte aus
+    blocks:
+      - type: vue-component
+        id: aw-quelle
+        component: QuellenCheck
+        props:
+          themen: { data: quellenthemen }
+          quellentypen: { data: quellentypen }
+          meldungen: { data: meldungen }
+          checkfragen: { data: checkfragen }
+          bisKapitel: 5
+          aktiv: "wer,belege"
+          typen: interview
+        examples:
+          accepted:
+            - { seed: 1, answer: { wer: { wert: fach, stelle: autor }, belege: { wert: erfahrung, stelle: beleg } } }
+          rejected:
+            - { seed: 1, answer: { wer: { wert: ohne, stelle: autor }, belege: { wert: erfahrung, stelle: beleg } } }
+      - type: single-choice
+        id: aw-wahl
+        text: "Dein Referat heißt „Biber in Flussdorf“. Welche Notiz gehört am ehesten hinein?"
+        options:
+          - text: "Frau Dorn fährt mit dem Rad zur Arbeit."
+            correct: false
+            info: Das hat nichts mit den Bibern zu tun.
+          - text: "Sie zählt die Biber jeden März; zuletzt waren es zwölf."
+            correct: true
+            info: Passt zum Thema, und sie hat es selbst erhoben.
+          - text: "Ihr Büro im Amt hat ein großes Fenster zum Fluss."
+            correct: false
+            info: Schön, aber ohne Bedeutung für dein Thema.
+          - text: "Sie mag Enten eigentlich lieber als Biber."
+            correct: false
+            info: Ihr Geschmack ist für das Referat unwichtig.
+        explanation: Ins Referat kommt, was zum Thema passt und belegt ist.
+      - type: open-task
+        id: aw-zitat
+        task: "Aus dem Gespräch: „Biber sind fleißig, aber scheu. Ich habe sie oft erst in der Dämmerung gesehen“, sagte Herr Weide. Schreib zwei Sätze für dein Referat: einen mit wörtlichem Zitat und einen sinngemäß."
+        points:
+          - {
+              text: "Das wörtliche Zitat ist genau und steht in Anführungszeichen.",
+              source: /interview/auswerten/#einstieg,
+            }
+          - {
+              text: "Die sinngemäße Wiedergabe hat keine Anführungszeichen und bleibt bei dem, was er gesagt hat.",
+              source: /interview/auswerten/#regel,
+            }
+          - { text: "Beide Sätze nennen Herrn Weide.", kind: form }
+        solution: |
+          Herr Weide sagt: „Biber sind fleißig, aber scheu.“ Nach seiner Erfahrung sieht man sie oft erst in der Dämmerung.

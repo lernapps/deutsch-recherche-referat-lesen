@@ -135,11 +135,11 @@
     id: r.urteil.nochSchlechter,
     text: "Deine Antworten stimmen, das Urteil ist zu gut. Zähl nach: Fallen drei Antworten schlecht aus? Fehlt ein Beleg, und dazu ist niemand bekannt, oder die Quelle verkauft?",
   }
-- { id: wert.belege.messung, text: "Messung" }
+- { id: wert.belege.messung, text: "Messung oder Nachschlagen" }
 - { id: wert.belege.erfahrung, text: "eigene Erfahrung" }
 - {
     id: r.belege.messung,
-    text: "Belege? Du sagst: Messung. Schau bei „{sBeleg}“ nach: Steht dort, dass etwas gezählt oder gemessen wurde?",
+    text: "Belege? Du sagst: Messung oder Nachschlagen. Schau bei „{sBeleg}“ nach: Hat die Person selbst gezählt, gemessen oder nachgelesen?",
   }
 - {
     id: r.belege.erfahrung,

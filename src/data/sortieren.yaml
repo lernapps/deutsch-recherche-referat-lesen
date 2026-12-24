@@ -48,3 +48,55 @@
       }
     - { id: n2, fach: nurB, text: "Ein Boot kostet 12 Euro pro Stunde.", hinweis: "Welcher Text verkauft etwas?" }
     - { id: n3, fach: nurB, text: "Man soll sich beeilen.", hinweis: "Such einen Satz, der dich zum Kommen drängt." }
+- id: fragen
+  auftrag: Du interviewst Frau Dorn vom Flussamt. Offene Fragen laden zum Erzählen ein, geschlossene Fragen kann man mit Ja, Nein oder einem Wort beantworten.
+  faecher:
+    - { id: offen, name: Offene Frage }
+    - { id: zu, name: Geschlossene Frage }
+  karten:
+    - {
+        id: o1,
+        fach: offen,
+        text: "Wie verändert sich die Flusse im Frühling?",
+        hinweis: "Kann man darauf mit Ja oder Nein antworten?",
+      }
+    - {
+        id: o2,
+        fach: offen,
+        text: "Was erleben Sie beim Zählen der Biber?",
+        hinweis: "Stell dir die Antwort vor: ein Wort oder eine Geschichte?",
+      }
+    - { id: o3, fach: offen, text: "Warum brauchen Biber Ruhe?", hinweis: "Kann die Antwort ein einziges Wort sein?" }
+    - {
+        id: o4,
+        fach: offen,
+        text: "Wie sieht ein Arbeitstag am Fluss für Sie aus?",
+        hinweis: "Muss die Person dafür erzählen?",
+      }
+    - {
+        id: z1,
+        fach: zu,
+        text: "Arbeiten Sie gern beim Flussamt?",
+        hinweis: "Kann man darauf mit Ja oder Nein antworten?",
+      }
+    - { id: z2, fach: zu, text: "Gibt es Biber in Flussdorf?", hinweis: "Reicht ein Wort als Antwort?" }
+    - {
+        id: z3,
+        fach: zu,
+        text: "Wie viele Biber sind es?",
+        hinweis: "Reicht eine Zahl als Antwort?",
+        grenzfall: "Sie beginnt mit „Wie“, aber eine Zahl genügt. Darum ist sie geschlossen.",
+      }
+    - {
+        id: z4,
+        fach: zu,
+        text: "Haben Sie schon einmal einen Biber gesehen?",
+        hinweis: "Kann man darauf mit Ja oder Nein antworten?",
+      }
+    - {
+        id: g1,
+        fach: offen,
+        text: "Können Sie mir erzählen, wie Sie den ersten Biber gesehen haben?",
+        hinweis: "Was will die Frage: ein Ja oder eine Erzählung?",
+        grenzfall: "Dem Wortlaut nach ginge auch ein Ja. Gemeint ist eine Erzählung, und so antworten Menschen. Darum zählt sie als offen.",
+      }

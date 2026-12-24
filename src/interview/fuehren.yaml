@@ -1,0 +1,106 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Das Gespräch führen
+description: Bei unklaren Antworten die passende Nachfrage wählen.
+competencies: [interview]
+scope: |
+  Im Interview hört man zu, fragt nach, wenn etwas unklar oder unvollständig ist, und bleibt höflich. Eine gute
+  Nachfrage zielt auf das, was noch fehlt, und führt nicht schon zur Antwort.
+blocks:
+  - type: section
+    id: einstieg
+    title: Zuhören, dann nachfragen
+    blocks:
+      - type: single-choice
+        id: fu-einstieg
+        text: "Frau Dorn sagt: „Die Biber haben es hier nicht leicht.“ Was tust du?"
+        options:
+          - text: "Du gehst sofort zur nächsten Frage auf deiner Liste."
+            correct: false
+            info: Dann weißt du nicht, was „nicht leicht“ bedeutet.
+          - text: "Du fragst: „Was macht es ihnen schwer?“"
+            correct: true
+            info: Du holst, was in der Antwort noch fehlt.
+          - text: "Du sagst: „Also sind die Kanus schuld, oder?“"
+            correct: false
+            info: Damit legst du ihr eine Antwort in den Mund.
+          - text: "Du schreibst: „Biber arm“."
+            correct: false
+            info: Das ist zu ungenau, und du hast nicht geklärt, warum.
+        explanation: Nachfragen holt, was noch fehlt.
+  - type: section
+    id: regel
+    title: Gute Nachfragen
+    blocks:
+      - type: table
+        caption: Wenn die Antwort …
+        header: [Wenn, Dann frag]
+        rows:
+          - ["zu allgemein ist", "Was meinen Sie genau mit …?"]
+          - ["kein Beispiel hat", "Haben Sie ein Beispiel?"]
+          - ["eine Zahl braucht", "Wie viele sind das ungefähr?"]
+          - ["nicht sagt, woher", "Woher wissen Sie das?"]
+      - type: note
+        title: Typischer Fehler
+        blocks:
+          - type: text
+            text: "Suggestivfragen wie „Sie finden das doch auch schlimm, oder?“ legen die Antwort fest."
+  - type: section
+    id: uebung
+    title: Führe das Gespräch
+    blocks:
+      - type: single-choice
+        id: fu-zahl
+        text: "Du fragst, wie viele Biber es gibt. Frau Dorn sagt: „Ganz schön viele.“ Was fragst du?"
+        options:
+          - text: "Sind das nicht zu viele?"
+            correct: false
+            info: Das fragt nach einer Meinung, nicht nach der Zahl.
+          - text: "Sind es wirklich viele?"
+            correct: false
+            info: Ein Ja bringt dir keine Zahl.
+          - text: "Wie viele sind es ungefähr?"
+            correct: true
+            info: Genau das fehlt noch.
+          - text: "Seit wann zählen Sie?"
+            correct: false
+            info: Eine gute Frage, aber sie klärt „viele“ nicht.
+        explanation: Frag nach dem, was in der Antwort fehlt.
+      - type: single-choice
+        id: fu-woher
+        text: "Herr Brink sagt: „Die Biber fressen alle Fische.“ Du willst das für dein Referat prüfen. Was fragst du?"
+        options:
+          - text: "Warum sind Biber so gefräßig?"
+            correct: false
+            info: Die Frage nimmt an, dass die Aussage stimmt.
+          - text: "Woher wissen Sie das?"
+            correct: true
+            info: So erfährst du, ob er es selbst gesehen oder nur gehört hat.
+          - text: "Welche Fische sind das denn?"
+            correct: false
+            info: Auch das setzt voraus, dass es stimmt.
+          - text: "Sind Sie sich da sicher?"
+            correct: false
+            info: Ein Ja sagt nichts darüber, woher er es weiß.
+        explanation: Bei erstaunlichen Aussagen fragt man nach dem Beleg. Biber fressen übrigens Pflanzen.
+      - type: matching
+        id: fu-paare
+        text: Welche Nachfrage passt zu welcher Antwort?
+        pairs:
+          - left: "„Menschen stören die Biber auf verschiedene Weise.“"
+            right: "Haben Sie dafür ein Beispiel?"
+          - left: "„Im Frühling steigt das Wasser ziemlich.“"
+            right: "Um wie viel ungefähr?"
+          - left: "„Am Ufer passiert viel Interessantes.“"
+            right: "Was zum Beispiel haben Sie zuletzt gesehen?"
+          - left: "„Die Kanus sind ein Problem, sagt man.“"
+            right: "Wer sagt das, und woher weiß er es?"
+        explanation: Jede Nachfrage holt genau das, was der Antwort fehlt.
+      - type: open-task
+        id: fu-nachfrage
+        task: "Herr Weide sagt: „Früher war der Fluss anders.“ Schreib zwei Nachfragen, die klären, was er meint."
+        points:
+          - { text: "Eine Nachfrage zielt auf „anders“: was, wie oder woran.", source: /interview/fuehren/#regel }
+          - { text: "Keine Nachfrage legt die Antwort schon fest.", source: /interview/fuehren/#regel }
+          - { text: "Höflich mit „Sie“.", kind: form }
+        solution: |
+          Was war damals anders am Fluss? Können Sie ein Beispiel nennen, das Sie selbst erlebt haben?
