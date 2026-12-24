@@ -73,6 +73,32 @@
       "competencies": [
         "textinhalt-visualisieren"
       ]
+    },
+    {
+      "path": "interview/das-brauchst-du/",
+      "title": "Das brauchst du hier",
+      "recap": "deutsch/mitschreiben"
+    },
+    {
+      "path": "interview/fragen/",
+      "title": "Fragen vorbereiten",
+      "competencies": [
+        "interview"
+      ]
+    },
+    {
+      "path": "interview/fuehren/",
+      "title": "Das Gespräch führen",
+      "competencies": [
+        "interview"
+      ]
+    },
+    {
+      "path": "interview/auswerten/",
+      "title": "Das Interview auswerten",
+      "competencies": [
+        "interview"
+      ]
     }
   ]
 }
