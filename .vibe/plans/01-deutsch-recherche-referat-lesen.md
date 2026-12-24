@@ -224,8 +224,9 @@ page, which a link. -->
 <!-- tasks: pattern (2 added): the one page or screen that is the pattern for the others -->
 - [x] Load skill `lernapps-learner-check` and do its learner check on the pattern page. Fix what it finds.
 - [x] Do the subject check of skill `lernapps-learner-check` on the pattern page. Fix what it finds.
-- [ ] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
+- [x] **Checkpoint:** the pattern page. Show the creator the page and ask whether the others may follow it. Stop
       and wait. A change: change the pattern first.
+      Creator: Ja, die übrigen Seiten folgen diesem Muster. In späteren Runden findet man die Antwort nur über den gelehrten Weg (Impressum oder Unterseite, die Suche liefert einen irreführenden Treffer); die Rückmeldung nennt den kürzesten Weg. (Orchestrator, 2026-12-24)
 - [ ] Kapitel 1: Wiederholung Lesetechniken und Seite pruefen (QuellenCheck mit Unterseiten)
 - [ ] Kapitel 2: Wiederholung, zwischen-den-zeilen und vergleichen
 - [ ] Kapitel 3: InfografikLeser, Wiederholung, ablesen und aussage

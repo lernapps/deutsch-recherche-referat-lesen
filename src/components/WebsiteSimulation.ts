@@ -36,6 +36,8 @@ export interface Frage {
   angabe: string;
   /** Die Frage, die hilft, wenn das Kind auf der falschen Seite sucht, ohne die Seite zu nennen. */
   hinweis: string;
+  /** Der kürzeste Weg zur Angabe, für die Rückmeldung nach einem Fehler. */
+  weg: string;
 }
 
 export interface Auftrag {
@@ -76,7 +78,7 @@ export interface Texte {
   startseite: string;
   weg: string;
   links: string;
-  /** Rückmeldungen mit {n}, {angabe}, {seite}, {hinweis}. */
+  /** Rückmeldungen mit {n}, {angabe}, {seite}, {hinweis}, {kurz} (kürzester Weg). */
   falscheSeite: string;
   falscheAngabe: string;
   unbeantwortet: string;
@@ -185,6 +187,7 @@ export function reason(task: Task, answer: Answer | undefined, props: Props, _la
     angabe: angabeText(task.seiten, gewaehlt).replace(/\.$/, ""),
     seite: seitenTitel(task.seiten, gewaehlt),
     hinweis: f.hinweis,
+    kurz: f.weg,
   });
 }
 
@@ -202,9 +205,7 @@ export function describe(task: Task, props: Props, _lang?: string): { task: stri
       "",
       ...task.seiten.flatMap((s) => [`**${s.titel}:** ${s.text}`, ...(s.angaben ?? []).map((a) => `- ${a.text}`), ""]),
     ].join("\n"),
-    solution: task.fragen
-      .map((f) => `- ${f.text} ${angabeText(task.seiten, f.angabe)} (${seitenTitel(task.seiten, f.angabe)})`)
-      .join("\n"),
+    solution: task.fragen.map((f) => `- ${f.text} ${angabeText(task.seiten, f.angabe)} (${f.weg})`).join("\n"),
   };
 }
 

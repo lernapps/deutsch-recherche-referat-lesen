@@ -39,10 +39,10 @@ blocks:
             links: "Weiter:"
             falscheSeite:
               "Antwort {n}: Du bist auf der Seite „{seite}“. „{angabe}“ beantwortet die Frage nicht. Unter welchem
-              Menüpunkt würdest du die gesuchte Angabe erwarten? {hinweis}"
+              Menüpunkt würdest du die gesuchte Angabe erwarten? {hinweis} Kürzester Weg: {kurz}."
             falscheAngabe:
               "Antwort {n}: Die Seite „{seite}“ ist gut gewählt, aber „{angabe}“ ist nicht gefragt. Vergleiche ihn
-              mit der Frage. {hinweis}"
+              mit der Frage. {hinweis} Kürzester Weg: {kurz}."
             unbeantwortet: Tippe zuerst zu jeder Frage einen Satz an.
         examples:
           accepted:
@@ -151,10 +151,10 @@ blocks:
         examples:
           accepted:
             - seed: 1
-              answer: { funde: [sicherheit.weste], weg: [start, sicherheit] }
+              answer: { funde: [impressum.leitung], weg: [start, impressum] }
           rejected:
             - seed: 1
-              answer: { funde: [sicherheit.wetter], weg: [start, sicherheit] }
+              answer: { funde: [ueber.helfer], weg: [start, ueber] }
       - type: vue-component
         id: zf-zwei
         component: WebsiteSimulation

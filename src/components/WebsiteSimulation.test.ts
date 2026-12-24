@@ -19,7 +19,7 @@ const props: Props = {
     startseite: "",
     weg: "",
     links: "",
-    falscheSeite: "F{n} {seite}: {angabe}. {hinweis}",
+    falscheSeite: "F{n} {seite}: {angabe}. {hinweis} {kurz}",
     falscheAngabe: "A{n} {seite}: {angabe}. {hinweis}",
     unbeantwortet: "",
   },
@@ -70,12 +70,13 @@ describe("Websites", () => {
     expect(angabeText(t.seiten, t.fragen[0]!.angabe).length).toBeGreaterThan(5);
   });
 
-  test("die Meldung nennt die gewählte Seite, nie die richtige", () => {
+  test("die Meldung nennt die gewählte Seite und den kürzesten Weg, nie den gesuchten Satz", () => {
     const t = generate(1, { ...props, art: "menue" });
     const richtig = t.fragen[0]!.angabe.split(".")[0]!;
     const andere = t.seiten.find((s) => s.id !== richtig && s.angaben?.length)!;
     const meldung = reason(t, { funde: [`${andere.id}.${andere.angaben![0]!.id}`], weg: [] }, props)!;
     expect(meldung).toContain(andere.titel);
-    expect(meldung).not.toContain(t.seiten.find((s) => s.id === richtig)!.titel);
+    expect(meldung).toContain(t.fragen[0]!.weg);
+    expect(meldung).not.toContain(angabeText(t.seiten, t.fragen[0]!.angabe));
   });
 });

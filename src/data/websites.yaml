@@ -54,6 +54,8 @@
           text: "Schnecken-Yoga: sonntags um {uhrA} Uhr, bitte langsam kommen."
         - id: fest
           text: "Am Sommerfest ist das Museum bis 20 Uhr offen."
+        - id: aktion
+          text: "Der Aktionstag für Klassen ist im Mai und dauert den ganzen Vormittag."
       links:
         - zu: cafe
           text: Zum Café Schneckenhaus
@@ -64,6 +66,8 @@
       angaben:
         - id: gruendung
           text: Die Sammlung beginnt 1998 mit einer Schuhschachtel voller Gehäuse.
+        - id: helfer
+          text: Herr Amsel leitet am Wochenende die Bastelecke.
     - id: fuehrungen
       titel: Führungen
       wo: unter
@@ -104,39 +108,53 @@
       fragen:
         - text: Wann ist das Museum am Sonntag geöffnet?
           angabe: besuch.sonntag
+          weg: "Menü „Besuch planen“"
           hinweis: Öffnungszeiten braucht man, bevor man losgeht.
     - id: museum-eintritt
       art: menue
       fragen:
         - text: Wie viel zahlen Kinder Eintritt?
           angabe: besuch.eintritt
+          weg: "Menü „Besuch planen“"
           hinweis: Den Preis prüft man, bevor man losgeht.
     - id: museum-fuehrung
       art: link
       fragen:
         - text: Um wie viel Uhr beginnt sonntags die öffentliche Führung?
           angabe: fuehrungen.oeffentlich
+          weg: "Menü „Besuch planen“, dann der Link „Alle Führungen“"
           hinweis: Führungen gehören zum Besuch. Achte auf die unterstrichenen Wörter im Text.
     - id: museum-cafe
       art: link
       fragen:
         - text: Wann ist das Café im Museum am Sonntag geöffnet?
           angabe: cafe.zeiten
+          weg: "Menü „Veranstaltungen“, dann der Link „Zum Café Schneckenhaus“"
           hinweis: Das Café hat keinen eigenen Menüpunkt. Welche Seite verlinkt darauf?
     - id: museum-klasse
       art: suche
       fragen:
         - text: Wie lange dauert eine Führung für Klassen?
           angabe: fuehrungen.klasse
+          weg: "Menü „Besuch planen“, dann der Link „Alle Führungen“"
           hinweis: Im Suchfeld findest du Seiten ohne eigenen Menüpunkt. Such nach einem Wort aus der Frage.
+    - id: museum-leitung
+      art: suche
+      fragen:
+        - text: Wer leitet das Museum?
+          angabe: impressum.leitung
+          weg: "ganz unten das „Impressum“"
+          hinweis: Jemand leitet die Bastelecke, das ist nicht dasselbe. Wo steht, wer für die Website verantwortlich ist?
     - id: museum-zwei
       art: zwei
       fragen:
         - text: Wann ist das Museum am Sonntag geöffnet?
           angabe: besuch.sonntag
+          weg: "Menü „Besuch planen“"
           hinweis: Öffnungszeiten braucht man, bevor man losgeht.
         - text: Um wie viel Uhr beginnt das Schnecken-Yoga?
           angabe: veranstaltungen.yoga
+          weg: "Menü „Veranstaltungen“"
           hinweis: Yoga ist ein Termin, der im Haus stattfindet.
 
 - id: kanu
@@ -220,33 +238,39 @@
       fragen:
         - text: An welchem Tag und um wie viel Uhr trainiert die Kindergruppe?
           angabe: training.kinder
+          weg: "Menü „Training“"
           hinweis: Es gibt mehrere Gruppen. Welche ist gefragt?
     - id: kanu-alter
       art: menue
       fragen:
         - text: Ab welchem Alter darf man mitmachen?
           angabe: mitmachen.alter
+          weg: "Menü „Mitmachen“"
           hinweis: Stell dir vor, du willst selbst dabei sein. Was liest du zuerst?
     - id: kanu-ausleihe
       art: link
       fragen:
         - text: Wie viel kostet ein Kanu für Gäste am Tag?
           angabe: ausleihe.preis
+          weg: "Menü „Mitmachen“, dann der Link „Boote ausleihen“"
           hinweis: Ein Boot leihen ist nicht dasselbe wie Mitglied werden, aber beides steht nah beieinander.
     - id: kanu-weste
       art: suche
       fragen:
         - text: Was muss jeder im Boot tragen?
           angabe: sicherheit.weste
+          weg: "Menü „Training“, dann der Link „Sicherheit im Boot“"
           hinweis: Such nach einem Wort wie „Schwimm“ oder „Regeln“.
     - id: kanu-zwei
       art: zwei
       fragen:
         - text: Wann trainiert die Jugendgruppe?
           angabe: training.jugend
+          weg: "Menü „Training“"
           hinweis: Achte darauf, welche Gruppe gefragt ist.
         - text: Wie hoch ist der Jahresbeitrag für Kinder?
           angabe: mitmachen.beitrag
+          weg: "Menü „Mitmachen“"
           hinweis: Was kostet es, Mitglied zu sein?
 
 - id: flussamt
@@ -306,6 +330,8 @@
       angaben:
         - id: sprech
           text: "Sprechstunde: {tagC} ab {uhrA} Uhr im Rathaus, Zimmer 4."
+        - id: leiter
+          text: Die Leitung der Sprechstunde hat Herr Bast.
     - id: messstelle
       titel: Messstelle
       wo: unter
@@ -333,33 +359,39 @@
       fragen:
         - text: Wie hoch steht die Flusse heute?
           angabe: wasser.heute
+          weg: "Menü „Wasserstand“"
           hinweis: Gefragt ist eine Zahl über das Wasser, und zwar die von heute.
     - id: flussamt-biber
       art: menue
       fragen:
         - text: Wie viele Biber leben am Altarm?
           angabe: natur.biber
+          weg: "Menü „Naturschutz“"
           hinweis: Biber sind Tiere am Ufer. Zwei Zahlen stehen nah beieinander, lies genau.
     - id: flussamt-messstelle
       art: link
       fragen:
         - text: An welchem Bauwerk wird der Wasserstand gemessen?
           angabe: messstelle.ort
+          weg: "Menü „Wasserstand“, dann der Link „So messen wir“"
           hinweis: Gemessen wird für die Werte auf der Seite über das Wasser. Folge dem Link dort.
     - id: flussamt-leitung
       art: suche
       fragen:
         - text: Wer leitet das Amt?
           angabe: impressum.leitung
+          weg: "ganz unten das „Impressum“"
           hinweis: Gesucht ist, wer für die Website und das Amt verantwortlich ist. Welche Seite sagt das?
     - id: flussamt-zwei
       art: zwei
       fragen:
         - text: Wann ist die Uferputzaktion?
           angabe: aktuelles.putz
+          weg: "Menü „Aktuelles“"
           hinweis: Eine Aktion ist eine Neuigkeit, kein Messwert.
         - text: Wann ist die Sprechstunde?
           angabe: kontakt.sprech
+          weg: "Menü „Kontakt“"
           hinweis: Wen man sprechen will, sucht man bei den Wegen zum Amt.
 
 - id: verleih
@@ -386,6 +418,8 @@
           text: Das Tretboot trägt vier Personen.
         - id: ente
           text: Die Riesen-Ente trägt zwei Personen und sehr viel Aufmerksamkeit.
+        - id: kinder
+          text: Für Kinder gibt es kleine Paddel.
     - id: preise
       titel: Preise
       wo: menue
@@ -432,31 +466,37 @@
       fragen:
         - text: Wie viel kostet ein Tretboot normalerweise?
           angabe: preise.tret
+          weg: "Menü „Preise“"
           hinweis: Auf zwei Seiten geht es um das Tretboot. Gefragt ist das Geld.
     - id: verleih-rueck
       art: menue
       fragen:
         - text: Bis wann müssen die Boote zurück sein?
           angabe: hilfe.rueckgabe
+          weg: "Menü „Hilfe“"
           hinweis: Das ist eine häufige Frage, keine Sache des Preises.
     - id: verleih-gutschein
       art: link
       fragen:
         - text: Was kostet ein Boot für Schulklassen am Dienstag?
           angabe: gutschein.klasse
+          weg: "Menü „Preise“, dann der Link „Gutschein für Klassen“"
           hinweis: Es geht um Geld. Folge dem Link auf der Seite, die Preise nennt.
     - id: verleih-alter
       art: suche
       fragen:
         - text: Wer darf nur mit einer erwachsenen Person fahren?
           angabe: regeln.alter
+          weg: "Menü „Hilfe“, dann der Link „Regeln an Bord“"
           hinweis: Such nach einem Wort wie „Kinder“.
     - id: verleih-zwei
       art: zwei
       fragen:
         - text: Wie viele Personen trägt das Tretboot?
           angabe: boote.tret
+          weg: "Menü „Boote“"
           hinweis: Gefragt ist, wie viele Menschen in das Boot passen.
         - text: Bis wann müssen die Boote zurück sein?
           angabe: hilfe.rueckgabe
+          weg: "Menü „Hilfe“"
           hinweis: Das ist eine häufige Frage.

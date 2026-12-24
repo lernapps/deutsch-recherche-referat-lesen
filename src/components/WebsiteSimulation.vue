@@ -44,6 +44,7 @@ const props = defineProps<{
         /** @verbatim */
         angabe: string;
         hinweis: string;
+        weg: string;
       }[];
     }[];
   }[];
