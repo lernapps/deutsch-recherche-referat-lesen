@@ -100,3 +100,50 @@
         hinweis: "Was will die Frage: ein Ja oder eine Erzählung?",
         grenzfall: "Dem Wortlaut nach ginge auch ein Ja. Gemeint ist eine Erzählung, und so antworten Menschen. Darum zählt sie als offen.",
       }
+- id: material
+  auftrag: "Dein Referat heißt „Biber in Flussdorf“. Du hast Notizen gesammelt. Was nimmst du hinein?"
+  faecher:
+    - { id: rein, name: Kommt hinein }
+    - { id: pruefen, name: Erst prüfen }
+    - { id: raus, name: Passt nicht zum Thema }
+  karten:
+    - {
+        id: r1,
+        fach: rein,
+        text: "Flussamt, Zählung März: zwölf Biber in vier Familien.",
+        hinweis: "Passt es zum Thema und weißt du, woher es stammt?",
+      }
+    - {
+        id: r2,
+        fach: rein,
+        text: "Frau Dorn, Flussamt: Biber brauchen im Frühling Ruhe.",
+        hinweis: "Fragt man hier nach Fachbezug, gibt es einen?",
+      }
+    - { id: r3, fach: rein, text: "Lexikon: Biber stehen unter Schutz.", hinweis: "Wozu ist ein Lexikon geschrieben?" }
+    - {
+        id: p1,
+        fach: pruefen,
+        text: "Website ohne Namen und Datum: hundert Biber an der Flusse.",
+        hinweis: "Wer? Wann? Belege?",
+      }
+    - {
+        id: p2,
+        fach: pruefen,
+        text: "Werbung für Pantoffeln: Biber lieben Flussdorf besonders.",
+        hinweis: "Wozu wurde das geschrieben?",
+      }
+    - {
+        id: p3,
+        fach: pruefen,
+        text: "Jemand am Ufer: Biber fressen alle Fische.",
+        hinweis: "Woher weiß die Person das?",
+      }
+    - { id: x1, fach: raus, text: "Der Bootsverleih kostet 12 Euro pro Stunde.", hinweis: "Sagt das etwas über Biber?" }
+    - { id: x2, fach: raus, text: "Die alte Brücke wurde 1872 gebaut.", hinweis: "Geht es um Biber?" }
+    - {
+        id: g1,
+        fach: raus,
+        text: "Ein Zoo in einer anderen Stadt hat zwei Biber.",
+        hinweis: "Wovon handelt dein Referat genau?",
+        grenzfall: "Es geht um Biber, aber nicht um die in Flussdorf. Für dein Thema ist es nicht nötig.",
+      }

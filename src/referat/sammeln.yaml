@@ -1,0 +1,86 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Material sammeln und auswählen
+description: Was passt zum Thema, und was stammt aus einer verlässlichen Quelle?
+competencies: [referat]
+scope: |
+  Aus gesammeltem Material kommt nur ins Referat, was zum Thema passt und aus einer geprüften Quelle stammt. Unsicheres
+  prüft man zuerst, Fremdes lässt man weg.
+blocks:
+  - type: section
+    id: einstieg
+    title: Nicht alles muss hinein
+    blocks:
+      - type: single-choice
+        id: sm-einstieg
+        text: "Du hast 30 Notizen für 4 Minuten Referat. Was tust du?"
+        options:
+          - text: Alle 30 vortragen, dafür sehr schnell sprechen.
+            correct: false
+            info: Dann versteht niemand etwas.
+          - text: Auswählen, was zum Thema passt und geprüft ist.
+            correct: true
+            info: Weniger Stoff, den man sicher kennt, ist besser.
+          - text: Die 30 Notizen nach dem Alphabet sortieren.
+            correct: false
+            info: Die Reihenfolge wählt noch nichts aus.
+          - text: Die längsten Notizen nehmen, sie sind wichtig.
+            correct: false
+            info: Länge sagt nichts darüber, was wichtig ist.
+        explanation: Sammeln heißt noch nicht vortragen.
+  - type: section
+    id: regel
+    title: Zwei Filter
+    blocks:
+      - type: table
+        caption: Jede Notiz durch beide Filter
+        header: [Filter, Frage]
+        rows:
+          - [Thema, "Beantwortet das eine Frage meines Referats?"]
+          - [Quelle, "Wer, wann, wozu, Belege: Ist es geprüft?"]
+  - type: section
+    id: uebung
+    title: Wähle aus
+    blocks:
+      - type: vue-component
+        id: sm-sortieren
+        component: Sortieren
+        props:
+          runden: { data: sortieren }
+          auswahl: material
+          anzahl: 6
+          texte:
+            karte: Wohin gehört jede Notiz?
+            falsch: "Noch nicht: {n} Notiz(en) falsch. Zum Beispiel „{karte}“ liegt nicht bei „{gewaehlt}“. {hinweis}"
+            unbeantwortet: Lege jede Notiz in ein Fach.
+            grenzfall: Knifflige Notizen
+        examples:
+          accepted:
+            - { seed: 1, answer: { x2: raus, p3: pruefen, r2: rein, p1: pruefen, g1: raus, r3: rein } }
+          rejected:
+            - { seed: 1, answer: { x2: pruefen, p3: pruefen, r2: rein, p1: pruefen, g1: raus, r3: rein } }
+      - type: matching
+        id: sm-quellen
+        text: Wo suchst du die Antwort am besten?
+        pairs:
+          - left: Wie lang ist die Flusse?
+            right: Lexikonartikel
+          - left: Was erlebt jemand beim Zählen der Biber?
+            right: Interview mit der Person, die zählt
+          - left: Wie hoch stand das Wasser in diesem Frühling?
+            right: Messbuch der Messstelle
+          - left: Wann ist der Bootsverleih geöffnet?
+            right: Website des Verleihs
+        explanation: Jede Frage hat eine Quelle, die es am besten weiß.
+      - type: open-task
+        id: sm-auswahl
+        task: "Dein Thema ist „Die Flusse in Flussdorf“. Nenne drei Fragen, die dein Referat beantworten soll, und zu jeder, wo du die Antwort suchst."
+        points:
+          - { text: "Drei Fragen, die zum Thema gehören.", source: /referat/sammeln/#regel }
+          - {
+              text: "Zu jeder Frage eine passende Quelle, zum Beispiel Lexikon, Flussamt oder Interview.",
+              source: /referat/sammeln/#regel,
+            }
+          - { text: "Fragen als ganze Fragen formuliert.", kind: form }
+        solution: |
+          Wie lang ist die Flusse? (Lexikon) Wie hoch steht sie im Frühling? (Messbuch des Flussamts) Welche Tiere leben dort?
+          (Interview mit Frau Dorn)
