@@ -45,12 +45,14 @@ Wissen, wozu du Medien nutzt.
 
 Kannst du das schon? Ich kann sagen, wozu ich ein Medium nutze.
 
-Vier Zwecke:
+Wozu man ein Medium nutzt:
 - Zweck | Beispiel
 - informieren | Nachsehen, wann das Uferfest ist
 - unterhalten | Ein lustiges Video ansehen
 - Kontakt halten | Mit der Klasse schreiben
 - zeigen | Ein Bild der eigenen Zeichnung teilen
+- verkaufen | Das alte Fahrrad anbieten
+- überzeugen | Für den Uferputz werben
 
 Kurztest: Du schickst deiner Klasse ein Bild deiner neuen Zeichnung. Wozu nutzt du das Medium?
 - Um etwas zu zeigen. ✓: Du willst, dass andere dein Werk sehen.

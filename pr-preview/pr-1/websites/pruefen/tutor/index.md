@@ -49,6 +49,8 @@ Vier Fragen an eine Website: Wer, Wann, Wozu, Belege. Daraus folgt dein Urteil.
 
 ### Vier Fragen, verteilt auf die Unterseiten
 
+- **Quelle**: Die Stelle, von der eine Angabe stammt, zum Beispiel eine Person, ein Buch oder eine Website.
+
 Die Antworten stehen selten alle auf der Startseite. Öffne im **Menü** die Unterseiten und schau auch ganz
 unten ins **Impressum**. Dort steht, wer für die Website verantwortlich ist.
 

@@ -47,7 +47,14 @@ Aussagen wählen, zitieren und die Person als Quelle einschätzen.
 
 - Aufgabe `aw-einstieg` (unten)
 
-### Die Person als Quelle
+### Zitat und Quelle
+
+- **Zitat**: Die genauen Wörter einer Person, in Anführungszeichen und mit ihrem Namen.
+
+Zwei Arten, etwas weiterzugeben:
+- Art | So geht es
+- wörtlich | Genau die Wörter der Person, in Anführungszeichen, mit Namen
+- sinngemäß | In deinen Worten, ohne Anführungszeichen, mit Namen, zum Beispiel mit „laut …“
 
 Zwei Fragen an die Person:
 - Frage | Worauf du achtest

@@ -66,6 +66,7 @@ Teile einer Website:
 - Link | Wort oder Knopf, der dich an eine andere Stelle bringt, im Text oft unterstrichen
 - Suchfeld | durchsucht die Seiten nach einem Wort
 - Impressum | sagt, wer für die Website verantwortlich ist
+- Fußzeile | der Streifen ganz unten auf jeder Seite, oft mit dem Impressum
 
 - **Menü**: Die Liste der wichtigsten Bereiche einer Website, meist oben.
 

@@ -51,6 +51,7 @@ Stichwortkarten schreiben und das Referat mit Uhr üben.
 
 Frei sprechen:
 - Du übst | Probe
+- Stichwortkarte | Wenige Wörter und Zahlen, groß geschrieben, keine ganzen Sätze.
 - Blickkontakt | Sieh nach jedem Stichwort kurz hoch.
 - Tempo | So langsam, dass jedes Wort verständlich ist.
 - Pausen | Nach jedem Punkt kurz innehalten.

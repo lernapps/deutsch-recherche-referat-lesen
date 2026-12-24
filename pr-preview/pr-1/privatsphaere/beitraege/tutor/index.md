@@ -41,7 +41,7 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 ## Kontext: die Seite „Deinen Beitrag prüfen“
 
-Der Quellen-Check dreht sich um: Du bist selbst die Quelle.
+Die vier Fragen an eine Quelle drehen sich um: Du bist selbst die Quelle.
 
 ### Erst prüfen, dann posten
 
@@ -72,7 +72,7 @@ Dein Urteil:
 
 ### Aufgabe be-einstieg
 
-- Aufgabe: Ein Beitrag: „Kommt vorbei, ich wohne in der Ahornstraße 7“, sichtbar für alle. Was tust du?
+- Aufgabe: Ein Beitrag: „Kommt vorbei, ich wohne in der Birkenweg 3“, sichtbar für alle. Was tust du?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Ich teile ihn, denn meine Freunde sollen mich finden. – Alle können die Adresse lesen, nicht nur deine Freunde.

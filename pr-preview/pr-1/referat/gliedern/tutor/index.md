@@ -90,7 +90,7 @@ Was das Publikum in jedem Teil braucht:
 
 - Aufgabe: In welchen Teil gehört der Satz?
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: „Habt ihr schon einmal einen Biber gesehen?“ – Einleitung; „Ein Biber frisst im Winter vor allem Rinde.“ – Hauptteil; „Merkt euch: Biber brauchen im Frühling Ruhe.“ – Schluss; „Meine Angaben stammen aus der Zählung des Flussamts.“ – Quellen am Ende
+- Lösung: „Habt ihr schon einmal einen Biber gesehen?“ – Einleitung; „Ein Biber frisst im Winter vor allem Rinde.“ – Hauptteil; „Merkt euch: Biber brauchen im Frühling Ruhe.“ – Schluss
 - Erklärung: Jeder Teil hat eine eigene Aufgabe für das Publikum.
 - Link: [../?via=tutor#gl-teile](../?via=tutor#gl-teile)
 

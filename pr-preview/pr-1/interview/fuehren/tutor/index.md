@@ -72,7 +72,7 @@ Suggestivfragen wie „Sie finden das doch auch schlimm, oder?“ legen die Antw
 
 ### Aufgabe fu-einstieg
 
-- Aufgabe: Frau Dorn sagt: „Die Biber haben es hier nicht leicht.“ Was tust du?
+- Aufgabe: Du interviewst Frau Dorn, die Leiterin des Flussamts. Sie sagt: „Die Biber haben es hier nicht leicht.“ Was tust du?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Du gehst sofort zur nächsten Frage auf deiner Liste. – Dann weißt du nicht, was „nicht leicht“ bedeutet.
@@ -98,7 +98,7 @@ Suggestivfragen wie „Sie finden das doch auch schlimm, oder?“ legen die Antw
 
 ### Aufgabe fu-woher
 
-- Aufgabe: Herr Brink sagt: „Die Biber fressen alle Fische.“ Du willst das für dein Referat prüfen. Was fragst du?
+- Aufgabe: Herr Brink, ein Angler, sagt: „Die Biber fressen alle Fische.“ Du willst das für dein Referat prüfen. Was fragst du?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Warum sind Biber so gefräßig? – Die Frage nimmt an, dass die Aussage stimmt.

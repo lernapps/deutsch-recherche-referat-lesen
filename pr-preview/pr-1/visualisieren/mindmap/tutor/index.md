@@ -45,11 +45,13 @@ Stichwörter an Oberbegriff, Äste und Unteräste hängen.
 
 ### Was ist oben?
 
-Zum Zusammenfassen brauchst du die Kernaussagen. Hier ordnest du sie.
+Beim Zusammenfassen hast du Kernaussagen gefunden. Hier ordnest du Stichwörter, mit ausgedachten Tieren wie dem Wolkenhasen.
 
 - Aufgabe `mm-ober` (unten)
 
 ### Drei Ebenen
+
+- **Oberbegriff**: Ein Wort, das mehrere andere zusammenfasst, so wie „Nahrung“ für Gras und Löwenzahn.
 
 Von innen nach außen:
 - Ebene | Beispiel: Biber

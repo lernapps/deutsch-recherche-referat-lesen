@@ -49,6 +49,8 @@ Offene und geschlossene Fragen unterscheiden und ordnen.
 
 ### Offen, geschlossen und die Reihenfolge
 
+- **Offene Frage**: Eine Frage, auf die man nicht nur mit Ja, Nein oder einem Wort antworten kann.
+
 Zwei Arten:
 - Art | Erkennungsprobe
 - offen | Die Antwort braucht Erzählen. Oft mit Wie, Was, Warum.
