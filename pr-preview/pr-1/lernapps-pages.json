@@ -1,0 +1,19 @@
+{
+  "format": 1,
+  "subject": "deutsch",
+  "recapSkip": true,
+  "pages": [
+    {
+      "path": "websites/das-brauchst-du/",
+      "title": "Das brauchst du hier",
+      "recap": "deutsch/lesetechniken"
+    },
+    {
+      "path": "websites/zurechtfinden/",
+      "title": "Auf einer Website finden",
+      "competencies": [
+        "hypertexte-lesen"
+      ]
+    }
+  ]
+}
