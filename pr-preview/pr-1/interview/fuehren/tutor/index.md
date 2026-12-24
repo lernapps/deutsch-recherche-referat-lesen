@@ -111,9 +111,9 @@ Frau Dorn: „Vor allem Spaziergänger, weil der Uferweg nass ist. Und im Sommer
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ „Was genau hat sich verändert?“ – Du holst die fehlenden Einzelheiten.
-  - ✗ „Wann haben Sie heute angefangen?“ – Damit verlässt du das Thema.
+  - ✗ „Was passiert sonst noch am Fluss?“ – Damit verlässt du die offene Stelle.
   - ✗ „Also ist alles schlechter geworden?“ – Das legt die Antwort fest.
-  - ✗ „Darf ich das so aufschreiben?“ – Es gibt noch nichts, was sich lohnt.
+  - ✗ „Seit wann ist das denn so?“ – Du weißt noch nicht, was sich verändert hat.
 - Lösung: „Was genau hat sich verändert?“
 - Erklärung: Ist eine Antwort allgemein, fragst du nach Einzelheiten.
 - Link: [../?via=tutor#fu-stelle1](../?via=tutor#fu-stelle1)
@@ -139,7 +139,7 @@ Frau Dorn: „Vor allem Spaziergänger, weil der Uferweg nass ist. Und im Sommer
   - ✗ „Finden Sie das gut oder schlecht?“ – Die Zahl bleibt ungeklärt.
   - ✓ „Wie viele sind das, und woher wissen Sie das?“ – Du holst Zahl und Beleg.
   - ✗ „Sind es wirklich sehr, sehr viele?“ – Du bekommst nur ein Ja.
-  - ✗ „Haben Sie schon einmal einen gesehen?“ – Das beantwortet die Zahl nicht.
+  - ✗ „An welchen Tagen kommen Sie selbst?“ – Das beantwortet die Zahl nicht.
 - Lösung: „Wie viele sind das, und woher wissen Sie das?“
 - Erklärung: „Sehr viele“ ist keine Angabe, die du weitergeben kannst.
 - Link: [../?via=tutor#fu-stelle3](../?via=tutor#fu-stelle3)

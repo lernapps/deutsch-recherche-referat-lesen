@@ -66,7 +66,7 @@ Wo du nachsiehst:
 Dein Urteil:
 - Urteil | Wann?
 - ✓ verlässlich | alle vier sind gut
-- ✗ nicht verlässlich | drei oder vier sind schlecht; oder niemand bekannt und kein Beleg; oder verkauft und kein Beleg
+- ✗ nicht verlässlich | drei oder vier sind schlecht; oder niemand bekannt und kein Beleg; oder verkauft und kein Beleg (auch „Fachleute sagen“ ist keiner)
 - ! mit Vorsicht | alles andere. Such eine zweite, bessere Quelle.
 
 **Beispiel: Drei Urteile**

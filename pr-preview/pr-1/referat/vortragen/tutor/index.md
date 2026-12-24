@@ -87,7 +87,7 @@ Interaktiv: Die Vortragsuhr braucht JavaScript. Nimm stattdessen eine Uhr und pr
 
 ### Aufgabe vt-zeit
 
-- Aufgabe: Du hast 4 Minuten. Beim Üben: Einleitung 1 Minute, drei Punkte mit je anderthalb Minuten, Schluss 1 Minute. Welche Kürzung reicht und lässt das Referat vollständig?
+- Aufgabe: Du hast 4 Minuten. Beim Üben: Einleitung 1 Minute, drei Punkte mit je anderthalb Minuten, Schluss 1 Minute. Welche Kürzung reicht und behält Einleitung, Hauptteil und Schluss?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Einleitung und Schluss auf je eine halbe Minute kürzen. – Rechne nach. So bleiben noch fünfeinhalb Minuten.

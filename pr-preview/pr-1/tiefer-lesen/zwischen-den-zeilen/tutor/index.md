@@ -45,7 +45,7 @@ Zwei Stellen verbinden und schließen, was der Text nicht wörtlich sagt.
 
 ### Was steht da nicht?
 
-Lies zuerst. Du darfst markieren, musst aber nicht.
+Lies zuerst. Du darfst markieren, musst aber nicht. Eine Andeutung sagt etwas, ohne es auszusprechen.
 
 Interaktiv: Als Herr Weide vom Flussamt um sieben Uhr ans Ufer kommt, zieht er seine Gummistiefel an. Der Weg zur alten Brücke ist aufgeweicht, und an den Halmen hängen Tropfen. Die Flusse, gestern noch klar, ist heute braun und führt ganze Äste mit. Herr Weide liest die Messlatte am Brückenpfeiler ab, wartet kurz und liest sie noch einmal ab. Dann holt er sein Telefon heraus und ruft im Flussamt an. Am Steg des Bootsverleihs hängen die Kanus an dicken Ketten. Das Schild an der Hütte ist auf die Rückseite gedreht. Unterhalb der Brücke liegt ein junger Baum quer im Wasser. Sein Stumpf läuft spitz zu, und ringsum liegen helle Späne. Herr Weide kniet sich hin, lächelt und macht ein Foto.
 
@@ -105,7 +105,7 @@ Schluss: Es ist kalt. Beleg: Reißverschluss und Atemwolken. Zu weit wäre: „L
 
 ### Aufgabe zz-biber
 
-- Aufgabe: „Sein Stumpf läuft spitz zu, und ringsum liegen helle Späne.“ Welcher Schluss folgt aus dieser Stelle?
+- Aufgabe: Unterhalb der Brücke liegt ein Baum im Wasser. Welcher Schluss folgt aus den Spuren an ihm?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✓ Ein Biber hat den Baum vor nicht langer Zeit angenagt. – Spitzer Stumpf und Späne zeigen Nagen. Helles Holz ist noch frisch.
@@ -122,10 +122,10 @@ Schluss: Es ist kalt. Beleg: Reißverschluss und Atemwolken. Zu weit wäre: „L
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Herr Weide weiß schon, dass die Stadt überflutet wird. – Zu weit. Von der Stadt und einer Flut steht da nichts.
-  - ✓ Herr Weide hält den Wasserstand für beachtenswert. – Er prüft doppelt und meldet weiter. Mehr zeigen die Stellen nicht.
+  - ✓ Herr Weide hält den Wasserstand für auffällig. – Er prüft doppelt und meldet weiter. Mehr zeigen die Stellen nicht.
   - ✗ Die Messlatte ist kaputt und zeigt falsche Werte an. – Zu weit. Zweimal ablesen kann auch Sorgfalt sein.
   - ✗ Herr Weide findet das Wasser heute braun und voller Äste. – Zu wenig. Das steht schon im Text, ein Schluss sagt mehr.
-- Lösung: Herr Weide hält den Wasserstand für beachtenswert.
+- Lösung: Herr Weide hält den Wasserstand für auffällig.
 - Erklärung: Prüfe bei jedem Schluss, ob er über die Stellen hinausgeht.
 - Link: [../?via=tutor#zz-weide](../?via=tutor#zz-weide)
 
@@ -144,12 +144,12 @@ Schluss: Es ist kalt. Beleg: Reißverschluss und Atemwolken. Zu weit wäre: „L
 
 ### Aufgabe zz-begruenden
 
-- Aufgabe: Warum kann heute am Steg niemand ein Kanu leihen? Schreib zwei Sätze: deinen Schluss und die Stellen, die ihn stützen.
+- Aufgabe: Ein neuer Fall: „Im Flur stehen nasse Gummistiefel. Auf dem Tisch steht eine halb volle Tasse Kakao, sie ist noch warm.“ Was kannst du schließen? Schreib zwei Sätze: deinen Schluss und die Stellen, die ihn stützen.
 - Antwortformat: in eigenen Worten eintippen
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Schluss: Der Verleih ist geschlossen, wohl wegen des hohen Wassers. Quelle: [/tiefer-lesen/zwischen-den-zeilen/#regel](../../../tiefer-lesen/zwischen-den-zeilen/#regel)
-  - P2 (Inhalt) Du nennst mindestens zwei Stellen, zum Beispiel Ketten und Schild. Quelle: [/tiefer-lesen/zwischen-den-zeilen/#regel](../../../tiefer-lesen/zwischen-den-zeilen/#regel)
-  - P3 (Form) Du sagst „wohl“ oder „vermutlich“, weil der Grund nicht im Text steht.
-- Musterantwort: Vermutlich hat der Verleih heute zu, denn die Kanus sind angekettet und das Schild ist umgedreht. Der Grund ist wohl das hohe, braune Wasser mit den Ästen.
+  - P1 (Inhalt) Ein Schluss, zum Beispiel: Jemand war gerade draußen und ist noch in der Nähe. Quelle: [/tiefer-lesen/zwischen-den-zeilen/#regel](../../../tiefer-lesen/zwischen-den-zeilen/#regel)
+  - P2 (Inhalt) Beide Stellen genannt: Stiefel und warmer Kakao. Quelle: [/tiefer-lesen/zwischen-den-zeilen/#regel](../../../tiefer-lesen/zwischen-den-zeilen/#regel)
+  - P3 (Form) Du sagst „wohl“ oder „vermutlich“, weil es nicht im Text steht.
+- Musterantwort: Vermutlich ist gerade jemand aus dem Regen oder vom Wasser heimgekommen und noch in der Nähe, denn die Stiefel sind nass und der Kakao ist noch warm.
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#zz-begruenden](../?via=tutor#zz-begruenden)
