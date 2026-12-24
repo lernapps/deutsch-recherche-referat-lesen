@@ -1,0 +1,20 @@
+# Bausteine für erfundene Beiträge (BeitragsCheck, K-11 „umgekehrt“). Alle Figuren sind ausgedacht.
+- id: kinder
+  figuren: [Mia, Jonas, Lea, Sami]
+  freunde: [Tom, Nele, Ali, Pia]
+  anlaesse:
+    - { id: fest, wozu: informieren, text: "Am Samstag ist Uferfest an der alten Brücke." }
+    - { id: hund, wozu: unterhalten, text: "Mein Hund hat versucht, eine Ente anzubellen. Die Ente hat gewonnen." }
+    - { id: rad, wozu: verkaufen, text: "Ich verkaufe mein altes Kinderrad für 20 Euro." }
+    - { id: muell, wozu: ueberzeugen, text: "Macht alle beim Uferputz mit, die Flusse braucht uns!" }
+  privat:
+    - { id: adresse, text: "Kommt vorbei, ich wohne in der Ahornstraße 7." }
+    - { id: telefon, text: "Ruft mich an: 0151 000 000 00." }
+    - { id: ort, text: "Ich sitze gerade ganz allein am Bootssteg." }
+    - { id: weg, text: "Wir sind ab morgen zwei Wochen verreist." }
+  bilder:
+    - { id: ente, wen: ich, text: "Eine Ente auf dem Wasser. Menschen sind nicht zu sehen." }
+    - { id: selbst, wen: ich, text: "{figur} allein beim Winken am Ufer." }
+    - { id: gefragt, wen: gefragt, text: "{figur} und {freund} am Ufer. {freund} wurde gefragt und hat zugestimmt." }
+    - { id: ungefragt, wen: ungefragt, text: "{figur} und {freund} am Ufer. {freund} weiß nichts davon." }
+    - { id: klasse, wen: ungefragt, text: "Die halbe Klasse am Steg. Nicht alle wurden gefragt." }

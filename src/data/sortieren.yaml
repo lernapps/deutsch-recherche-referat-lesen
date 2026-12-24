@@ -147,3 +147,43 @@
         hinweis: "Wovon handelt dein Referat genau?",
         grenzfall: "Es geht um Biber, aber nicht um die in Flussdorf. Für dein Thema ist es nicht nötig.",
       }
+- id: daten
+  auftrag: Lea will etwas ins Netz stellen. Was gilt für jede Angabe und jedes Bild?
+  faecher:
+    - { id: nie, name: Nicht öffentlich }
+    - { id: erlaubnis, name: Nur mit Erlaubnis }
+    - { id: frei, name: Unbedenklich }
+  karten:
+    - { id: d1, fach: nie, text: "Die eigene Adresse.", hinweis: "Könnte jemand damit zu Lea nach Hause finden?" }
+    - { id: d2, fach: nie, text: "Die eigene Telefonnummer.", hinweis: "Könnte jeder damit anrufen?" }
+    - { id: d3, fach: nie, text: "Wo Lea gerade allein ist.", hinweis: "Wer das liest, weiß, wo sie jetzt ist." }
+    - { id: d4, fach: nie, text: "Dass zu Hause zwei Wochen niemand ist.", hinweis: "Wer könnte das ausnutzen?" }
+    - {
+        id: e1,
+        fach: erlaubnis,
+        text: "Ein Foto, auf dem eine Freundin zu erkennen ist.",
+        hinweis: "Ist außer Lea jemand zu erkennen?",
+      }
+    - { id: e2, fach: erlaubnis, text: "Ein Video vom kleinen Bruder.", hinweis: "Ist eine andere Person zu sehen?" }
+    - {
+        id: f1,
+        fach: frei,
+        text: "Eine eigene Zeichnung vom Fluss.",
+        hinweis: "Ist ein anderer Mensch oder etwas Privates darauf?",
+      }
+    - { id: f2, fach: frei, text: "Ein Foto der Brücke ohne Menschen.", hinweis: "Ist jemand zu erkennen?" }
+    - { id: f3, fach: frei, text: "Ein Rezept für Uferkekse.", hinweis: "Verrät es etwas über Menschen?" }
+    - {
+        id: g1,
+        fach: nie,
+        text: "Ein Foto der Haustür mit Hausnummer und Straßenschild.",
+        hinweis: "Was verrät das Bild?",
+        grenzfall: "Es ist kein Text, aber das Bild zeigt die Adresse.",
+      }
+    - {
+        id: g2,
+        fach: erlaubnis,
+        text: "Ein Klassenfoto im Klassenchat.",
+        hinweis: "Sind andere zu erkennen, auch in einem kleinen Kreis?",
+        grenzfall: "Auch ein kleiner Kreis braucht die Zustimmung aller, die zu erkennen sind.",
+      }

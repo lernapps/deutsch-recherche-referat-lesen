@@ -1,0 +1,99 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Was sehen andere?
+description: Profileinstellungen lesen und Angaben richtig einordnen.
+competencies: [privatsphaere-im-netz]
+scope: |
+  In sozialen Netzwerken legt man fest, wer etwas sieht: die Freundesliste oder alle. Manches teilt man nicht
+  öffentlich (Adresse, Telefonnummer, Standort, Abwesenheit). Fotos, auf denen andere zu erkennen sind, teilt man nur,
+  wenn sie zugestimmt haben. Was geteilt ist, kann gespeichert und weitergeleitet werden.
+blocks:
+  - type: section
+    id: einstieg
+    title: Wer sieht was?
+    blocks:
+      - type: single-choice
+        id: oe-einstieg
+        text: "Jonas stellt ein Bild ein: „Sichtbar für: alle“. Wer kann es sehen?"
+        options:
+          - text: Nur die Menschen aus seiner Freundesliste.
+            correct: false
+            info: Dafür müsste „Freunde“ eingestellt sein.
+          - text: Jeder, auch Menschen, die Jonas nicht kennt.
+            correct: true
+            info: „Alle“ heißt ohne Grenze.
+          - text: Nur Jonas, solange es niemand sucht.
+            correct: false
+            info: Es ist nicht versteckt.
+          - text: Nur die Menschen, die in seiner Stadt wohnen.
+            correct: false
+            info: Das Netz kennt diese Grenze nicht.
+        explanation: Die Einstellung entscheidet, wer sehen darf.
+  - type: section
+    id: regel
+    title: Drei Arten von Angaben
+    blocks:
+      - type: table
+        caption: Vor dem Teilen
+        header: [Art, Beispiele]
+        rows:
+          - ["nicht öffentlich", "Adresse, Telefonnummer, Standort, wann niemand zu Hause ist"]
+          - ["nur mit Erlaubnis", "Fotos oder Videos, auf denen andere zu erkennen sind"]
+          - ["unbedenklich", "eigene Zeichnung, Bild vom Ort ohne Menschen"]
+      - type: note
+        title: Merke
+        blocks:
+          - type: text
+            text: |
+              **Frag erst, dann poste.** Auch eine Klassengruppe zählt. Und: Löschst du etwas, kann es trotzdem jemand
+              gespeichert haben. Wenn du unsicher bist, frag Eltern oder eine Lehrkraft.
+  - type: section
+    id: uebung
+    title: Ordne ein
+    blocks:
+      - type: vue-component
+        id: oe-sortieren
+        component: Sortieren
+        props:
+          runden: { data: sortieren }
+          auswahl: daten
+          anzahl: 6
+          texte:
+            karte: Wohin gehört jede Karte?
+            falsch: "Noch nicht: {n} Karte(n) falsch. Zum Beispiel „{karte}“ liegt nicht bei „{gewaehlt}“. {hinweis}"
+            unbeantwortet: Lege jede Karte in ein Fach.
+            grenzfall: Knifflige Karten
+        examples:
+          accepted:
+            - { seed: 1, answer: { d4: nie, e1: erlaubnis, g1: nie, g2: erlaubnis, f1: frei, d3: nie } }
+          rejected:
+            - { seed: 1, answer: { d4: erlaubnis, e1: erlaubnis, g1: nie, g2: erlaubnis, f1: frei, d3: nie } }
+      - type: matching
+        id: oe-risiko
+        text: Was kann passieren, wenn jemand Fremdes diese Angabe liest?
+        pairs:
+          - left: Adresse
+            right: Jemand kann vor der Tür stehen.
+          - left: Telefonnummer
+            right: Jemand kann anrufen oder Nachrichten schicken.
+          - left: "„Wir sind zwei Wochen weg“"
+            right: Jemand weiß, dass das Haus leer ist.
+          - left: Foto einer Freundin ohne Frage
+            right: Es verbreitet sich, ohne dass sie es will.
+        explanation: Die Frage ist immer, wer etwas liest und was er damit tun kann.
+      - type: single-choice
+        id: oe-loeschen
+        text: "Sami hat ein Video an alle geschickt und nach einer Stunde gelöscht. Was stimmt?"
+        options:
+          - text: Es ist jetzt überall verschwunden.
+            correct: false
+            info: Das kann niemand garantieren.
+          - text: Andere können es schon gespeichert haben.
+            correct: true
+            info: Löschen holt Kopien nicht zurück.
+          - text: Nur Sami kann es noch ansehen.
+            correct: false
+            info: Wer es gespeichert hat, kann es auch ansehen.
+          - text: Es war nie öffentlich, weil er es löschte.
+            correct: false
+            info: Eine Stunde lang war es für alle sichtbar.
+        explanation: Überleg vor dem Teilen, nicht erst danach.

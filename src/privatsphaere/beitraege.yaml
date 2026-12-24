@@ -1,0 +1,91 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Deinen Beitrag prüfen
+description: "Der Quellen-Check dreht sich um: Du bist selbst die Quelle."
+competencies: [privatsphaere-im-netz]
+scope: |
+  Vier Fragen an den eigenen Beitrag: Wer sieht ihn? Wie lange bleibt er? Wozu teile ich ihn? Wen zeigt oder nennt er
+  außer mir? Urteil: „nicht teilen“, wenn Privates für alle sichtbar ist. „ändern“, wenn andere nicht gefragt wurden,
+  wenn Privates für die Freundesliste sichtbar ist oder ein Bild mit anderen an alle geht. Sonst „so teilen“.
+blocks:
+  - type: section
+    id: einstieg
+    title: Erst prüfen, dann posten
+    blocks:
+      - type: single-choice
+        id: be-einstieg
+        text: "Ein Beitrag: „Kommt vorbei, ich wohne in der Ahornstraße 7“, sichtbar für alle. Was tust du?"
+        options:
+          - text: Ich teile ihn, denn meine Freunde sollen mich finden.
+            correct: false
+            info: Alle können die Adresse lesen, nicht nur deine Freunde.
+          - text: Ich teile ihn nicht und sage die Adresse direkt weiter.
+            correct: true
+            info: Wer sie braucht, bekommt sie, und Fremde lesen nichts.
+          - text: Ich teile ihn und lösche ihn nach einer Woche wieder.
+            correct: false
+            info: In einer Woche haben ihn viele gelesen.
+          - text: Ich teile ihn mit einem lustigen Bild dazu, dann ist er harmlos.
+            correct: false
+            info: Ein Bild ändert nichts an der Adresse.
+        explanation: Privates gehört nicht an alle.
+  - type: section
+    id: regel
+    title: Vier Fragen an dich
+    blocks:
+      - type: table
+        caption: Umgekehrter Quellen-Check
+        header: [Frage, Worauf du achtest]
+        rows:
+          - ["Wer sieht ihn?", "Freundesliste oder alle"]
+          - ["Wie lange bleibt er?", "Andere können ihn speichern"]
+          - ["Wozu teile ich ihn?", "informieren, unterhalten, verkaufen, überzeugen"]
+          - ["Wen zeigt er?", "Sind andere dabei, und haben sie zugestimmt?"]
+      - type: table
+        caption: Dein Urteil
+        header: [Urteil, Wann?]
+        rows:
+          - ["nicht teilen", "Privates, und alle sehen es"]
+          - ["ändern", "jemand ungefragt; Privates für die Freundesliste; Bild mit anderen für alle"]
+          - ["so teilen", "nichts davon"]
+  - type: section
+    id: uebung
+    title: Prüfe die Beiträge
+    blocks:
+      - type: vue-component
+        id: be-check
+        component: BeitragsCheck
+        props:
+          daten: { data: beitraege-daten }
+          texte: { data: beitraege-texte }
+        examples:
+          accepted:
+            - { seed: 1, answer: { wer: freunde, dauer: kurz, wozu: unterhalten, wen: ich, urteil: so } }
+          rejected:
+            - { seed: 1, answer: { wer: freunde, dauer: kurz, wozu: unterhalten, wen: ich, urteil: aendern } }
+      - type: single-choice
+        id: be-foto
+        text: "Du hast ein schönes Foto von Pia am Steg. Pia weiß nichts davon. Was tust du zuerst?"
+        options:
+          - text: Ich poste es an die Freundesliste, das ist ein kleiner Kreis.
+            correct: false
+            info: Auch im kleinen Kreis braucht es ihre Zustimmung.
+          - text: Ich frage Pia, ob ich es teilen darf, und wo.
+            correct: true
+            info: Erst fragen, dann posten.
+          - text: Ich poste es und schreibe, sie soll sich melden.
+            correct: false
+            info: Dann ist es schon geteilt.
+          - text: Ich poste es ohne ihren Namen, dann ist es in Ordnung.
+            correct: false
+            info: Man erkennt sie am Bild.
+        explanation: Wer zu erkennen ist, entscheidet mit.
+      - type: open-task
+        id: be-fall
+        task: "Im Klassenchat soll ein Foto vom Uferputz geteilt werden. Darauf sind Pia, Ali und Nele. Schreib drei Sätze: Was tust du vorher, was, wenn jemand Nein sagt, und was schreibst du darunter?"
+        points:
+          - { text: "Alle, die zu erkennen sind, werden vorher gefragt.", source: /privatsphaere/oeffentlich/#regel }
+          - { text: "Bei Nein: Bild nicht teilen oder die Person weglassen.", source: /privatsphaere/beitraege/#regel }
+          - { text: "Unter dem Bild steht nichts Privates.", source: /privatsphaere/oeffentlich/#regel }
+        solution: |
+          Ich frage zuerst Pia, Ali und Nele, ob ich das Foto teilen darf. Sagt jemand Nein, schicke ich ein Bild ohne
+          diese Person oder gar keins. Darunter schreibe ich nur, dass wir das Ufer sauber gemacht haben.
