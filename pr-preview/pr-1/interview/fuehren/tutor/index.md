@@ -81,8 +81,6 @@ Frau Dorn: „Vor allem Spaziergänger, weil der Uferweg nass ist. Biber gibt es
 
 - Aufgabe `fu-stelle3` (unten)
 
-- Aufgabe `fu-zahl` (unten)
-
 - Aufgabe `fu-woher` (unten)
 
 - Aufgabe `fu-gespraech` (unten)
@@ -142,19 +140,6 @@ Frau Dorn: „Vor allem Spaziergänger, weil der Uferweg nass ist. Biber gibt es
 - Lösung: „Wie viele sind das, und woher wissen Sie das?“
 - Erklärung: „Sehr viele“ ist keine Angabe, die du weitergeben kannst.
 - Link: [../?via=tutor#fu-stelle3](../?via=tutor#fu-stelle3)
-
-### Aufgabe fu-zahl
-
-- Aufgabe: Lies das Gespräch: „Wie lange zählen Sie schon?“ – „Seit acht Jahren.“ – „Die Kanus sind doch sicher das größte Problem, oder?“ – „Ja, schon.“ – „Danke, das war’s.“ Was ging schief?
-- Antwortformat: eine Antwort wählen
-- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Die erste Frage war geschlossen und hätte fehlen müssen. – Eine kurze Frage zum Einstieg ist in Ordnung.
-  - ✓ Die zweite Frage legte die Antwort fest, und niemand fragte nach. – Aus „Ja, schon“ weiß man nicht, was Frau Dorn selbst für das Problem hält.
-  - ✗ Der Dank am Ende kam zu spät, das Gespräch war zu lang. – Das Gespräch war eher zu kurz.
-  - ✗ Nach acht Jahren Zählen hätte man nichts mehr fragen müssen. – Gerade dann weiß sie viel.
-- Lösung: Die zweite Frage legte die Antwort fest, und niemand fragte nach.
-- Erklärung: Suggestivfragen liefern nur ein Echo der eigenen Meinung.
-- Link: [../?via=tutor#fu-zahl](../?via=tutor#fu-zahl)
 
 ### Aufgabe fu-woher
 
