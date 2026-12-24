@@ -112,3 +112,15 @@ test("die Website: Wer und Wann stehen auf Unterseiten, Belege-Werte eigener Typ
   expect(urteilAus({ wer: "fach", wann: "passt", wozu: "informieren", belege: "messung" })).toBe("verlaesslich");
   expect(urteilAus({ wer: "fach", wann: "passt", wozu: "informieren", belege: "erfahrung" })).toBe("vorsicht");
 });
+
+test("„neu“ ist höchstens wenige Tage alt: auch bei einer Frage nach heute gilt das Datum", () => {
+  for (const id of ["datum.neu", "datum.neu.1", "datum.neu.2"]) {
+    expect(basis.meldungen.find((m) => m.id === id)!.text).toMatch(/^(heute|gestern|vor [23] Tagen)$/);
+  }
+});
+
+test("Rollen passen zu jedem gezogenen Vornamen: kein Berufswort mit grammatischem Geschlecht", () => {
+  for (const t of basis.themen) {
+    for (const rolle of [t.fachRolle, t.ohneRolle]) expect(rolle).toMatch(/^(Fachkraft|leitet|führt|sammelt|hat) /);
+  }
+});

@@ -66,3 +66,6 @@ Lernlandkarte, Bauauftrag #1499, Regeln #488, K-11 und K-16 (lernapps/app-templa
 - Neue Komponente aus einer anderen App: Testdatei mitkopieren; der Build verlangt je `.vue` eine `.test.ts`.
 - Textschlüssel einer Komponente einzeln typisieren, Datendateien sind Listen (ein Eintrag mit `id`).
 - Seed-1-Beispiele (`examples`) hängen an den Daten: nach Datenänderung neu berechnen.
+- Source check (`quellenthemen`, `meldungen`): a "new" date is at most a few days old ("heute" to "vor 3 Tagen"), so it
+  also holds for a question about today. Roles carry no grammatical gender ("führt …", "Fachkraft …"), because the first
+  name is drawn at random. Tests in `QuellenCheck.test.ts` check both.
