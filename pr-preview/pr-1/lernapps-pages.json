@@ -99,6 +99,35 @@
       "competencies": [
         "interview"
       ]
+    },
+    {
+      "path": "referat/das-brauchst-du/",
+      "title": "Das brauchst du hier",
+      "recap": [
+        "deutsch/kurzvortrag",
+        "deutsch/recherchieren"
+      ]
+    },
+    {
+      "path": "referat/sammeln/",
+      "title": "Material sammeln und auswählen",
+      "competencies": [
+        "referat"
+      ]
+    },
+    {
+      "path": "referat/gliedern/",
+      "title": "Das Referat gliedern",
+      "competencies": [
+        "referat"
+      ]
+    },
+    {
+      "path": "referat/vortragen/",
+      "title": "Frei vortragen",
+      "competencies": [
+        "referat"
+      ]
     }
   ]
 }
