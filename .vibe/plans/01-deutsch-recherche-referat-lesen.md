@@ -71,6 +71,8 @@ Die Kinder bereiten ein Referat wie Forschende vor: Material auf Websites, in Te
 
 **Fachprüfung (Deutsch, alle Seiten):** behoben: Sprachfehler, Elternzustimmung unter 16, doppeldeutige Schlüssel, widersprüchliche Beiträge, triviale Aufgaben in den Kapiteln 3 bis 7 ersetzt. Ungeprüft: Wortlaut DSGVO und § 22 KunstUrhG (Seiten nicht erreichbar beim letzten Versuch), Schutzstatus des Bibers. Quellenangaben mit Abrufdatum sind laut Umfang nicht Teil der App.
 
+**Abschlussprüfung (Fable):** behoben: zwei abgelehnte richtige Antworten (Markieren, Mindmap) und Impressum als Stelle, Quellen-Check an der Infografik ergänzt, Suchaufträge brauchen jetzt das Suchfeld, geschriebenes Interview, Mindmap mit selbst benannten Ästen, Reihenfolge leicht nach schwer, schwache Ablenker, Glossar, Abschlussaufgabe, keine Fotoeingabe. Bewusst so: die Website-Rückmeldung nennt nach dem ersten Fehler den kürzesten Weg (so vom Orchestrator gewünscht).
+
 ## Explore
 
 <!--
