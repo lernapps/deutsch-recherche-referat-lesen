@@ -234,7 +234,7 @@ page, which a link. -->
 - [x] Kapitel 5: Wiederholung, fragen, fuehren, auswerten
 - [x] Kapitel 6: Wiederholung, sammeln, gliedern, vortragen mit Vortragsuhr
 - [x] Kapitel 7: QuellenCheck Modus umgekehrt, Wiederholung, oeffentlich und beitraege; Rechtsaussagen an Quellen prüfen
-- [ ] Selbsteinschätzungen je Kapitel
+- [x] Selbsteinschätzungen je Kapitel
 <!-- tasks: pages (8 added): the other pages or screens, after the pattern -->
 - [ ] Update the content guide so that it describes the app as built (`app-content-matches`).
 - [ ] Run `npx --no -- lernapps check` until it passes.

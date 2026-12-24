@@ -23,7 +23,7 @@ Einheiten-App `subject: deutsch`; jede Seite ein Strang. Wiederholungsseiten in 
 
 ## Content structure
 
-- Jede Lernseite: `einstieg` (Ziel in Ich-Form, erste Aufgabe), `regel` (Prinzip, Beispiel, Gegenbeispiel, typischer Fehler), `uebung` (leicht → schwer, mindestens vier Übungen, mindestens zwei Arten, mindestens eine eingebaute Frage). Schlusssatz mit dem nächsten Schritt.
+- Jede Lernseite: `einstieg` (Ziel in Ich-Form, erste Aufgabe), `regel` (Prinzip, Beispiel, Gegenbeispiel, typischer Fehler), `uebung` (leicht → schwer, in der Regel mindestens vier Übungen, mindestens zwei Arten, mindestens eine eingebaute Frage). Schlusssatz mit dem nächsten Schritt.
 - Jedes Kapitel endet mit `open-task` (Checkliste, Musterlösung); deshalb `scope` in `app.yaml` und auf jeder Seite.
 - Rahmen: Projekttag „Leben am Fluss“ in Flussdorf; jedes Kind hält ein Referat und führt ein Interview. Alle Websites, Personen, Zahlen, Einrichtungen sind erfunden und so gekennzeichnet; Adressen enden auf `.example`.
 - Höchstens 350 Wörter Lesetext je Seite. Kein Werkzeug vor der Seite, die es einführt.
@@ -56,8 +56,11 @@ Lernlandkarte, Bauauftrag #1499, Regeln #488, K-11 und K-16 (lernapps/app-templa
 
 ## Adding a chapter or round
 
-1. Baustein und Strang auf der Karte; Karte nicht ändern. 2. Fakten prüfen. 3. Daten in `src/data/`, Texte in `src/texts/`. 4. Seite nach Muster `src/websites/zurechtfinden.yaml`, in `chapter.yaml` und `app.yaml` eintragen. 5. 1 bis 3 ihrer Übungen in `selfAssessment` aufnehmen, wie Skill `lernapps-explainer-self-assessment` sagt. 6. `npx --no -- lernapps check`, Commit.
+1. Baustein und Strang auf der Karte; Karte nicht ändern. 2. Fakten prüfen. 3. Daten in `src/data/`, lange Texte in `src/texts/*.md` mit Quelle und Lizenz. Eine neue Website, ein neues Tier oder Infografik-Thema ist nur ein Dateneintrag (`websites.yaml`, `mindmap.yaml`, `infografik-themen.yaml`). 4. Seite nach Muster `src/websites/zurechtfinden.yaml`, in `chapter.yaml` und `app.yaml` eintragen. 5. 1 bis 3 ihrer Übungen in `selfAssessment` aufnehmen, wie Skill `lernapps-explainer-self-assessment` sagt. 6. `npx --no -- lernapps check`, Commit.
 
 ## Rules learned from mistakes
 
-- None yet.
+- Richtige Antwort nicht als längste Option: `Zufall.test.ts` prüft Länge und Platz.
+- Neue Komponente aus einer anderen App: Testdatei mitkopieren; der Build verlangt je `.vue` eine `.test.ts`.
+- Textschlüssel einer Komponente einzeln typisieren, Datendateien sind Listen (ein Eintrag mit `id`).
+- Seed-1-Beispiele (`examples`) hängen an den Daten: nach Datenänderung neu berechnen.
