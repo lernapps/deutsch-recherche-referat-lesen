@@ -69,9 +69,9 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 - Selbsteinschätzung des Kapitels
 - „Das brauchst du hier“
-- „Fragen vorbereiten“ · Aufgaben A1, A2
-- „Das Gespräch führen“ · Aufgaben A3, A4
-- „Das Interview auswerten“ · Aufgaben A5, A6
+- „Fragen vorbereiten“ · Aufgaben A1
+- „Das Gespräch führen“ · Aufgaben A2
+- „Das Interview auswerten“ · Aufgaben A3
 
 ### Kapitel „Referat“
 
@@ -91,8 +91,5 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 ## Die Aufgaben dieser Selbsteinschätzung
 
 - A1: Aufgabe fg-sortieren der Seite „Fragen vorbereiten“
-- A2: Aufgabe fg-ordnen der Seite „Fragen vorbereiten“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
-- A3: Aufgabe fu-paare der Seite „Das Gespräch führen“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
-- A4: Aufgabe fu-zahl der Seite „Das Gespräch führen“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
-- A5: Aufgabe aw-quelle der Seite „Das Interview auswerten“
-- A6: Aufgabe aw-quelle der Seite „Das Interview auswerten“
+- A2: Aufgabe fu-paare der Seite „Das Gespräch führen“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A3: Aufgabe aw-quelle der Seite „Das Interview auswerten“

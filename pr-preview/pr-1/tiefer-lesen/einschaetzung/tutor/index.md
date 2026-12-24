@@ -50,7 +50,7 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 - Selbsteinschätzung des Kapitels
 - „Das brauchst du hier“
 - „Zwischen den Zeilen lesen“ · Aufgaben A1, A2
-- „Zwei Texte vergleichen“ · Aufgaben A3, A4
+- „Zwei Texte vergleichen“ · Aufgaben A3
 
 ### Kapitel „Infografiken auswerten“
 
@@ -93,4 +93,3 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 - A1: Aufgabe zz-markieren der Seite „Zwischen den Zeilen lesen“
 - A2: Aufgabe zz-weide der Seite „Zwischen den Zeilen lesen“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
 - A3: Aufgabe vg-quellen der Seite „Zwei Texte vergleichen“
-- A4: Aufgabe vg-quellen der Seite „Zwei Texte vergleichen“

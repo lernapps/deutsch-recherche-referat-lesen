@@ -77,9 +77,9 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 - Selbsteinschätzung des Kapitels
 - „Das brauchst du hier“
-- „Material sammeln und auswählen“ · Aufgaben A1, A2
-- „Das Referat gliedern“ · Aufgaben A3, A4
-- „Frei vortragen“ · Aufgaben A5, A6
+- „Material sammeln und auswählen“ · Aufgaben A1
+- „Das Referat gliedern“ · Aufgaben A2
+- „Frei vortragen“ · Aufgaben A3
 
 ### Kapitel „Privatsphäre im Netz“
 
@@ -91,8 +91,5 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 ## Die Aufgaben dieser Selbsteinschätzung
 
 - A1: Aufgabe sm-sortieren der Seite „Material sammeln und auswählen“
-- A2: Aufgabe sm-quellen der Seite „Material sammeln und auswählen“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
-- A3: Aufgabe gl-ordnen der Seite „Das Referat gliedern“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
-- A4: Aufgabe gl-teile der Seite „Das Referat gliedern“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
-- A5: Aufgabe vt-karte der Seite „Frei vortragen“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
-- A6: Aufgabe vt-karten der Seite „Frei vortragen“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A2: Aufgabe gl-ordnen der Seite „Das Referat gliedern“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A3: Aufgabe vt-karten der Seite „Frei vortragen“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)

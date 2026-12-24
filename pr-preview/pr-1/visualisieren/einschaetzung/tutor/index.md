@@ -62,8 +62,8 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 ### Kapitel „Text sichtbar machen“
 
 - Selbsteinschätzung des Kapitels
-- „Eine Mindmap bauen“ · Aufgaben A1, A2
-- „Die passende Skizze“ · Aufgaben A3, A4
+- „Eine Mindmap bauen“ · Aufgaben A1
+- „Die passende Skizze“ · Aufgaben A2, A3
 
 ### Kapitel „Interview“
 
@@ -91,6 +91,5 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 ## Die Aufgaben dieser Selbsteinschätzung
 
 - A1: Aufgabe mm-bauen der Seite „Eine Mindmap bauen“
-- A2: Aufgabe mm-bauen der Seite „Eine Mindmap bauen“
-- A3: Aufgabe sk-ursache der Seite „Die passende Skizze“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
-- A4: Aufgabe sk-abfolge der Seite „Die passende Skizze“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A2: Aufgabe sk-ursache der Seite „Die passende Skizze“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A3: Aufgabe sk-abfolge der Seite „Die passende Skizze“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)

@@ -57,7 +57,7 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 - Selbsteinschätzung des Kapitels
 - „Das brauchst du hier“
 - „Teile einer Infografik“ · Aufgaben A1, A2
-- „Die Aussage der Grafik“ · Aufgaben A3, A4
+- „Die Aussage der Grafik“ · Aufgaben A3
 
 ### Kapitel „Text sichtbar machen“
 
@@ -93,4 +93,3 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 - A1: Aufgabe ig-ablesen der Seite „Teile einer Infografik“
 - A2: Aufgabe ig-verknuepfen der Seite „Teile einer Infografik“
 - A3: Aufgabe ia-aussage der Seite „Die Aussage der Grafik“
-- A4: Aufgabe ia-aussage der Seite „Die Aussage der Grafik“

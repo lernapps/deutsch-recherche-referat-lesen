@@ -43,82 +43,70 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 - Selbsteinschätzung des Kapitels
 - „Das brauchst du hier“
 - „Auf einer Website finden“ · Aufgaben A1, A2
-- „Darf die Website ins Referat?“ · Aufgaben A3, A4
+- „Darf die Website ins Referat?“ · Aufgaben A3
 
 ### Kapitel „Tiefer lesen“
 
 - Selbsteinschätzung des Kapitels
 - „Das brauchst du hier“
-- „Zwischen den Zeilen lesen“ · Aufgaben A5, A6
-- „Zwei Texte vergleichen“ · Aufgaben A7, A8
+- „Zwischen den Zeilen lesen“ · Aufgaben A4, A5
+- „Zwei Texte vergleichen“ · Aufgaben A6
 
 ### Kapitel „Infografiken auswerten“
 
 - Selbsteinschätzung des Kapitels
 - „Das brauchst du hier“
-- „Teile einer Infografik“ · Aufgaben A9, A10
-- „Die Aussage der Grafik“ · Aufgaben A11, A12
+- „Teile einer Infografik“ · Aufgaben A7, A8
+- „Die Aussage der Grafik“ · Aufgaben A9
 
 ### Kapitel „Text sichtbar machen“
 
 - Selbsteinschätzung des Kapitels
-- „Eine Mindmap bauen“ · Aufgaben A13, A14
-- „Die passende Skizze“ · Aufgaben A15, A16
+- „Eine Mindmap bauen“ · Aufgaben A10
+- „Die passende Skizze“ · Aufgaben A11, A12
 
 ### Kapitel „Interview“
 
 - Selbsteinschätzung des Kapitels
 - „Das brauchst du hier“
-- „Fragen vorbereiten“ · Aufgaben A17, A18
-- „Das Gespräch führen“ · Aufgaben A19, A20
-- „Das Interview auswerten“ · Aufgaben A21, A22
+- „Fragen vorbereiten“ · Aufgaben A13
+- „Das Gespräch führen“ · Aufgaben A14
+- „Das Interview auswerten“ · Aufgaben A15
 
 ### Kapitel „Referat“
 
 - Selbsteinschätzung des Kapitels
 - „Das brauchst du hier“
-- „Material sammeln und auswählen“ · Aufgaben A23, A24
-- „Das Referat gliedern“ · Aufgaben A25, A26
-- „Frei vortragen“ · Aufgaben A27, A28
+- „Material sammeln und auswählen“ · Aufgaben A16
+- „Das Referat gliedern“ · Aufgaben A17
+- „Frei vortragen“ · Aufgaben A18
 
 ### Kapitel „Privatsphäre im Netz“
 
 - Selbsteinschätzung des Kapitels
 - „Das brauchst du hier“
-- „Was sehen andere?“ · Aufgaben A29, A30
-- „Deinen Beitrag prüfen“ · Aufgaben A31, A32
+- „Was sehen andere?“ · Aufgaben A19
+- „Deinen Beitrag prüfen“ · Aufgaben A20
 
 ## Die Aufgaben dieser Selbsteinschätzung
 
 - A1: Aufgabe zf-suche der Seite „Auf einer Website finden“
 - A2: Aufgabe zf-zwei der Seite „Auf einer Website finden“
 - A3: Aufgabe website-urteil der Seite „Darf die Website ins Referat?“
-- A4: Aufgabe website-knapp der Seite „Darf die Website ins Referat?“
-- A5: Aufgabe zz-markieren der Seite „Zwischen den Zeilen lesen“
-- A6: Aufgabe zz-weide der Seite „Zwischen den Zeilen lesen“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
-- A7: Aufgabe vg-quellen der Seite „Zwei Texte vergleichen“
-- A8: Aufgabe vg-quellen der Seite „Zwei Texte vergleichen“
-- A9: Aufgabe ig-ablesen der Seite „Teile einer Infografik“
-- A10: Aufgabe ig-verknuepfen der Seite „Teile einer Infografik“
-- A11: Aufgabe ia-aussage der Seite „Die Aussage der Grafik“
-- A12: Aufgabe ia-aussage der Seite „Die Aussage der Grafik“
-- A13: Aufgabe mm-bauen der Seite „Eine Mindmap bauen“
-- A14: Aufgabe mm-bauen der Seite „Eine Mindmap bauen“
-- A15: Aufgabe sk-ursache der Seite „Die passende Skizze“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
-- A16: Aufgabe sk-abfolge der Seite „Die passende Skizze“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
-- A17: Aufgabe fg-sortieren der Seite „Fragen vorbereiten“
-- A18: Aufgabe fg-ordnen der Seite „Fragen vorbereiten“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
-- A19: Aufgabe fu-paare der Seite „Das Gespräch führen“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
-- A20: Aufgabe fu-zahl der Seite „Das Gespräch führen“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
-- A21: Aufgabe aw-quelle der Seite „Das Interview auswerten“
-- A22: Aufgabe aw-quelle der Seite „Das Interview auswerten“
-- A23: Aufgabe sm-sortieren der Seite „Material sammeln und auswählen“
-- A24: Aufgabe sm-quellen der Seite „Material sammeln und auswählen“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
-- A25: Aufgabe gl-ordnen der Seite „Das Referat gliedern“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
-- A26: Aufgabe gl-teile der Seite „Das Referat gliedern“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
-- A27: Aufgabe vt-karte der Seite „Frei vortragen“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
-- A28: Aufgabe vt-karten der Seite „Frei vortragen“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
-- A29: Aufgabe oe-sortieren der Seite „Was sehen andere?“
-- A30: Aufgabe oe-risiko der Seite „Was sehen andere?“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
-- A31: Aufgabe be-check der Seite „Deinen Beitrag prüfen“
-- A32: Aufgabe be-check der Seite „Deinen Beitrag prüfen“
+- A4: Aufgabe zz-markieren der Seite „Zwischen den Zeilen lesen“
+- A5: Aufgabe zz-weide der Seite „Zwischen den Zeilen lesen“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A6: Aufgabe vg-quellen der Seite „Zwei Texte vergleichen“
+- A7: Aufgabe ig-ablesen der Seite „Teile einer Infografik“
+- A8: Aufgabe ig-verknuepfen der Seite „Teile einer Infografik“
+- A9: Aufgabe ia-aussage der Seite „Die Aussage der Grafik“
+- A10: Aufgabe mm-bauen der Seite „Eine Mindmap bauen“
+- A11: Aufgabe sk-ursache der Seite „Die passende Skizze“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A12: Aufgabe sk-abfolge der Seite „Die passende Skizze“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A13: Aufgabe fg-sortieren der Seite „Fragen vorbereiten“
+- A14: Aufgabe fu-paare der Seite „Das Gespräch führen“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A15: Aufgabe aw-quelle der Seite „Das Interview auswerten“
+- A16: Aufgabe sm-sortieren der Seite „Material sammeln und auswählen“
+- A17: Aufgabe gl-ordnen der Seite „Das Referat gliedern“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A18: Aufgabe vt-karten der Seite „Frei vortragen“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A19: Aufgabe oe-sortieren der Seite „Was sehen andere?“
+- A20: Aufgabe be-check der Seite „Deinen Beitrag prüfen“

@@ -85,12 +85,10 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 - Selbsteinschätzung des Kapitels
 - „Das brauchst du hier“
-- „Was sehen andere?“ · Aufgaben A1, A2
-- „Deinen Beitrag prüfen“ · Aufgaben A3, A4
+- „Was sehen andere?“ · Aufgaben A1
+- „Deinen Beitrag prüfen“ · Aufgaben A2
 
 ## Die Aufgaben dieser Selbsteinschätzung
 
 - A1: Aufgabe oe-sortieren der Seite „Was sehen andere?“
-- A2: Aufgabe oe-risiko der Seite „Was sehen andere?“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
-- A3: Aufgabe be-check der Seite „Deinen Beitrag prüfen“
-- A4: Aufgabe be-check der Seite „Deinen Beitrag prüfen“
+- A2: Aufgabe be-check der Seite „Deinen Beitrag prüfen“
