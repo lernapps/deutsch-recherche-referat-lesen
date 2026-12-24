@@ -228,7 +228,7 @@ page, which a link. -->
       and wait. A change: change the pattern first.
       Creator: Ja, die übrigen Seiten folgen diesem Muster. In späteren Runden findet man die Antwort nur über den gelehrten Weg (Impressum oder Unterseite, die Suche liefert einen irreführenden Treffer); die Rückmeldung nennt den kürzesten Weg. (Orchestrator, 2026-12-24)
 - [x] Kapitel 1: Wiederholung Lesetechniken und Seite pruefen (QuellenCheck mit Unterseiten)
-- [ ] Kapitel 2: Wiederholung, zwischen-den-zeilen und vergleichen
+- [x] Kapitel 2: Wiederholung, zwischen-den-zeilen und vergleichen
 - [ ] Kapitel 3: InfografikLeser, Wiederholung, ablesen und aussage
 - [ ] Kapitel 4: Mindmap, mindmap und skizze
 - [ ] Kapitel 5: Wiederholung, fragen, fuehren, auswerten
