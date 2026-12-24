@@ -2,7 +2,7 @@
 # Read by the hooks, the review, the evals. Schema: @lernapps/tooling/guidance/plan-front-matter.v1.schema.json
 # Written by `lernapps plan` and the hooks: never change a key or a value by hand.
 archetype: explainer
-phase: code
+phase: commit
 prePushFailures: 0
 failedChecks: { checks-pass: 6 }
 ---
@@ -67,6 +67,9 @@ Die Kinder bereiten ein Referat wie Forschende vor: Material auf Websites, in Te
 
 **Ungeprüft:** Aussagen zu Datenschutz und Bildrechten (vor dem Schreiben an DSGVO/EUR-Lex und einer amtlichen oder Landesmedienanstalt-Fundstelle prüfen; im Kindertext ohne Paragrafen).
 
+**Prüfung der ganzen App (Lernende Klasse 7):** behoben: richtige Antworten bei zwei Markieraufgaben und einer Zuordnung abgelehnt, Hörensagen als eigene Erfahrung, Grammatik in erzeugten Sätzen, Personen ohne Vorstellung, Zitat und Stichwortkarte ungelehrt, Zwecke in Wiederholung und Beitragsprüfung verschieden. Offen: kein ausformulierter Übergang am Seitenende (die Navigation nennt die nächste Seite); Zuordnen/Ordnen geben nur die Anzahl zurück (Vorlage); Preise in der Website-Simulation weichen je Variante ab.
+
+**Fachprüfung (Deutsch, alle Seiten):** behoben: Sprachfehler, Elternzustimmung unter 16, doppeldeutige Schlüssel, widersprüchliche Beiträge, triviale Aufgaben in den Kapiteln 3 bis 7 ersetzt. Ungeprüft: Wortlaut DSGVO und § 22 KunstUrhG (Seiten nicht erreichbar beim letzten Versuch), Schutzstatus des Bibers. Quellenangaben mit Abrufdatum sind laut Umfang nicht Teil der App.
 
 ## Explore
 
@@ -240,8 +243,8 @@ page, which a link. -->
 - [x] Run `npx --no -- lernapps check` until it passes.
 - [x] Look at every screen and state, at 360 px and on a desktop, as "Look at the app" of skill `lernapps-cli` says.
       Compare each with its sketch.
-- [ ] Do the whole-app check of skill `lernapps-learner-check`. Fix what it finds; write under "Notes" what.
-- [ ] Do the subject check of skill `lernapps-learner-check` on all pages. Fix what it finds; write under "Notes" what.
+- [x] Do the whole-app check of skill `lernapps-learner-check`. Fix what it finds; write under "Notes" what.
+- [x] Do the subject check of skill `lernapps-learner-check` on all pages. Fix what it finds; write under "Notes" what.
 
 ## Commit
 
