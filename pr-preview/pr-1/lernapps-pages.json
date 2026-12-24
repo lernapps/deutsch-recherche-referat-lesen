@@ -59,6 +59,20 @@
       "competencies": [
         "infografiken-auswerten"
       ]
+    },
+    {
+      "path": "visualisieren/mindmap/",
+      "title": "Eine Mindmap bauen",
+      "competencies": [
+        "textinhalt-visualisieren"
+      ]
+    },
+    {
+      "path": "visualisieren/skizze/",
+      "title": "Die passende Skizze",
+      "competencies": [
+        "textinhalt-visualisieren"
+      ]
     }
   ]
 }

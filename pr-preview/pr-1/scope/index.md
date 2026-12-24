@@ -62,6 +62,18 @@ Die Aussage einer Grafik fasst alle Werte zusammen: wie sich die Zahl entwickelt
 geht, wer Grafiken eine Vorhersage oder einen Grund entnimmt, der nicht darin steht. Zur Grafik gehört der
 Quellen-Check: Wer hat gezählt, wann, wozu, welche Belege?
 
+## Text sichtbar machen
+
+### Eine Mindmap bauen
+
+Eine Mindmap hat das Thema in der Mitte, Äste mit Oberbegriffen und Unteräste. Jedes Stichwort hängt an dem Begriff,
+zu dem es als Teil oder Beispiel gehört. Ein Beispiel steht tiefer als sein Oberbegriff.
+
+### Die passende Skizze
+
+Die Form der Skizze hängt vom Text ab: Eine Mindmap ordnet Teile eines Themas. Pfeile von Ursache zu Folge zeigen,
+warum etwas geschieht. Eine Reihe von Pfeilen zeigt die zeitliche Abfolge.
+
 ## Gehört nicht dazu
 
 - Präsentation mit Folien
