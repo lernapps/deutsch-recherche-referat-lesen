@@ -36,6 +36,9 @@ Die Kinder bereiten ein Referat wie Forschende vor: Material auf Websites, in Te
 - Wiederverwendung: QuellenCheck (E13), K-16-Hüllen und DiagrammAnsicht (E12), Sortieren statt neuem `Zuordnen`, Ordnen (E13).
 - `scope` ja (offene Aufgaben am Kapitelende): in `app.yaml` und auf jeder Seite.
 - K-11 erweitert (vom Orchestrator bestätigt): Stellen mit `seite`; Typen Website, Infografik, Interview; Belege „Messung“ zählt wie „Quellen genannt“, „eigene Erfahrung“ wie „vage“; Modus `umgekehrt` mit eigener fester Regel.
+- Modus `umgekehrt` als eigene Komponente `BeitragsCheck`, weil Aufgabe, Antworten und Urteil anders sind (guess).
+- Zuordnen und Ordnen mit den eingebauten Blockarten statt eigener Komponente `Ordnen` (guess).
+- Offene Aufgaben nur mit Texteingabe, weil der Bauauftrag die Kamera ausschließt (guess).
 
 
 ## Notes
@@ -291,10 +294,16 @@ page, which a link. -->
 
 <!-- Last phase completed, checkpoints passed. E.g. "commit; confirmed, published". -->
 
+Code fertig; Commit bis zur Vorschau (Pull Request nach `main`). Checkpoints Recherche, Plan und Musterseite bestätigt; Veröffentlichen offen.
+
 ### Creator turns after the plan
 
 <!-- Number of creator messages after the confirmation, topic of each. Target: at most 3. -->
 
+Keine Nachricht des Creators. Eine Antwort des Orchestrators zur Musterseite (Muster übernehmen; spätere Suchaufgaben nur über den gelehrten Weg lösbar).
+
 ### Where I had to guess
 
 <!-- Each gap in plan, skills, messages or answers, and your choice. "None" if none. -->
+
+Eigene Komponente für den umgekehrten Quellen-Check; eingebaute Blockarten statt `Ordnen`; keine Fotoeingabe; Altersgrenze 16 für die Zustimmung der Eltern aus einem Merkblatt, vereinfacht. Wortlaut DSGVO und § 22 KunstUrhG beim letzten Abruf nicht erneut geprüft.
