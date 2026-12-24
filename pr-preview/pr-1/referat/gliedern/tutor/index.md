@@ -61,7 +61,7 @@ Was das Publikum in jedem Teil braucht:
 
 - Aufgabe `gl-teile` (unten)
 
-- Aufgabe `gl-punkt` (unten)
+- Aufgabe `gl-fehler` (unten)
 
 - Aufgabe `gl-eigene` (unten)
 
@@ -80,10 +80,10 @@ Was das Publikum in jedem Teil braucht:
 
 ### Aufgabe gl-ordnen
 
-- Aufgabe: Ordne die Teile des Referats „Biber in Flussdorf“.
+- Aufgabe: Referat „Biber in Flussdorf“: Die fünf Sätze sind durcheinander. Ordne sie so, dass jeder an den vorigen anschließt.
 - Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
-- Lösung: 1. Wisst ihr, wer nachts an unserem Ufer Bäume fällt?, 2. Erstens: Wo die Biber in Flussdorf wohnen., 3. Zweitens: Was sie fressen und warum sie Bäume fällen., 4. Drittens: Wie Menschen sie schützen können., 5. Zum Schluss: Zwölf Biber leben hier. Meine Quellen sind das Flussamt und das Lexikon.
-- Erklärung: Einstieg, dann Punkte vom Lebensraum über die Lebensweise zum Schutz, dann Zusammenfassung mit Quellen.
+- Lösung: 1. Wisst ihr, wer nachts an unserem Ufer Bäume fällt?, 2. Biber fällen Bäume und bauen damit Dämme., 3. Hinter so einem Damm steigt das Wasser und läuft über den Uferweg., 4. Ein Rohr im Damm kann den Wasserstand niedrig halten, ohne die Biber zu vertreiben., 5. Merkt euch: Zwölf Biber leben hier. Das weiß ich vom Flussamt und aus dem Lexikon.
+- Erklärung: Neugier wecken, dann erst die Ursache, die Folge und die Lösung, zum Schluss Zusammenfassung mit Quellen.
 - Link: [../?via=tutor#gl-ordnen](../?via=tutor#gl-ordnen)
 
 ### Aufgabe gl-teile
@@ -94,18 +94,19 @@ Was das Publikum in jedem Teil braucht:
 - Erklärung: Jeder Teil hat eine eigene Aufgabe für das Publikum.
 - Link: [../?via=tutor#gl-teile](../?via=tutor#gl-teile)
 
-### Aufgabe gl-punkt
+### Aufgabe gl-fehler
 
-- Aufgabe: Im Hauptteil steht plötzlich: „Unsere Brücke wurde 1872 gebaut.“ Was tust du?
-- Antwortformat: eine Antwort wählen
+- Aufgabe: Ein Entwurf: Einleitung: „Mein Thema ist Biber.“ Hauptteil: Aussehen, Nahrung, das Baujahr der alten Brücke. Schluss: „Das war’s.“ Was solltest du ändern?
+- Antwortformat: alle richtigen Antworten wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Ich lasse den Satz drin, denn er klingt interessant. – Er beantwortet keine Frage deines Themas.
-  - ✓ Ich streiche ihn, denn er gehört nicht zum Thema. – Der Hauptteil bleibt beim Thema.
-  - ✗ Ich setze ihn an den Anfang als erste Aussage. – Am Anfang verwirrt er noch mehr.
-  - ✗ Ich lese ihn besonders laut, dann passt er. – Lautstärke ändert am Thema nichts.
-- Lösung: Ich streiche ihn, denn er gehört nicht zum Thema.
-- Erklärung: Was nicht zum Thema gehört, fliegt raus.
-- Link: [../?via=tutor#gl-punkt](../?via=tutor#gl-punkt)
+  - ✓ Die Einleitung weckt noch keine Neugier. – Eine Frage oder ein kleines Erlebnis würde zum Zuhören einladen.
+  - ✓ Das Baujahr der Brücke gehört nicht zum Thema. – Der Hauptteil bleibt bei den Bibern.
+  - ✓ Im Schluss fehlen Zusammenfassung und Quellen. – Das Publikum soll sich etwas merken und wissen, woher es stammt.
+  - ✗ Im Hauptteil darf nur ein einziger Punkt stehen. – Zwei bis vier Punkte sind gut.
+  - ✗ Die Nahrung muss in die Einleitung. – Die Einleitung nennt das Thema, die Einzelheiten kommen im Hauptteil.
+- Lösung: Die Einleitung weckt noch keine Neugier.; Das Baujahr der Brücke gehört nicht zum Thema.; Im Schluss fehlen Zusammenfassung und Quellen.
+- Erklärung: Einleitung, Hauptteil und Schluss haben je eine eigene Aufgabe.
+- Link: [../?via=tutor#gl-fehler](../?via=tutor#gl-fehler)
 
 ### Aufgabe gl-eigene
 

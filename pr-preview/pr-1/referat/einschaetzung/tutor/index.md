@@ -92,4 +92,4 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 - A1: Aufgabe sm-sortieren der Seite „Material sammeln und auswählen“
 - A2: Aufgabe gl-ordnen der Seite „Das Referat gliedern“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
-- A3: Aufgabe vt-karten der Seite „Frei vortragen“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A3: Aufgabe vt-fehler der Seite „Frei vortragen“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)

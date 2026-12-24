@@ -80,31 +80,31 @@ Welche Form wann?:
 
 ### Aufgabe sk-ursache
 
-- Aufgabe: „Weil es viel geregnet hat, schwillt die Flusse an. Dadurch überflutet sie den Uferweg. Deshalb sperrt die Stadt den Weg.“ Ordne von der ersten Ursache zur letzten Folge.
+- Aufgabe: „Der Uferweg ist seit Montag gesperrt. Am Sonntag stand das Wasser knöchelhoch auf ihm. Am Samstag hatte es den ganzen Tag gegossen, und Herr Weide trug seine grüne Jacke. In der Nacht stieg die Flusse um einen halben Meter.“ Baue die Kette von der ersten Ursache zur letzten Folge. Eine Angabe im Text ist keine Ursache.
 - Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
-- Lösung: 1. Es regnet stark., 2. Die Flusse steigt., 3. Der Uferweg wird überflutet., 4. Die Stadt sperrt den Weg.
-- Erklärung: Jeder Pfeil bedeutet „führt zu“.
+- Lösung: 1. Es regnet den ganzen Tag., 2. Die Flusse steigt um einen halben Meter., 3. Wasser steht auf dem Uferweg., 4. Der Weg wird gesperrt.
+- Erklärung: Die Reihenfolge im Text ist nicht die Reihenfolge des Geschehens. Die grüne Jacke bewirkt nichts.
 - Link: [../?via=tutor#sk-ursache](../?via=tutor#sk-ursache)
 
 ### Aufgabe sk-abfolge
 
-- Aufgabe: „Vor dem Paddeln meldet man sich am Steg an. Danach zieht man die Weste an. Erst dann steigt man ins Boot, und zum Schluss bringt man es zurück.“ Ordne die Schritte.
+- Aufgabe: „Die Weste bekommst du erst, wenn du dich am Steg angemeldet hast. Ins Boot darf nur, wer eine Weste trägt. Bezahlt wird, sobald das Boot wieder am Steg liegt.“ Skizziere die Schritte in der richtigen Folge.
 - Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
-- Lösung: 1. Am Steg anmelden., 2. Weste anziehen., 3. Ins Boot steigen., 4. Das Boot zurückbringen.
-- Erklärung: „Vor“, „danach“, „dann“ und „zum Schluss“ geben die Reihenfolge an.
+- Lösung: 1. Am Steg anmelden., 2. Weste anziehen., 3. Ins Boot steigen., 4. Bezahlen.
+- Erklärung: Die Bedingungen im Text geben die Folge vor, auch ohne „zuerst“ und „dann“.
 - Link: [../?via=tutor#sk-abfolge](../?via=tutor#sk-abfolge)
 
 ### Aufgabe sk-pfeil
 
-- Aufgabe: „Die Biber bauen einen Damm. Dadurch staut sich das Wasser.“ Wie zeichnest du das?
+- Aufgabe: „Das Ufer ist abgerutscht. Wochenlang waren viele Menschen auf dem Trampelpfad direkt am Wasser gelaufen.“ Wie zeichnest du den Zusammenhang?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Damm → Wasser staut sich – Der Pfeil zeigt von der Ursache zur Folge.
-  - ✗ Wasser staut sich → Damm – Dann wäre das Stauen die Ursache des Damms.
-  - ✗ Damm und Wasser ohne Pfeil – Dann fehlt, was was bewirkt.
-  - ✗ Biber → Wasser → Damm – Die Reihenfolge stimmt nicht mit dem Text überein.
-- Lösung: Damm → Wasser staut sich
-- Erklärung: Pfeile zeigen die Richtung von Ursache zu Folge.
+  - ✓ viele Schritte am Wasser → Ufer rutscht ab – Was wochenlang vorher geschah, ist hier die Ursache.
+  - ✗ Ufer rutscht ab → viele Schritte am Wasser – Die Menschen liefen schon vorher dort, nicht erst danach.
+  - ✗ Ufer, Menschen, Wasser als drei Äste – Dann sieht man nicht, was was bewirkt hat.
+  - ✗ Wasser → Trampelpfad → viele Menschen – Vom Abrutschen ist in dieser Kette gar nicht die Rede.
+- Lösung: viele Schritte am Wasser → Ufer rutscht ab
+- Erklärung: Die Reihenfolge der Sätze ist nicht immer die Reihenfolge des Geschehens.
 - Link: [../?via=tutor#sk-pfeil](../?via=tutor#sk-pfeil)
 
 ### Aufgabe sk-referat

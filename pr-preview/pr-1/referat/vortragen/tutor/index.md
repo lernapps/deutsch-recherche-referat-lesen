@@ -60,7 +60,7 @@ Frei sprechen:
 
 - Aufgabe `vt-zeit` (unten)
 
-- Aufgabe `vt-karten` (unten)
+- Aufgabe `vt-fehler` (unten)
 
 - Aufgabe `vt-probe` (unten)
 
@@ -84,24 +84,30 @@ Interaktiv: Die Vortragsuhr braucht JavaScript. Nimm stattdessen eine Uhr und pr
 
 ### Aufgabe vt-zeit
 
-- Aufgabe: Du hast 3 Minuten. Beim Üben brauchst du 5. Was tust du?
+- Aufgabe: Du hast 4 Minuten. Beim Üben: Einleitung 1 Minute, drei Punkte mit je anderthalb Minuten, Schluss 1 Minute. Welche Kürzung reicht und lässt das Referat vollständig?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Ich spreche beim Referat einfach viel schneller. – Dann kann niemand folgen.
-  - ✓ Ich streiche Stoff, bis ich ruhig fertig werde. – Weniger Stoff, gleiches Tempo.
-  - ✗ Ich lasse den Schluss und die Quellen weg. – Der Schluss gehört dazu, und Quellen zeigen, woher es stammt.
-  - ✗ Ich rede weiter, bis man mich wirklich bittet. – Die Zeit ist Teil der Aufgabe.
-- Lösung: Ich streiche Stoff, bis ich ruhig fertig werde.
-- Erklärung: Kürzen ist besser als hetzen.
+  - ✗ Einleitung und Schluss auf je eine halbe Minute kürzen. – Rechne nach. So bleiben noch fünfeinhalb Minuten.
+  - ✗ Den ganzen Schluss streichen und etwas schneller reden. – Ohne Schluss fehlen Zusammenfassung und Quellen.
+  - ✓ Einen Punkt streichen, Einleitung und Schluss halbieren. – Eine halbe, zweimal anderthalb und eine halbe Minute ergeben vier.
+  - ✗ Nur einen der drei Punkte auf eine halbe Minute kürzen. – Damit sparst du eine Minute, du brauchst aber zweieinhalb.
+- Lösung: Einen Punkt streichen, Einleitung und Schluss halbieren.
+- Erklärung: Rechne die Teile zusammen und kürze so, dass Einleitung, Hauptteil und Schluss bleiben.
 - Link: [../?via=tutor#vt-zeit](../?via=tutor#vt-zeit)
 
-### Aufgabe vt-karten
+### Aufgabe vt-fehler
 
-- Aufgabe: Welche Stichwortkarte passt zu welchem Absatz?
-- Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Biber fressen im Winter Rinde und fällen dafür Bäume. – Winter – Rinde – Bäume fällen; Von April bis August soll man nicht nah an die Burgen paddeln. – April–August – Abstand – Burg; Das Flussamt zählt die Biber jedes Jahr im März. – Zählung – März – Flussamt; Biber bauen Dämme, dahinter staut sich das Wasser. – Damm – Wasser staut
-- Erklärung: Eine gute Karte nennt nur die Schlüsselwörter.
-- Link: [../?via=tutor#vt-karten](../?via=tutor#vt-karten)
+- Aufgabe: Auf einer Karte steht in kleiner Schrift: „Die Biber fressen im Winter gern Rinde und deswegen fällen sie ganze Bäume, und das sind wirklich sehr viele.“ Was verbesserst du?
+- Antwortformat: alle richtigen Antworten wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✓ Aus dem Satz werden wenige Stichwörter. – Einen ganzen Satz liest man ab, statt frei zu sprechen.
+  - ✓ Die Schrift wird groß genug für einen Blick. – Kleine Schrift zwingt dich, lange zu suchen.
+  - ✓ „Sehr viele“ wird zu einer Zahl oder fällt weg. – Mit „sehr viele“ kann sich niemand etwas merken.
+  - ✗ Die Rinde wird gestrichen, denn Essen ist unwichtig. – Was die Biber fressen, erklärt gerade, warum sie Bäume fällen.
+  - ✗ Der Satz wird auf drei Karten verteilt und abgelesen. – Ablesen bleibt Ablesen, auch auf drei Karten.
+- Lösung: Aus dem Satz werden wenige Stichwörter.; Die Schrift wird groß genug für einen Blick.; „Sehr viele“ wird zu einer Zahl oder fällt weg.
+- Erklärung: Eine Karte erinnert dich mit einem Blick.
+- Link: [../?via=tutor#vt-fehler](../?via=tutor#vt-fehler)
 
 ### Aufgabe vt-probe
 

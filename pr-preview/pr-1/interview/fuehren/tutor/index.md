@@ -85,15 +85,15 @@ Suggestivfragen wie „Sie finden das doch auch schlimm, oder?“ legen die Antw
 
 ### Aufgabe fu-zahl
 
-- Aufgabe: Du fragst, wie viele Biber es gibt. Frau Dorn sagt: „Ganz schön viele.“ Was fragst du?
+- Aufgabe: Lies das Gespräch: „Wie lange zählen Sie schon?“ – „Seit acht Jahren.“ – „Die Kanus sind doch sicher das größte Problem, oder?“ – „Ja, schon.“ – „Danke, das war’s.“ Was ging schief?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Sind das nicht zu viele? – Das fragt nach einer Meinung, nicht nach der Zahl.
-  - ✗ Sind es wirklich viele? – Ein Ja bringt dir keine Zahl.
-  - ✓ Wie viele sind es ungefähr? – Genau das fehlt noch.
-  - ✗ Seit wann zählen Sie? – Eine gute Frage, aber sie klärt „viele“ nicht.
-- Lösung: Wie viele sind es ungefähr?
-- Erklärung: Frag nach dem, was in der Antwort fehlt.
+  - ✗ Die erste Frage war geschlossen und hätte fehlen müssen. – Eine kurze Frage zum Einstieg ist in Ordnung.
+  - ✓ Die zweite Frage legte die Antwort fest, und niemand fragte nach. – Aus „Ja, schon“ weiß man nicht, was Frau Dorn selbst für das Problem hält.
+  - ✗ Der Dank am Ende kam zu spät, das Gespräch war zu lang. – Das Gespräch war eher zu kurz.
+  - ✗ Nach acht Jahren Zählen hätte man nichts mehr fragen müssen. – Gerade dann weiß sie viel.
+- Lösung: Die zweite Frage legte die Antwort fest, und niemand fragte nach.
+- Erklärung: Suggestivfragen liefern nur ein Echo der eigenen Meinung.
 - Link: [../?via=tutor#fu-zahl](../?via=tutor#fu-zahl)
 
 ### Aufgabe fu-woher
@@ -113,7 +113,7 @@ Suggestivfragen wie „Sie finden das doch auch schlimm, oder?“ legen die Antw
 
 - Aufgabe: Welche Nachfrage passt zu welcher Antwort?
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: „Menschen stören die Biber auf verschiedene Weise.“ – Haben Sie dafür ein Beispiel?; „Im Frühling steigt das Wasser ziemlich.“ – Um wie viel ungefähr?; „Am Ufer passiert viel Interessantes.“ – Was zum Beispiel haben Sie zuletzt gesehen?; „Die Kanus sind ein Problem, sagt man.“ – Wer sagt das, und woher weiß er es?
+- Lösung: „Menschen stören die Biber auf verschiedene Weise.“ – Auf welche Weise stören sie zum Beispiel?; „Im Frühling steigt das Wasser ziemlich.“ – Um wie viel ungefähr?; „Am Ufer passiert viel Interessantes.“ – Was haben Sie zuletzt dort beobachtet?; „Die Kanus sind ein Problem, sagt man.“ – Wer sagt das, und woher weiß er es?
 - Erklärung: Jede Nachfrage holt genau das, was der Antwort fehlt.
 - Link: [../?via=tutor#fu-paare](../?via=tutor#fu-paare)
 

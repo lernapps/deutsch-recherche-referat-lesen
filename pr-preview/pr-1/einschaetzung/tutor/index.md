@@ -107,6 +107,6 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 - A15: Aufgabe aw-quelle der Seite „Das Interview auswerten“
 - A16: Aufgabe sm-sortieren der Seite „Material sammeln und auswählen“
 - A17: Aufgabe gl-ordnen der Seite „Das Referat gliedern“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
-- A18: Aufgabe vt-karten der Seite „Frei vortragen“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
+- A18: Aufgabe vt-fehler der Seite „Frei vortragen“ (immer dieselbe Aufgabe, auch auf der Seite: richtig kann gemerkt sein)
 - A19: Aufgabe oe-sortieren der Seite „Was sehen andere?“
 - A20: Aufgabe be-check der Seite „Deinen Beitrag prüfen“
