@@ -50,14 +50,20 @@ blocks:
           anzahl: 6
           texte:
             karte: Wohin gehört jede Notiz?
-            falsch: "Noch nicht: {n} Notiz(en) falsch. Zum Beispiel „{karte}“ liegt nicht bei „{gewaehlt}“. {hinweis}"
+            falsch: "Noch nicht: {n} Notiz(en) falsch. Zum Beispiel liegt „{karte}“ nicht bei „{gewaehlt}“. {hinweis}"
             unbeantwortet: Lege jede Notiz in ein Fach.
             grenzfall: Knifflige Notizen
         examples:
           accepted:
-            - { seed: 1, answer: { x2: raus, p3: pruefen, r2: rein, p1: pruefen, g1: raus, r3: rein } }
+            - {
+                seed: 1,
+                answer: { "x2": "raus", "p3": "pruefen", "r2": "rein", "p1": "pruefen", "g1": "raus", "r3": "rein" },
+              }
           rejected:
-            - { seed: 1, answer: { x2: pruefen, p3: pruefen, r2: rein, p1: pruefen, g1: raus, r3: rein } }
+            - {
+                seed: 1,
+                answer: { "x2": "pruefen", "p3": "pruefen", "r2": "rein", "p1": "pruefen", "g1": "raus", "r3": "rein" },
+              }
       - type: matching
         id: sm-quellen
         text: Wo suchst du die Antwort am besten?

@@ -13,21 +13,21 @@ blocks:
     blocks:
       - type: single-choice
         id: ia-einstieg
-        text: "Eine Grafik zeigt: 2022 bis 2025 stieg die Zahl der Kanus jedes Jahr. Welcher Satz passt genau dazu?"
+        text: "Eine Grafik zeigt gezählte Frösche: 2022: 20, 2023: 12, 2024: 8, 2025: 16. Jemand fasst zusammen: „Bis 2024 wurden es weniger, 2025 haben sie sich verdoppelt und sind so viele wie noch nie.“ Was ist falsch?"
         options:
-          - text: Ab 2026 werden sicher noch mehr Kanus verliehen.
+          - text: Von 2022 bis 2024 sind es gar nicht weniger geworden.
             correct: false
-            info: Über 2026 sagt die Grafik nichts.
-          - text: Die Zahl der Kanus stieg von 2022 bis 2025.
+            info: 20, 12, 8 sinkt jedes Mal.
+          - text: Verdoppelt haben sie sich 2025 nicht.
+            correct: false
+            info: Von 8 auf 16 ist das Doppelte.
+          - text: So viele wie noch nie sind es nicht, 2022 waren es mehr.
             correct: true
-            info: Dieser Satz bleibt bei dem, was die Säulen zeigen.
-          - text: Weil es wärmer wurde, liehen mehr Menschen Kanus.
+            info: 16 ist weniger als 20.
+          - text: Die Zahl für 2025 steht gar nicht in der Grafik.
             correct: false
-            info: Einen Grund zeigt die Grafik nicht.
-          - text: In Flussdorf gibt es mehr Kanus als in jeder anderen Stadt.
-            correct: false
-            info: Andere Städte kommen in der Grafik nicht vor.
-        explanation: Eine Aussage geht nur so weit wie die Daten.
+            info: Sie steht mit 16 darin.
+        explanation: Prüfe jeden Teil einer Zusammenfassung an den Zahlen.
   - type: section
     id: regel
     title: So fasst du zusammen
@@ -55,7 +55,7 @@ blocks:
           accepted:
             - { seed: 1, answer: "richtig" }
           rejected:
-            - { seed: 1, answer: "grund" }
+            - { seed: 1, answer: "max" }
       - type: single-choice
         id: ia-quelle
         text: "Unter einer Grafik über Fische steht nur: „Quelle: Internet“. Was tust du?"

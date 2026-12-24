@@ -50,21 +50,21 @@ blocks:
     blocks:
       - type: single-choice
         id: fu-zahl
-        text: "Du fragst, wie viele Biber es gibt. Frau Dorn sagt: „Ganz schön viele.“ Was fragst du?"
+        text: "Lies das Gespräch: „Wie lange zählen Sie schon?“ – „Seit acht Jahren.“ – „Die Kanus sind doch sicher das größte Problem, oder?“ – „Ja, schon.“ – „Danke, das war’s.“ Was ging schief?"
         options:
-          - text: "Sind das nicht zu viele?"
+          - text: Die erste Frage war geschlossen und hätte fehlen müssen.
             correct: false
-            info: Das fragt nach einer Meinung, nicht nach der Zahl.
-          - text: "Sind es wirklich viele?"
-            correct: false
-            info: Ein Ja bringt dir keine Zahl.
-          - text: "Wie viele sind es ungefähr?"
+            info: Eine kurze Frage zum Einstieg ist in Ordnung.
+          - text: Die zweite Frage legte die Antwort fest, und niemand fragte nach.
             correct: true
-            info: Genau das fehlt noch.
-          - text: "Seit wann zählen Sie?"
+            info: Aus „Ja, schon“ weiß man nicht, was Frau Dorn selbst für das Problem hält.
+          - text: Der Dank am Ende kam zu spät, das Gespräch war zu lang.
             correct: false
-            info: Eine gute Frage, aber sie klärt „viele“ nicht.
-        explanation: Frag nach dem, was in der Antwort fehlt.
+            info: Das Gespräch war eher zu kurz.
+          - text: Nach acht Jahren Zählen hätte man nichts mehr fragen müssen.
+            correct: false
+            info: Gerade dann weiß sie viel.
+        explanation: Suggestivfragen liefern nur ein Echo der eigenen Meinung.
       - type: single-choice
         id: fu-woher
         text: "Herr Brink sagt: „Die Biber fressen alle Fische.“ Du willst das für dein Referat prüfen. Was fragst du?"
@@ -87,11 +87,11 @@ blocks:
         text: Welche Nachfrage passt zu welcher Antwort?
         pairs:
           - left: "„Menschen stören die Biber auf verschiedene Weise.“"
-            right: "Haben Sie dafür ein Beispiel?"
+            right: "Auf welche Weise stören sie zum Beispiel?"
           - left: "„Im Frühling steigt das Wasser ziemlich.“"
             right: "Um wie viel ungefähr?"
           - left: "„Am Ufer passiert viel Interessantes.“"
-            right: "Was zum Beispiel haben Sie zuletzt gesehen?"
+            right: "Was haben Sie zuletzt dort beobachtet?"
           - left: "„Die Kanus sind ein Problem, sagt man.“"
             right: "Wer sagt das, und woher weiß er es?"
         explanation: Jede Nachfrage holt genau das, was der Antwort fehlt.

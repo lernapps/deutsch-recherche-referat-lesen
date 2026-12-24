@@ -62,7 +62,7 @@ blocks:
     blocks:
       - type: text
         text: |
-          Zuerst nur **Wer?** und **Wann?**. Wähle deine Antwort, tippe auf **Stelle zeigen** und dann auf die Stelle
+          Zuerst nur die Fragen „**Wer?**“ und „**Wann?**“. Wähle deine Antwort, tippe auf **Stelle zeigen** und dann auf die Stelle
           in der Website. Die Unterseiten öffnest du oben in der Website.
       - type: vue-component
         id: website-wer-wann
@@ -165,17 +165,14 @@ blocks:
     blocks:
       - type: open-task
         id: pruefen-begruenden
-        task: "Du findest die Website „Mein Biber ist der fleißigste!“. Unter „Über uns“ steht nur „Wir sind ein Team aus Flussdorf“, ein Datum gibt es nicht, und bei den Zahlen steht keine Quelle. Darf die Website ins Referat? Schreib zwei bis drei Sätze: Wie urteilst du, warum, und was tust du als Nächstes?"
+        task: "Die Website „Biberfreund“: Ines Dorn vom Flussamt nennt die Zählung vom März als Quelle, die Seite ist neu und verkauft Biber-Pantoffeln. Darf die Zahl der Biber ins Referat? Schreib zwei bis drei Sätze: dein Urteil, warum, und was du noch tust."
         points:
           - {
-              text: "Urteil „nicht verlässlich“ mit Grund: niemand bekannt und kein Beleg.",
+              text: "Urteil „mit Vorsicht“: Fachbezug, Datum und Quelle sind gut, aber die Seite verkauft.",
               source: /websites/pruefen/#regel,
             }
-          - {
-              text: "Du sagst, was du als Nächstes tust, zum Beispiel eine bessere Quelle suchen.",
-              source: /websites/pruefen/#regel,
-            }
+          - { text: "Du sagst, was du tust, zum Beispiel beim Flussamt nachsehen.", source: /websites/pruefen/#regel }
           - { text: "Ganze Sätze mit „weil“ oder „denn“.", kind: form }
         solution: |
-          Nein, denn die Website ist nicht verlässlich: Niemand nennt seinen Namen, und es gibt keinen Beleg. Ich suche
-          die Zahl der Biber deshalb bei einer Stelle, die sie selbst zählt, zum Beispiel beim Flussamt.
+          Die Website ist mit Vorsicht zu nutzen, weil sie zwar eine Fachfrau und eine Zählung nennt, aber Pantoffeln
+          verkaufen will. Ich prüfe die Zahl beim Flussamt nach und nenne dann das Flussamt als Quelle.

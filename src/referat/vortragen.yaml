@@ -45,34 +45,41 @@ blocks:
     blocks:
       - type: single-choice
         id: vt-zeit
-        text: "Du hast 3 Minuten. Beim Üben brauchst du 5. Was tust du?"
+        text: "Du hast 4 Minuten. Beim Üben: Einleitung 1 Minute, drei Punkte mit je anderthalb Minuten, Schluss 1 Minute. Welche Kürzung reicht und lässt das Referat vollständig?"
         options:
-          - text: Ich spreche beim Referat einfach viel schneller.
+          - text: Einleitung und Schluss auf je eine halbe Minute kürzen.
             correct: false
-            info: Dann kann niemand folgen.
-          - text: Ich streiche Stoff, bis ich ruhig fertig werde.
+            info: Rechne nach. So bleiben noch fünfeinhalb Minuten.
+          - text: Den ganzen Schluss streichen und etwas schneller reden.
+            correct: false
+            info: Ohne Schluss fehlen Zusammenfassung und Quellen.
+          - text: Einen Punkt streichen, Einleitung und Schluss halbieren.
             correct: true
-            info: Weniger Stoff, gleiches Tempo.
-          - text: Ich lasse den Schluss und die Quellen weg.
+            info: Eine halbe, zweimal anderthalb und eine halbe Minute ergeben vier.
+          - text: Nur einen der drei Punkte auf eine halbe Minute kürzen.
             correct: false
-            info: Der Schluss gehört dazu, und Quellen zeigen, woher es stammt.
-          - text: Ich rede weiter, bis man mich wirklich bittet.
+            info: Damit sparst du eine Minute, du brauchst aber zweieinhalb.
+        explanation: Rechne die Teile zusammen und kürze so, dass Einleitung, Hauptteil und Schluss bleiben.
+      - type: multiple-choice
+        id: vt-fehler
+        text: "Auf einer Karte steht in kleiner Schrift: „Die Biber fressen im Winter gern Rinde und deswegen fällen sie ganze Bäume, und das sind wirklich sehr viele.“ Was verbesserst du?"
+        options:
+          - text: Aus dem Satz werden wenige Stichwörter.
+            correct: true
+            info: Einen ganzen Satz liest man ab, statt frei zu sprechen.
+          - text: Die Schrift wird groß genug für einen Blick.
+            correct: true
+            info: Kleine Schrift zwingt dich, lange zu suchen.
+          - text: "„Sehr viele“ wird zu einer Zahl oder fällt weg."
+            correct: true
+            info: Mit „sehr viele“ kann sich niemand etwas merken.
+          - text: Die Rinde wird gestrichen, denn Essen ist unwichtig.
             correct: false
-            info: Die Zeit ist Teil der Aufgabe.
-        explanation: Kürzen ist besser als hetzen.
-      - type: matching
-        id: vt-karten
-        text: Welche Stichwortkarte passt zu welchem Absatz?
-        pairs:
-          - left: "Biber fressen im Winter Rinde und fällen dafür Bäume."
-            right: "Winter – Rinde – Bäume fällen"
-          - left: "Von April bis August soll man nicht nah an die Burgen paddeln."
-            right: "April–August – Abstand – Burg"
-          - left: "Das Flussamt zählt die Biber jedes Jahr im März."
-            right: "Zählung – März – Flussamt"
-          - left: "Biber bauen Dämme, dahinter staut sich das Wasser."
-            right: "Damm – Wasser staut"
-        explanation: Eine gute Karte nennt nur die Schlüsselwörter.
+            info: Was die Biber fressen, erklärt gerade, warum sie Bäume fällen.
+          - text: Der Satz wird auf drei Karten verteilt und abgelesen.
+            correct: false
+            info: Ablesen bleibt Ablesen, auch auf drei Karten.
+        explanation: Eine Karte erinnert dich mit einem Blick.
       - type: open-task
         id: vt-probe
         task: "Schreib Stichwortkarten zu diesem Absatz und halte dann ein kurzes Referat laut: „Die Flusse ist 48 Kilometer lang. An der alten Brücke ist sie im Schnitt 120 Zentimeter tief. Im Frühling steigt der Wasserstand. Biber leben am Ufer und stehen unter Schutz.“"

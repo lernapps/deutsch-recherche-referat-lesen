@@ -15,6 +15,10 @@
   bilder:
     - { id: ente, wen: ich, text: "Eine Ente auf dem Wasser. Menschen sind nicht zu sehen." }
     - { id: selbst, wen: ich, text: "{figur} allein beim Winken am Ufer." }
-    - { id: gefragt, wen: gefragt, text: "{figur} und {freund} am Ufer. {freund} wurde gefragt und hat zugestimmt." }
+    - {
+        id: gefragt,
+        wen: gefragt,
+        text: "{figur} und {freund} am Ufer. {freund} und die Eltern haben Ja zur Freundesliste gesagt.",
+      }
     - { id: ungefragt, wen: ungefragt, text: "{figur} und {freund} am Ufer. {freund} weiß nichts davon." }
     - { id: klasse, wen: ungefragt, text: "Die halbe Klasse am Steg. Nicht alle wurden gefragt." }

@@ -5,7 +5,7 @@ competencies: [privatsphaere-im-netz]
 scope: |
   Vier Fragen an den eigenen Beitrag: Wer sieht ihn? Wie lange bleibt er? Wozu teile ich ihn? Wen zeigt oder nennt er
   außer mir? Urteil: „nicht teilen“, wenn Privates für alle sichtbar ist. „ändern“, wenn andere nicht gefragt wurden,
-  wenn Privates für die Freundesliste sichtbar ist oder ein Bild mit anderen an alle geht. Sonst „so teilen“.
+  wenn Privates für die Freundesliste sichtbar ist oder ein Bild mit anderen oder mit dem eigenen Gesicht an alle geht. Sonst „so teilen“.
 blocks:
   - type: section
     id: einstieg
@@ -45,7 +45,10 @@ blocks:
         header: [Urteil, Wann?]
         rows:
           - ["nicht teilen", "Privates, und alle sehen es"]
-          - ["ändern", "jemand ungefragt; Privates für die Freundesliste; Bild mit anderen für alle"]
+          - [
+              "ändern",
+              "jemand ungefragt; Privates für die Freundesliste; für alle: Bild mit anderen oder mit deinem Gesicht",
+            ]
           - ["so teilen", "nichts davon"]
   - type: section
     id: uebung
@@ -59,9 +62,15 @@ blocks:
           texte: { data: beitraege-texte }
         examples:
           accepted:
-            - { seed: 1, answer: { wer: freunde, dauer: kurz, wozu: unterhalten, wen: ich, urteil: so } }
+            - {
+                seed: 1,
+                answer: { "wer": "freunde", "dauer": "kurz", "wozu": "unterhalten", "wen": "ich", "urteil": "so" },
+              }
           rejected:
-            - { seed: 1, answer: { wer: freunde, dauer: kurz, wozu: unterhalten, wen: ich, urteil: aendern } }
+            - {
+                seed: 1,
+                answer: { "wer": "freunde", "dauer": "kurz", "wozu": "unterhalten", "wen": "ich", "urteil": "aendern" },
+              }
       - type: single-choice
         id: be-foto
         text: "Du hast ein schönes Foto von Pia am Steg. Pia weiß nichts davon. Was tust du zuerst?"
@@ -69,7 +78,7 @@ blocks:
           - text: Ich poste es an die Freundesliste, das ist ein kleiner Kreis.
             correct: false
             info: Auch im kleinen Kreis braucht es ihre Zustimmung.
-          - text: Ich frage Pia, ob ich es teilen darf, und wo.
+          - text: Ich frage Pia und ihre Eltern, ob und wo ich es teilen darf.
             correct: true
             info: Erst fragen, dann posten.
           - text: Ich poste es und schreibe, sie soll sich melden.
@@ -83,9 +92,12 @@ blocks:
         id: be-fall
         task: "Im Klassenchat soll ein Foto vom Uferputz geteilt werden. Darauf sind Pia, Ali und Nele. Schreib drei Sätze: Was tust du vorher, was, wenn jemand Nein sagt, und was schreibst du darunter?"
         points:
-          - { text: "Alle, die zu erkennen sind, werden vorher gefragt.", source: /privatsphaere/oeffentlich/#regel }
+          - {
+              text: "Alle, die zu erkennen sind, und ihre Eltern werden vorher gefragt.",
+              source: /privatsphaere/oeffentlich/#regel,
+            }
           - { text: "Bei Nein: Bild nicht teilen oder die Person weglassen.", source: /privatsphaere/beitraege/#regel }
           - { text: "Unter dem Bild steht nichts Privates.", source: /privatsphaere/oeffentlich/#regel }
         solution: |
-          Ich frage zuerst Pia, Ali und Nele, ob ich das Foto teilen darf. Sagt jemand Nein, schicke ich ein Bild ohne
+          Ich frage zuerst Pia, Ali und Nele und ihre Eltern, ob ich das Foto im Klassenchat teilen darf. Sagt jemand Nein, schicke ich ein Bild ohne
           diese Person oder gar keins. Darunter schreibe ich nur, dass wir das Ufer sauber gemacht haben.

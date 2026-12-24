@@ -44,39 +44,39 @@ blocks:
     blocks:
       - type: ordering
         id: sk-ursache
-        text: "„Weil es viel geregnet hat, schwillt die Flusse an. Dadurch überflutet sie den Uferweg. Deshalb sperrt die Stadt den Weg.“ Ordne von der ersten Ursache zur letzten Folge."
+        text: "„Der Uferweg ist seit Montag gesperrt. Am Sonntag stand das Wasser knöchelhoch auf ihm. Am Samstag hatte es den ganzen Tag gegossen, und Herr Weide trug seine grüne Jacke. In der Nacht stieg die Flusse um einen halben Meter.“ Baue die Kette von der ersten Ursache zur letzten Folge. Eine Angabe im Text ist keine Ursache."
         items:
-          - Es regnet stark.
-          - Die Flusse steigt.
-          - Der Uferweg wird überflutet.
-          - Die Stadt sperrt den Weg.
-        explanation: Jeder Pfeil bedeutet „führt zu“.
+          - Es regnet den ganzen Tag.
+          - Die Flusse steigt um einen halben Meter.
+          - Wasser steht auf dem Uferweg.
+          - Der Weg wird gesperrt.
+        explanation: Die Reihenfolge im Text ist nicht die Reihenfolge des Geschehens. Die grüne Jacke bewirkt nichts.
       - type: ordering
         id: sk-abfolge
-        text: "„Vor dem Paddeln meldet man sich am Steg an. Danach zieht man die Weste an. Erst dann steigt man ins Boot, und zum Schluss bringt man es zurück.“ Ordne die Schritte."
+        text: "„Die Weste bekommst du erst, wenn du dich am Steg angemeldet hast. Ins Boot darf nur, wer eine Weste trägt. Bezahlt wird, sobald das Boot wieder am Steg liegt.“ Skizziere die Schritte in der richtigen Folge."
         items:
           - Am Steg anmelden.
           - Weste anziehen.
           - Ins Boot steigen.
-          - Das Boot zurückbringen.
-        explanation: "„Vor“, „danach“, „dann“ und „zum Schluss“ geben die Reihenfolge an."
+          - Bezahlen.
+        explanation: Die Bedingungen im Text geben die Folge vor, auch ohne „zuerst“ und „dann“.
       - type: single-choice
         id: sk-pfeil
-        text: "„Die Biber bauen einen Damm. Dadurch staut sich das Wasser.“ Wie zeichnest du das?"
+        text: "„Das Ufer ist abgerutscht. Wochenlang waren viele Menschen auf dem Trampelpfad direkt am Wasser gelaufen.“ Wie zeichnest du den Zusammenhang?"
         options:
-          - text: "Damm → Wasser staut sich"
+          - text: "viele Schritte am Wasser → Ufer rutscht ab"
             correct: true
-            info: Der Pfeil zeigt von der Ursache zur Folge.
-          - text: "Wasser staut sich → Damm"
+            info: Was wochenlang vorher geschah, ist hier die Ursache.
+          - text: "Ufer rutscht ab → viele Schritte am Wasser"
             correct: false
-            info: Dann wäre das Stauen die Ursache des Damms.
-          - text: "Damm und Wasser ohne Pfeil"
+            info: Die Menschen liefen schon vorher dort, nicht erst danach.
+          - text: "Ufer, Menschen, Wasser als drei Äste"
             correct: false
-            info: Dann fehlt, was was bewirkt.
-          - text: "Biber → Wasser → Damm"
+            info: Dann sieht man nicht, was was bewirkt hat.
+          - text: "Wasser → Trampelpfad → viele Menschen"
             correct: false
-            info: Die Reihenfolge stimmt nicht mit dem Text überein.
-        explanation: Pfeile zeigen die Richtung von Ursache zu Folge.
+            info: Vom Abrutschen ist in dieser Kette gar nicht die Rede.
+        explanation: Die Reihenfolge der Sätze ist nicht immer die Reihenfolge des Geschehens.
       - type: open-task
         id: sk-referat
         task: "Zeichne auf Papier eine Skizze zu diesem Text und wähle die Form selbst: „Der Kieselschwan frisst Schnecken. Er legt Eier auf Kiesbänke. Die Eier sind grün getupft. Sein Hals ist kurz, seine Federn sind braun.“ Nutze die Skizze dann als Gliederung für dein Referat."

@@ -84,14 +84,20 @@ blocks:
           anzahl: 6
           texte:
             karte: Wohin gehört jede Karte?
-            falsch: "Noch nicht: {n} Karte(n) falsch. Zum Beispiel „{karte}“ liegt nicht bei „{gewaehlt}“. {hinweis}"
+            falsch: "Noch nicht: {n} Karte(n) falsch. Zum Beispiel liegt „{karte}“ nicht bei „{gewaehlt}“. {hinweis}"
             unbeantwortet: Lege jede Karte in ein Fach.
             grenzfall: Knifflige Karten
         examples:
           accepted:
-            - { seed: 1, answer: { n3: nurB, a3: nurA, b2: beide, a1: nurA, b3: beide, n2: nurB } }
+            - {
+                seed: 1,
+                answer: { "n3": "nurB", "a3": "nurA", "b2": "beide", "a1": "nurA", "b3": "beide", "n2": "nurB" },
+              }
           rejected:
-            - { seed: 1, answer: { n3: nurA, a3: nurA, b2: beide, a1: nurA, b3: beide, n2: nurB } }
+            - {
+                seed: 1,
+                answer: { "n3": "nurA", "a3": "nurA", "b2": "beide", "a1": "nurA", "b3": "beide", "n2": "nurB" },
+              }
       - type: single-choice
         id: vg-zweck
         text: "Die Regel zu den Biberburgen steht in A, aber nicht in B. Was erklärt das am besten?"

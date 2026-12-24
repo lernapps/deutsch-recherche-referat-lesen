@@ -66,21 +66,21 @@ blocks:
             - { seed: 1, answer: { wer: { wert: ohne, stelle: autor }, belege: { wert: erfahrung, stelle: beleg } } }
       - type: single-choice
         id: aw-wahl
-        text: "Dein Referat heißt „Biber in Flussdorf“. Welche Notiz gehört am ehesten hinein?"
+        text: "Dein Referat soll sagen, wie viele Biber heute in Flussdorf leben. Welche Notiz eignet sich am besten?"
         options:
-          - text: "Frau Dorn fährt mit dem Rad zur Arbeit."
+          - text: "Herr Brink: „Ich habe gehört, es sollen fünfzig sein.“"
             correct: false
-            info: Das hat nichts mit den Bibern zu tun.
-          - text: "Sie zählt die Biber jeden März; zuletzt waren es zwölf."
+            info: Er hat es nur gehört.
+          - text: "Frau Dorn: „Bei der Zählung im März waren es zwölf.“"
             correct: true
-            info: Passt zum Thema, und sie hat es selbst erhoben.
-          - text: "Ihr Büro im Amt hat ein großes Fenster zum Fluss."
+            info: Selbst erhoben, mit Zeitpunkt.
+          - text: "Frau Dorn: „Ich finde, es dürften ruhig mehr sein.“"
             correct: false
-            info: Schön, aber ohne Bedeutung für dein Thema.
-          - text: "Sie mag Enten eigentlich lieber als Biber."
+            info: Das ist eine Meinung, keine Zahl.
+          - text: "Herr Weide: „Vor neun Jahren war es nur eine Familie.“"
             correct: false
-            info: Ihr Geschmack ist für das Referat unwichtig.
-        explanation: Ins Referat kommt, was zum Thema passt und belegt ist.
+            info: Das sagt nichts über heute.
+        explanation: Frag bei jeder Notiz, woher die Person es weiß und von wann es ist.
       - type: open-task
         id: aw-zitat
         task: "Aus dem Gespräch: „Biber sind fleißig, aber scheu. Ich habe sie oft erst in der Dämmerung gesehen“, sagte Herr Weide. Schreib zwei Sätze für dein Referat: einen mit wörtlichem Zitat und einen sinngemäß."
@@ -95,4 +95,4 @@ blocks:
             }
           - { text: "Beide Sätze nennen Herrn Weide.", kind: form }
         solution: |
-          Herr Weide sagt: „Biber sind fleißig, aber scheu.“ Nach seiner Erfahrung sieht man sie oft erst in der Dämmerung.
+          Herr Weide sagt: „Biber sind fleißig, aber scheu.“ Er berichtet, er habe sie oft erst in der Dämmerung gesehen.

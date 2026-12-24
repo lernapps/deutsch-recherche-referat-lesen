@@ -19,7 +19,7 @@ blocks:
         options:
           - text: Wolkenhase, denn er ist das Thema in der Mitte.
             correct: false
-            info: Das Thema steht ganz oben, aber zwischen ihm und Löwenzahn liegt noch eine Stufe.
+            info: Das Thema steht in der Mitte, aber zwischen ihm und Löwenzahn liegt noch eine Stufe.
           - text: Nahrung, denn Löwenzahn ist etwas, das er frisst.
             correct: true
             info: So steht das Beispiel eine Stufe tiefer als sein Begriff.
@@ -107,7 +107,7 @@ blocks:
         explanation: Jeder Ast beantwortet eine Frage.
       - type: single-choice
         id: mm-ast
-        text: "An einen Ast hängst du „Hecht“, „Fuchs“ und „Reiher“. Welchen Namen gibst du ihm?"
+        text: "In deiner Mindmap zum Flussmops hängen „Hecht“, „Fuchs“ und „Reiher“ an einem Ast. Wie heißt er?"
         options:
           - text: Nahrung
             correct: false

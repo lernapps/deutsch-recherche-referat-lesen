@@ -52,7 +52,7 @@ Website, Infografik, Mindmap als Komponenten (nur Farbvariablen der Laufzeit, ni
 
 ## Sources
 
-Lernlandkarte, Bauauftrag #1499, Regeln #488, K-11 und K-16 (lernapps/app-templates, Branch `konzepte/deutsch`). Texte selbst geschrieben, CC BY 4.0. Recht am eigenen Bild: § 22 KunstUrhG (https://www.gesetze-im-internet.de/kunsturhg/__22.html, gelesen 24.12.2026) und Merkblatt der BLM „Recht am eigenen Bild“ (https://www.blm.de/files/pdf2/blm_recht-am-eigenen-bild.pdf: ohne Einwilligung nicht veröffentlichen, auch im Gruppenchat). Personenbezogene Daten: DSGVO Art. 4 Nr. 1, VO (EU) 2016/679 (https://eur-lex.europa.eu/eli/reg/2016/679/oj; beim letzten Abruf nicht erreichbar, Wortlaut noch nachprüfen). Im Kindertext nur das Prinzip („Frag erst, dann poste“), ohne Paragrafen und ohne Altersgrenzen. Sachtatsachen an genannter Quelle geprüft, sonst erfunden gekennzeichnet.
+Lernlandkarte, Bauauftrag #1499, Regeln #488, K-11 und K-16 (lernapps/app-templates, Branch `konzepte/deutsch`). Texte selbst geschrieben, CC BY 4.0. Recht am eigenen Bild: § 22 KunstUrhG (https://www.gesetze-im-internet.de/kunsturhg/__22.html, gelesen 24.12.2026) und Merkblatt der BLM „Recht am eigenen Bild“ (https://www.blm.de/files/pdf2/blm_recht-am-eigenen-bild.pdf: ohne Einwilligung nicht veröffentlichen, auch im Gruppenchat). Personenbezogene Daten: DSGVO Art. 4 Nr. 1, VO (EU) 2016/679 (https://eur-lex.europa.eu/eli/reg/2016/679/oj; beim letzten Abruf nicht erreichbar, Wortlaut noch nachprüfen). Im Kindertext nur das Prinzip („Frag erst, dann poste“), ohne Paragrafen. Eine Altersangabe aus dem BLM-Merkblatt: unter 16 werden auch die Eltern gefragt. Sachtatsachen an genannter Quelle geprüft, sonst erfunden gekennzeichnet.
 
 ## Adding a chapter or round
 

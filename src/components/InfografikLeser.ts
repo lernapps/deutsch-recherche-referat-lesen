@@ -10,6 +10,8 @@ export interface Thema {
   titel: string;
   /** Mehrzahl, z. B. „Gummienten“. */
   dinge: string;
+  /** Wie `dinge` nach „der“, z. B. „ausgeliehenen Kanus“. */
+  derDinge: string;
   /** Satz im Text mit {jahr}. */
   halbSatz: string;
   /** Frage dazu mit {jahr}. */
@@ -47,6 +49,7 @@ export interface Texte {
   rTrend: string;
   rPrognose: string;
   rGrund: string;
+  rMax: string;
   hierher: string;
   unbeantwortet: string;
   eingabe: string;
@@ -149,7 +152,7 @@ export function generate(seed: number, props: Props): Task {
     richtig = String(Math.abs(wert(werte, j1) - wert(werte, j2)));
   } else {
     frage = t.frageAussage;
-    const satz = (tr: Trend) => fuellen(t[tr], { dinge: thema.dinge });
+    const satz = (tr: Trend) => fuellen(t[tr], { derDinge: thema.derDinge });
     const meisteSatz = fuellen(t.dazuMeiste, { jahr: meiste });
     const anders: Record<Trend, Trend> = {
       steigt: "erstSteigt",
@@ -158,15 +161,18 @@ export function generate(seed: number, props: Props): Task {
       erstFaellt: "faellt",
     };
     richtig = "richtig";
-    optionen = mischen(
+    // Drei von vier Fehlerarten, damit man die richtige Aussage nicht am Muster erkennt.
+    const falschesJahr = JAHRE.filter((j) => j !== meiste)[Math.floor(next() * 3)] as number;
+    const falsche = mischen(
       [
-        { key: "richtig", text: `${satz(trend)} ${meisteSatz}` },
         { key: "trend", text: `${satz(anders[trend])} ${meisteSatz}` },
+        { key: "max", text: `${satz(trend)} ${fuellen(t.dazuMeiste, { jahr: falschesJahr })}` },
         { key: "prognose", text: `${satz(trend)} ${t.dazuPrognose}` },
         { key: "grund", text: `${satz(trend)} ${t.dazuGrund}` },
       ],
       next,
-    );
+    ).slice(0, 3);
+    optionen = mischen([{ key: "richtig", text: `${satz(trend)} ${meisteSatz}` }, ...falsche], next);
   }
   return { thema, werte, trend, kind, textJahr, piktoJahr, jahre: [j1, j2], frage, optionen, richtig };
 }
@@ -204,6 +210,7 @@ export function reason(task: Task, answer: Answer | undefined, props: Props, _la
   if (task.kind === "unterschied") return fuellen(t.rUnterschied, { a, b });
   if (answer === "prognose") return t.rPrognose;
   if (answer === "grund") return t.rGrund;
+  if (answer === "max") return t.rMax;
   return t.rTrend;
 }
 

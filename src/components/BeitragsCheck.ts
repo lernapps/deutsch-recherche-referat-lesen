@@ -3,7 +3,8 @@
 // (E24, lernapps/apps#1499).
 //
 // Urteil: „nicht teilen“, wenn Privates für alle sichtbar ist. „ändern“, wenn Andere nicht gefragt wurden, wenn
-// Privates für die Freundesliste sichtbar ist oder ein Bild mit Anderen an alle geht. Sonst „so teilen“.
+// Privates für die Freundesliste sichtbar ist, ein Bild mit Anderen an alle geht oder das eigene Gesicht an alle. Sonst „so
+// teilen“.
 import { fuellen, zufall } from "./Zufall.ts";
 
 export interface Anlass {
@@ -65,9 +66,9 @@ export interface Task {
 }
 export type Answer = Partial<Record<Frage | "urteil", string>>;
 
-export function urteilVon(privat: boolean, wer: string, wen: string): Urteil {
+export function urteilVon(privat: boolean, wer: string, wen: string, gesicht = false): Urteil {
   if (privat && wer === "alle") return "nicht";
-  if (wen === "ungefragt" || privat || (wen === "gefragt" && wer === "alle")) return "aendern";
+  if (wen === "ungefragt" || privat || ((wen === "gefragt" || gesicht) && wer === "alle")) return "aendern";
   return "so";
 }
 
@@ -82,7 +83,10 @@ export function generate(seed: number, props: Props): Task {
   for (const privat of [null, null, null, null, ...d.privat])
     for (const wer of WERTE["wer"] as string[])
       for (const bild of d.bilder)
-        if (urteilVon(privat !== null, wer, bild.wen) === ziel) alle.push({ privat, wer, bild });
+        // „ganz allein am Bootssteg“ passt nicht zu einem Bild mit Anderen.
+        if (privat?.id === "ort" && bild.wen !== "ich") continue;
+        else if (urteilVon(privat !== null, wer, bild.wen, bild.id === "selbst") === ziel)
+          alle.push({ privat, wer, bild });
   const wahl = eins(alle);
   const figur = eins(d.figuren);
   const freund = eins(d.freunde);

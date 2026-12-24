@@ -41,7 +41,7 @@ blocks:
               "Antwort {n}: Du bist auf der Seite „{seite}“. „{angabe}“ beantwortet die Frage nicht. Unter welchem
               Menüpunkt würdest du die gesuchte Angabe erwarten? {hinweis} Kürzester Weg: {kurz}."
             falscheAngabe:
-              "Antwort {n}: Die Seite „{seite}“ ist gut gewählt, aber „{angabe}“ ist nicht gefragt. Vergleiche ihn
+              "Antwort {n}: Die Seite „{seite}“ ist gut gewählt, aber „{angabe}“ ist nicht gefragt. Vergleiche den Satz
               mit der Frage. {hinweis} Kürzester Weg: {kurz}."
             unbeantwortet: Tippe zuerst zu jeder Frage einen Satz an.
         examples:

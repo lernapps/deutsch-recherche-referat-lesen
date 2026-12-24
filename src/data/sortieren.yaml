@@ -96,9 +96,10 @@
     - {
         id: g1,
         fach: offen,
+        auch: zu,
         text: "Können Sie mir erzählen, wie Sie den ersten Biber gesehen haben?",
         hinweis: "Was will die Frage: ein Ja oder eine Erzählung?",
-        grenzfall: "Dem Wortlaut nach ginge auch ein Ja. Gemeint ist eine Erzählung, und so antworten Menschen. Darum zählt sie als offen.",
+        grenzfall: "Dem Wortlaut nach ginge auch ein Ja. Gemeint ist eine Erzählung. Darum gelten hier beide Fächer; im Gespräch fragst du besser gleich mit „Wie“.",
       }
 - id: material
   auftrag: "Dein Referat heißt „Biber in Flussdorf“. Du hast Notizen gesammelt. Was nimmst du hinein?"
@@ -186,4 +187,12 @@
         text: "Ein Klassenfoto im Klassenchat.",
         hinweis: "Sind andere zu erkennen, auch in einem kleinen Kreis?",
         grenzfall: "Auch ein kleiner Kreis braucht die Zustimmung aller, die zu erkennen sind.",
+      }
+    - {
+        id: g3,
+        fach: nie,
+        auch: erlaubnis,
+        text: "Unter dem Teamfoto: „Wir trainieren immer dienstags um 17 Uhr am Steg.“",
+        hinweis: "Was verraten Bild und Satz zusammen?",
+        grenzfall: "Der Satz verrät Ort und Zeit, das Foto zeigt andere. Ohne den Satz und mit Erlaubnis aller ginge das Bild.",
       }

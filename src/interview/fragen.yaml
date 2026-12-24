@@ -64,23 +64,37 @@ blocks:
           anzahl: 6
           texte:
             karte: Wohin gehört jede Frage?
-            falsch: "Noch nicht: {n} Karte(n) falsch. Zum Beispiel „{karte}“ liegt nicht bei „{gewaehlt}“. {hinweis}"
+            falsch: "Noch nicht: {n} Karte(n) falsch. Zum Beispiel liegt „{karte}“ nicht bei „{gewaehlt}“. {hinweis}"
             unbeantwortet: Lege jede Frage in ein Fach.
             grenzfall: Knifflige Fragen
         examples:
           accepted:
-            - { seed: 1, answer: { o2: offen, o3: offen, z4: zu, g1: offen, z2: zu, o4: offen } }
+            - {
+                seed: 1,
+                answer: { "o2": "offen", "o3": "offen", "z4": "zu", "g1": "offen", "z2": "zu", "o4": "offen" },
+              }
           rejected:
-            - { seed: 1, answer: { o2: zu, o3: offen, z4: zu, g1: offen, z2: zu, o4: offen } }
-      - type: ordering
+            - { seed: 1, answer: { "o2": "zu", "o3": "offen", "z4": "zu", "g1": "offen", "z2": "zu", "o4": "offen" } }
+      - type: multiple-choice
         id: fg-ordnen
-        text: "Dein Ziel: erfahren, wie die Biber in Flussdorf leben. Ordne die Fragen für das Gespräch."
-        items:
-          - Seit wann arbeiten Sie beim Flussamt?
-          - Was beobachten Sie am Fluss alles?
-          - Wie leben die Biber in Flussdorf genau?
-          - Was möchten Sie uns zum Schluss noch mitgeben?
-        explanation: Erst leicht ins Gespräch, dann vom Allgemeinen zum Besonderen, zum Schluss offen.
+        text: "Dein Ziel: erfahren, wie die Biber in Flussdorf leben. Welche Fragen bringen dich diesem Ziel näher, ohne eine Antwort vorzugeben?"
+        options:
+          - text: Was beobachten Sie an einer Biberburg?
+            correct: true
+            info: Offen und nah am Ziel.
+          - text: Wie verändert sich das Leben der Biber im Winter?
+            correct: true
+            info: Offen, und es geht um ihr Leben.
+          - text: Sie finden doch auch, dass Biber zu viel kaputt machen, oder?
+            correct: false
+            info: Die Frage legt die Antwort fest.
+          - text: Welches Auto fahren Sie zur Arbeit?
+            correct: false
+            info: Das hat mit den Bibern nichts zu tun.
+          - text: Woran merken Sie, dass ein Revier bewohnt ist?
+            correct: true
+            info: Holt eine Beobachtung, die du weitergeben kannst.
+        explanation: Gute Fragen führen zum Ziel und lassen die Antwort offen.
       - type: single-choice
         id: fg-umbauen
         text: "„Ist die Flusse gefährlich?“ Wie wird daraus eine offene Frage?"
@@ -88,7 +102,7 @@ blocks:
           - text: "Ist die Flusse sehr gefährlich?"
             correct: false
             info: Auch das lässt sich mit Ja oder Nein beantworten.
-          - text: "Wann wird die Flusse gefährlich für Menschen?"
+          - text: "Wodurch wird die Flusse für Menschen gefährlich?"
             correct: true
             info: Jetzt muss die Person erklären.
           - text: "Stimmt es, dass die Flusse gefährlich ist?"

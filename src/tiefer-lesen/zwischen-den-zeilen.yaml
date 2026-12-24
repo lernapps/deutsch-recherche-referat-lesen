@@ -69,12 +69,12 @@ blocks:
           text: { file: morgen }
           credit: { file: morgen, as: credit }
           tasks:
-            - task: "Markiere die Stelle, die andeutet, dass Herr Weide den Wasserstand für bedenklich hält."
+            - task: "Markiere die Stelle, die andeutet, dass Herr Weide beim Ablesen stutzt."
               category: Andeutung
               share: 0.5
               passages:
                 - "liest die Messlatte am Brückenpfeiler ab, wartet kurz und liest sie noch einmal ab"
-            - task: "Markiere die Stelle, die andeutet, dass heute niemand Boote leihen kann."
+            - task: "Markiere die Stelle, die andeutet, dass die Hütte heute nicht geöffnet ist."
               category: Andeutung
               share: 0.5
               passages:

@@ -47,7 +47,7 @@
     - { id: brut, wort: Brut, eltern: mitte, frage: "Wie bekommt er Junge?" }
     - { id: nest, wort: Nest, eltern: brut, frage: "Wo liegen die Eier?" }
     - { id: ei, wort: Eier, eltern: brut, frage: "Wie sehen die Eier aus?" }
-    - { id: kies, wort: Kiesbank, eltern: nest, satz: "Er legt seine Eier auf eine Kiesbank." }
+    - { id: kies, wort: Kiesbank, eltern: nest, satz: "Sein Nest baut er auf einer Kiesbank." }
     - { id: gruen, wort: grün getupft, eltern: ei, satz: "Die Eier sind grün getupft." }
     - { id: nahrung, wort: Nahrung, eltern: mitte, frage: "Was frisst er?" }
     - { id: schnecke, wort: Schnecken, eltern: nahrung, satz: "Er sucht im flachen Wasser nach Schnecken." }

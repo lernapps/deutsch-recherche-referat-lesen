@@ -12,6 +12,7 @@ const props = defineProps<{
     id: string;
     titel: string;
     dinge: string;
+    derDinge: string;
     halbSatz: string;
     halbFrage: string;
     herausgeber: string;
@@ -48,6 +49,7 @@ const props = defineProps<{
     rTrend: string;
     rPrognose: string;
     rGrund: string;
+    rMax: string;
     hierher: string;
     unbeantwortet: string;
     eingabe: string;

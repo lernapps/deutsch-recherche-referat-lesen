@@ -44,14 +44,14 @@ blocks:
     blocks:
       - type: ordering
         id: gl-ordnen
-        text: "Ordne die Teile des Referats „Biber in Flussdorf“."
+        text: "Referat „Biber in Flussdorf“: Die fünf Sätze sind durcheinander. Ordne sie so, dass jeder an den vorigen anschließt."
         items:
           - "Wisst ihr, wer nachts an unserem Ufer Bäume fällt?"
-          - "Erstens: Wo die Biber in Flussdorf wohnen."
-          - "Zweitens: Was sie fressen und warum sie Bäume fällen."
-          - "Drittens: Wie Menschen sie schützen können."
-          - "Zum Schluss: Zwölf Biber leben hier. Meine Quellen sind das Flussamt und das Lexikon."
-        explanation: Einstieg, dann Punkte vom Lebensraum über die Lebensweise zum Schutz, dann Zusammenfassung mit Quellen.
+          - "Biber fällen Bäume und bauen damit Dämme."
+          - "Hinter so einem Damm steigt das Wasser und läuft über den Uferweg."
+          - "Ein Rohr im Damm kann den Wasserstand niedrig halten, ohne die Biber zu vertreiben."
+          - "Merkt euch: Zwölf Biber leben hier. Das weiß ich vom Flussamt und aus dem Lexikon."
+        explanation: Neugier wecken, dann erst die Ursache, die Folge und die Lösung, zum Schluss Zusammenfassung mit Quellen.
       - type: matching
         id: gl-teile
         text: In welchen Teil gehört der Satz?
@@ -65,23 +65,26 @@ blocks:
           - left: "„Meine Angaben stammen aus der Zählung des Flussamts.“"
             right: Quellen am Ende
         explanation: Jeder Teil hat eine eigene Aufgabe für das Publikum.
-      - type: single-choice
-        id: gl-punkt
-        text: "Im Hauptteil steht plötzlich: „Unsere Brücke wurde 1872 gebaut.“ Was tust du?"
+      - type: multiple-choice
+        id: gl-fehler
+        text: "Ein Entwurf: Einleitung: „Mein Thema ist Biber.“ Hauptteil: Aussehen, Nahrung, das Baujahr der alten Brücke. Schluss: „Das war’s.“ Was solltest du ändern?"
         options:
-          - text: Ich lasse den Satz drin, denn er klingt interessant.
-            correct: false
-            info: Er beantwortet keine Frage deines Themas.
-          - text: Ich streiche ihn, denn er gehört nicht zum Thema.
+          - text: Die Einleitung weckt noch keine Neugier.
             correct: true
-            info: Der Hauptteil bleibt beim Thema.
-          - text: Ich setze ihn an den Anfang als erste Aussage.
+            info: Eine Frage oder ein kleines Erlebnis würde zum Zuhören einladen.
+          - text: Das Baujahr der Brücke gehört nicht zum Thema.
+            correct: true
+            info: Der Hauptteil bleibt bei den Bibern.
+          - text: Im Schluss fehlen Zusammenfassung und Quellen.
+            correct: true
+            info: Das Publikum soll sich etwas merken und wissen, woher es stammt.
+          - text: Im Hauptteil darf nur ein einziger Punkt stehen.
             correct: false
-            info: Am Anfang verwirrt er noch mehr.
-          - text: Ich lese ihn besonders laut, dann passt er.
+            info: Zwei bis vier Punkte sind gut.
+          - text: Die Nahrung muss in die Einleitung.
             correct: false
-            info: Lautstärke ändert am Thema nichts.
-        explanation: Was nicht zum Thema gehört, fliegt raus.
+            info: Die Einleitung nennt das Thema, die Einzelheiten kommen im Hauptteil.
+        explanation: Einleitung, Hauptteil und Schluss haben je eine eigene Aufgabe.
       - type: open-task
         id: gl-eigene
         task: "Schreib zu „Die Flusse in Flussdorf“ eine Gliederung in Stichwörtern: Einleitung mit einer Neugierfrage, drei Punkte im Hauptteil, Schluss mit Quellen."

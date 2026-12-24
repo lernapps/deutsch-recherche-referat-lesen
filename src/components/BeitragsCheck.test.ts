@@ -25,6 +25,7 @@ test("die Urteilsregel", () => {
   expect(urteilVon(false, "alle", "gefragt")).toBe("aendern");
   expect(urteilVon(false, "freunde", "gefragt")).toBe("so");
   expect(urteilVon(false, "alle", "ich")).toBe("so");
+  expect(urteilVon(false, "alle", "ich", true)).toBe("aendern");
 });
 
 test("viele Startwerte: Lösung richtig, falsch falsch, Texte gefüllt, alle Urteile kommen vor", () => {
