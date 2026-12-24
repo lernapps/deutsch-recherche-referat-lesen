@@ -40,6 +40,25 @@
       "competencies": [
         "texte-vergleichend-lesen"
       ]
+    },
+    {
+      "path": "infografiken/das-brauchst-du/",
+      "title": "Das brauchst du hier",
+      "recap": "deutsch/diagramme-lesen"
+    },
+    {
+      "path": "infografiken/ablesen/",
+      "title": "Teile einer Infografik",
+      "competencies": [
+        "infografiken-auswerten"
+      ]
+    },
+    {
+      "path": "infografiken/aussage/",
+      "title": "Die Aussage der Grafik",
+      "competencies": [
+        "infografiken-auswerten"
+      ]
     }
   ]
 }

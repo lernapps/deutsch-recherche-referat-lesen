@@ -44,6 +44,24 @@ Schluss braucht einen Beleg im Text. Wer mehr behauptet, als die Stellen hergebe
 Zwei Texte zum selben Thema kann man Punkt für Punkt vergleichen: Was sagen beide? Was sagt nur einer? Andere
 Wörter können denselben Inhalt haben. Unterschiede lassen sich oft mit Absender und Zweck erklären.
 
+## Infografiken auswerten
+
+### Das brauchst du hier
+
+Wiederholung: Zuerst liest man den Titel, dann, was die Achsen zeigen, dann die einzelnen Werte. Die Höhe einer Säule
+liest man am Rand ab.
+
+### Teile einer Infografik
+
+Eine Infografik besteht aus Titel, Diagramm, Zeichen (Piktogrammen), kurzem Text und Quellenzeile. Ein Wert steht an
+einer Stelle. Manche Fragen brauchen zwei Teile: zum Beispiel den Text und eine Säule.
+
+### Die Aussage der Grafik
+
+Die Aussage einer Grafik fasst alle Werte zusammen: wie sich die Zahl entwickelt und wo sie am höchsten ist. Zu weit
+geht, wer Grafiken eine Vorhersage oder einen Grund entnimmt, der nicht darin steht. Zur Grafik gehört der
+Quellen-Check: Wer hat gezählt, wann, wozu, welche Belege?
+
 ## Gehört nicht dazu
 
 - Präsentation mit Folien
