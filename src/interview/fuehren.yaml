@@ -115,23 +115,6 @@ blocks:
             info: "Das beantwortet die Zahl nicht."
         explanation: "„Sehr viele“ ist keine Angabe, die du weitergeben kannst."
       - type: single-choice
-        id: fu-zahl
-        text: "Lies das Gespräch: „Wie lange zählen Sie schon?“ – „Seit acht Jahren.“ – „Die Kanus sind doch sicher das größte Problem, oder?“ – „Ja, schon.“ – „Danke, das war’s.“ Was ging schief?"
-        options:
-          - text: Die erste Frage war geschlossen und hätte fehlen müssen.
-            correct: false
-            info: Eine kurze Frage zum Einstieg ist in Ordnung.
-          - text: Die zweite Frage legte die Antwort fest, und niemand fragte nach.
-            correct: true
-            info: Aus „Ja, schon“ weiß man nicht, was Frau Dorn selbst für das Problem hält.
-          - text: Der Dank am Ende kam zu spät, das Gespräch war zu lang.
-            correct: false
-            info: Das Gespräch war eher zu kurz.
-          - text: Nach acht Jahren Zählen hätte man nichts mehr fragen müssen.
-            correct: false
-            info: Gerade dann weiß sie viel.
-        explanation: Suggestivfragen liefern nur ein Echo der eigenen Meinung.
-      - type: single-choice
         id: fu-woher
         text: "Herr Brink, ein Angler, sagt: „Die Biber fressen alle Fische.“ Du willst das für dein Referat prüfen. Was fragst du?"
         options:
