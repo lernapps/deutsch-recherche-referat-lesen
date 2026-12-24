@@ -548,11 +548,11 @@
     - id: verleih-zwei
       art: zwei
       fragen:
-        - text: Wie viele Personen trägt das Tretboot?
+        - text: Ihr seid zu viert. Wie viele Personen trägt das Tretboot?
           angabe: boote.tret
           weg: "Menü „Boote“"
           hinweis: Gefragt ist, wie viele Menschen in das Boot passen.
-        - text: Bis wann müssen die Boote zurück sein?
-          angabe: hilfe.rueckgabe
-          weg: "Menü „Hilfe“"
-          hinweis: Das ist eine häufige Frage.
+        - text: Und was kostet dieses Boot normalerweise?
+          angabe: preise.tret
+          weg: "Menü „Preise“"
+          hinweis: Gefragt ist jetzt das Geld.

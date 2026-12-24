@@ -36,7 +36,7 @@ blocks:
         explanation: "Titel, Diagramm, Zeichen und kurzer Text, die zusammen über ein Thema informieren."
       - type: definition
         term: Quellenzeile
-        explanation: "Die Zeile unter einer Grafik, die sagt, wer die Zahlen erhoben hat und wann."
+        explanation: "Die Zeile unter einer Grafik, die sagt, woher die Zahlen stammen."
       - type: definition
         term: Piktogramm
         explanation: "Ein kleines Bild, das für eine Menge steht. Die Legende sagt, für wie viel."
@@ -101,3 +101,12 @@ blocks:
             - { seed: 1, answer: "2024" }
           rejected:
             - { seed: 1, answer: "2022" }
+      - type: open-task
+        id: ig-offen
+        task: "Eine Infografik zeigt eine Säule je Jahr für gezählte Störche und darunter den Satz „2024 war jeder zweite Storch ein Jungtier.“ Schreib auf, wie du herausfindest, wie viele Jungtiere es 2024 waren."
+        answer: [text]
+        points:
+          - { text: "Du liest zuerst die Säule für 2024 ab.", source: /infografiken/ablesen/#regel }
+          - { text: "Du nimmst den Satz dazu und halbierst den Wert.", source: /infografiken/ablesen/#regel }
+        solution: |
+          Ich lese die Höhe der Säule für 2024 ab. Der Satz sagt, dass die Hälfte Jungtiere waren. Also halbiere ich die Zahl.

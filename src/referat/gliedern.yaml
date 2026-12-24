@@ -47,6 +47,7 @@ blocks:
           - type: text
             text: |
               Gut: „Biberdämme stauen das Wasser, ein Rohr kann helfen. Nächstes Jahr wird wieder gezählt. Quelle: Flussamt.“
+
               Schwach: „Übrigens wiegen Biber viel. Das war’s.“ Neues statt Zusammenfassung, keine Quelle.
   - type: section
     id: uebung
@@ -71,7 +72,7 @@ blocks:
           - "Biber fällen Bäume und bauen damit Dämme."
           - "Hinter so einem Damm steigt das Wasser und läuft über den Uferweg."
           - "Ein Rohr im Damm kann den Wasserstand niedrig halten, ohne die Biber zu vertreiben."
-          - "Merkt euch: Biberdämme stauen Wasser, und ein Rohr kann helfen. Das weiß ich vom Flussamt und aus dem Lexikon."
+          - "Merkt euch: Biberdämme stauen Wasser, und ein Rohr kann helfen. Im Herbst wird wieder gezählt. Das weiß ich vom Flussamt und aus dem Lexikon."
         explanation: Neugier wecken, dann erst die Ursache, die Folge und die Lösung, zum Schluss Zusammenfassung mit Quellen.
       - type: multiple-choice
         id: gl-fehler
@@ -83,7 +84,7 @@ blocks:
           - text: Das Baujahr der Brücke gehört nicht zum Thema.
             correct: true
             info: Der Hauptteil bleibt bei den Bibern.
-          - text: Im Schluss fehlen Zusammenfassung und Quellen.
+          - text: Im Schluss fehlen Zusammenfassung, Ausblick und Quellen.
             correct: true
             info: Das Publikum soll sich etwas merken und wissen, woher es stammt.
           - text: Im Hauptteil darf nur ein einziger Punkt stehen.
@@ -100,7 +101,7 @@ blocks:
         points:
           - { text: "Drei Teile: Einleitung, Hauptteil, Schluss.", source: /referat/gliedern/#regel }
           - { text: "Zwei bis vier Punkte, die alle zum Thema gehören.", source: /referat/gliedern/#regel }
-          - { text: "Am Ende stehen Quellen.", source: /referat/gliedern/#regel }
+          - { text: "Der Schluss hat Zusammenfassung, Ausblick und Quellen.", source: /referat/gliedern/#regel }
         solution: |
           Einleitung: Wie tief ist unser Fluss? Hauptteil: Länge und Verlauf, Tiere am Ufer, Schutz und Regeln. Schluss:
-          Zusammenfassung; Quellen: Lexikon, Flussamt, Interview mit Frau Dorn.
+          Zusammenfassung; Ausblick: Im Herbst wird wieder gezählt. Quellen: Lexikon, Flussamt, Interview mit Frau Dorn.

@@ -62,7 +62,7 @@
         hinweis: "Vielleicht weißt du das. Steht es auch da?",
       }
 - id: fragen
-  auftrag: Du interviewst Frau Dorn vom Flussamt. Offene Fragen laden zum Erzählen ein, geschlossene Fragen kann man mit Ja, Nein oder einem Wort beantworten.
+  auftrag: Du interviewst Frau Dorn vom Flussamt. Offene Fragen laden zum Erzählen ein, geschlossene Fragen kann man mit Ja, Nein, einem Wort oder einer Zahl beantworten.
   faecher:
     - { id: offen, name: Offene Frage }
     - { id: zu, name: Geschlossene Frage }
@@ -135,13 +135,13 @@
     - {
         id: o5,
         fach: offen,
-        text: "Beschreiben Sie bitte einen Morgen am Wehr.",
+        text: "Wie läuft ein Morgen am Wehr ab?",
         hinweis: "Stell dir die kürzeste höfliche Antwort vor.",
       }
     - {
         id: o6,
         fach: offen,
-        text: "Erzählen Sie von Ihrer letzten Zählung.",
+        text: "Was ist bei Ihrer letzten Zählung passiert?",
         hinweis: "Stell dir die kürzeste höfliche Antwort vor.",
       }
 - id: material
@@ -241,25 +241,25 @@
         id: g3,
         fach: nie,
         auch: erlaubnis,
-        text: "Unter dem Teamfoto: „Wir trainieren immer dienstags um 17 Uhr am Steg.“",
+        text: "Unter Leas Teamfoto stehen Ort und Uhrzeit des Trainings",
         hinweis: "Was verraten Bild und Satz zusammen?",
         grenzfall: "Der Satz verrät Ort und Zeit, das Foto zeigt andere. Ohne den Satz und mit Erlaubnis aller ginge das Bild.",
       }
     - {
         id: d8,
         fach: nie,
-        text: "Ein Foto deiner neuen Fahrkarte mit Name und Wohnort",
+        text: "Ein Foto von Leas neuer Fahrkarte mit Name und Wohnort",
         hinweis: "Was kann man darauf lesen?",
       }
     - {
         id: d9,
         fach: nie,
-        text: "„Meine Eltern kommen heute erst spät heim.“",
+        text: "Lea schreibt, dass ihre Eltern erst spät heimkommen",
         hinweis: "Was verrät der Satz über die Wohnung?",
       }
     - {
         id: f9,
         fach: frei,
-        text: "Dein selbst gebautes Vogelhaus, ohne Fenster und Schild im Bild",
+        text: "Leas selbst gebautes Vogelhaus, ohne Fenster und Schild im Bild",
         hinweis: "Ist jemand zu erkennen oder zu finden?",
       }

@@ -56,13 +56,16 @@ blocks:
           **Ein Interview zum Nachlesen.** Setz an den drei Stellen die passende Nachfrage ein.
 
           Du: „Was hat sich am Fluss verändert?“
+
           Frau Dorn: „So einiges.“ **(1)**
-          Du: …
+
           Frau Dorn: „Seit dem Frühling stehen beim Altarm zwei neue Dämme. Das Wasser steht dort höher.“
+
           Du: „Und was bedeutet das für die Leute?“
+
           Frau Dorn: „Manche beschweren sich.“ **(2)**
-          Du: …
-          Frau Dorn: „Vor allem Spaziergänger, weil der Uferweg nass ist. Biber gibt es übrigens sehr viele.“ **(3)**
+
+          Frau Dorn: „Vor allem Spaziergänger, weil der Uferweg nass ist. Und im Sommer kommen übrigens sehr viele Kanus.“ **(3)**
       - type: single-choice
         id: fu-stelle1
         text: "Stelle (1): „So einiges.“ Was fragst du?"
@@ -99,7 +102,7 @@ blocks:
         explanation: "Wörter wie „manche“ verlangen eine Nachfrage."
       - type: single-choice
         id: fu-stelle3
-        text: "Stelle (3): „Biber gibt es sehr viele.“ Was fragst du für dein Referat?"
+        text: "Stelle (3): „Sehr viele Kanus.“ Was fragst du für dein Referat?"
         options:
           - text: "„Finden Sie das gut oder schlecht?“"
             correct: false
@@ -131,17 +134,6 @@ blocks:
             correct: false
             info: Ein Ja sagt nichts darüber, woher er es weiß.
         explanation: Bei erstaunlichen Aussagen fragt man nach dem Beleg. Biber fressen übrigens Pflanzen.
-      - type: ordering
-        id: fu-gespraech
-        text: "Die Zeilen eines Interviews sind durcheinander. Ordne sie so, dass jede auf die vorige antwortet."
-        items:
-          - "Du: „Was beobachten Sie morgens am Wehr?“"
-          - "Frau Dorn: „Oft sehe ich Spuren im Schlamm.“"
-          - "Du: „Was für Spuren sind das?“"
-          - "Frau Dorn: „Abdrücke mit Schwimmhäuten, die stammen vom Biber.“"
-          - "Du: „Woran erkennen Sie, dass sie frisch sind?“"
-          - "Frau Dorn: „Die Ränder sind noch scharf und feucht.“"
-        explanation: Jede Nachfrage knüpft an ein Wort der letzten Antwort an.
       - type: matching
         id: fu-paare
         text: Welche Nachfrage passt zu welcher Antwort?
@@ -155,6 +147,17 @@ blocks:
           - left: "„Die Kanus sind ein Problem, sagt man.“"
             right: "Wer sagt das, und woher weiß er es?"
         explanation: Jede Nachfrage holt genau das, was der Antwort fehlt.
+      - type: ordering
+        id: fu-gespraech
+        text: "Die Zeilen eines Interviews sind durcheinander. Ordne sie so, dass jede auf die vorige antwortet."
+        items:
+          - "Du: „Was beobachten Sie morgens am Wehr?“"
+          - "Frau Dorn: „Oft sehe ich Spuren im Schlamm.“"
+          - "Du: „Was für Spuren sind das?“"
+          - "Frau Dorn: „Abdrücke mit Schwimmhäuten, die stammen vom Biber.“"
+          - "Du: „Woran erkennen Sie, dass sie frisch sind?“"
+          - "Frau Dorn: „Die Ränder sind noch scharf und feucht.“"
+        explanation: Jede Nachfrage knüpft an die letzte Antwort an.
       - type: open-task
         answer: [text]
         id: fu-nachfrage

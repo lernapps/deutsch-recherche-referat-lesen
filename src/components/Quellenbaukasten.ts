@@ -34,6 +34,10 @@ export interface Quellentyp {
   impressumWort: string;
   anschrift?: string;
   belegLeer?: string;
+  /** Eigene Zeitangaben, vage Belege und Randtext dieses Typs (Infografik). */
+  datumWerte?: { neu: string; alt: string; kein: string } | undefined;
+  vageText?: string | undefined;
+  randText?: string | undefined;
   autorLeer: string;
   fussLeer: string;
   /** Das Impressum gehört dem Betreiber, nie der Person, die schreibt (Netzwerk). */
@@ -171,7 +175,13 @@ export function baue(plan: Bauplan, themen: Thema[], typen: Quellentyp[], texte:
   const inhalt: Record<Rolle, string> = {
     kopf: titel,
     autor: person ? `Von ${person.name}, ${person.rolle}` : typ.autorLeer,
-    datum: plan.datum === "kein" ? text(texte, "fueller.datum") : `${typ.datumWort} ${wortlaut(`datum.${plan.datum}`)}`,
+    datum: typ.datumWerte
+      ? plan.datum === "kein"
+        ? typ.datumWerte.kein
+        : `${typ.datumWort} ${typ.datumWerte[plan.datum]}`
+      : plan.datum === "kein"
+        ? text(texte, "fueller.datum")
+        : `${typ.datumWort} ${wortlaut(`datum.${plan.datum}`)}`,
     text: haupt,
     beleg:
       belegeWert === "messung"
@@ -181,11 +191,9 @@ export function baue(plan: Bauplan, themen: Thema[], typen: Quellentyp[], texte:
           : plan.belege === "genannt"
             ? thema.beleg
             : plan.belege === "vage"
-              ? v % 3 === 0
-                ? thema.vage
-                : text(texte, `vage.${v % 3}`)
+              ? (typ.vageText ?? (v % 3 === 0 ? thema.vage : text(texte, `vage.${v % 3}`)))
               : (typ.belegLeer ?? text(texte, "fueller.beleg")),
-    rand: plan.wozu === "verkaufen" ? thema.werbung : text(texte, "fueller.rand"),
+    rand: plan.wozu === "verkaufen" ? thema.werbung : (typ.randText ?? text(texte, "fueller.rand")),
     fuss:
       typ.fussFest ??
       (person ? `${typ.impressumWort} ${person.name}, ${typ.anschrift ?? "Musterweg 4, Musterstadt"}` : typ.fussLeer),

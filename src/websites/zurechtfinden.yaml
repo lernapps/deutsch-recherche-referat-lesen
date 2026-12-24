@@ -135,7 +135,7 @@ blocks:
             info: Dort stellt sich das Bad vor. Das ändert sich nicht jeden Tag.
         explanation: Frage dich, ob du die Regel oder eine Ausnahme suchst.
       - type: text
-        text: "Nicht jede Seite steht im Menü. Manche erreichst du nur über ein unterstrichenes Wort, einen **Link**, im Text."
+        text: "Nicht jede Seite steht im Menü. Manche erreichst du über ein unterstrichenes Wort, einen **Link**, im Text."
       - type: vue-component
         id: zf-link
         component: WebsiteSimulation
@@ -204,3 +204,18 @@ blocks:
       - type: text
         text: |
           Du findest jetzt Angaben. Auf der nächsten Seite prüfst du, ob du einer Website **trauen** kannst.
+      - type: open-task
+        id: zf-offen
+        task: "Du willst auf der Website eines Tierparks wissen, ob Hunde mitkommen dürfen. Im Menü stehen Start, Tiere, Preise und Über uns. Beschreib in zwei Sätzen deinen Suchweg und was du tust, wenn er nicht klappt."
+        answer: [text]
+        points:
+          - {
+              text: "Du nennst zuerst einen passenden Menüpunkt oder Link und warum.",
+              source: /websites/zurechtfinden/#regel,
+            }
+          - {
+              text: "Du nennst das Suchfeld mit einem Wort als nächsten Schritt.",
+              source: /websites/zurechtfinden/#regel,
+            }
+        solution: |
+          Zuerst schaue ich unter „Preise“, weil dort oft Regeln zum Eintritt stehen. Steht dort nichts, gebe ich im Suchfeld „Hund“ ein.

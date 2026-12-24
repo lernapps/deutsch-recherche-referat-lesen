@@ -40,11 +40,14 @@
   autorLeer: "Ohne Angabe eines Herausgebers"
   fussLeer: "Teilen · Speichern"
   belegLeer: "Ohne Quellenzeile"
+  datumWerte: { neu: "2025", alt: "2016", kein: "Ohne Jahresangabe" }
+  vageText: "Quelle: Internet"
+  randText: "Alles ausgedacht."
   stellen:
     - { rolle: kopf, name: Titel }
     - { rolle: text, name: Text zur Grafik }
     - { rolle: autor, name: Herausgeber }
-    - { rolle: datum, name: Jahr der Erhebung }
+    - { rolle: datum, name: Stand der Zahlen }
     - { rolle: beleg, name: Quellenzeile }
     - { rolle: rand, name: Rand }
     - { rolle: fuss, name: Fuß der Grafik }

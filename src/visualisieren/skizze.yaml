@@ -47,6 +47,7 @@ blocks:
           - type: text
             text: |
               „Die Brücke ist nass, deshalb ist sie glatt.“ → Pfeil: nass → glatt.
+
               „Die Brücke hat drei Bögen und ein Geländer.“ Hier bewirkt nichts etwas: Das sind Teile, also Mindmap.
   - type: section
     id: uebung
@@ -89,7 +90,7 @@ blocks:
         explanation: Die Reihenfolge der Sätze ist nicht immer die Reihenfolge des Geschehens.
       - type: open-task
         id: sk-referat
-        task: "Zeichne auf Papier eine Skizze zu diesem Text und wähle die Form selbst: „Der Teichgleiter frisst Wasserlinsen. Er baut Nester aus Schilf. Die Jungen sind gestreift. Seine Flügel sind schmal, sein Schnabel ist blau.“ Nutze die Skizze dann als Gliederung für dein Referat."
+        task: "Zeichne auf Papier eine Skizze zu diesem Text, wähle die Form selbst und schreib unten die Stichwörter auf: „Der Teichgleiter frisst Wasserlinsen. Er baut Nester aus Schilf. Die Jungen sind gestreift. Seine Flügel sind schmal, sein Schnabel ist blau.“ Nutze die Skizze dann als Gliederung für dein Referat."
         answer: [text]
         points:
           - {

@@ -12,7 +12,7 @@ blocks:
     blocks:
       - type: single-choice
         id: sm-einstieg
-        text: "Du hast 30 Notizen für 4 Minuten Referat über Biber. Womit wählst du aus?"
+        text: "Du hast 30 Notizen für 4 Minuten Referat über Biber. Wie wählst du aus?"
         options:
           - text: "Ich nehme alles, was ich selbst spannend fand."
             correct: false
@@ -37,18 +37,33 @@ blocks:
         rows:
           - [Thema, "Beantwortet das eine Frage meines Referats?"]
           - [Quelle, "Wer, wann, wozu, Belege: Ist es geprüft?"]
-          - [Fundort, "Feste Daten: Lexikon. Messwerte: Messstelle. Erlebtes: Interview."]
+      - type: text
+        text: "Wo findest du was? Feste Daten im Lexikon, Messwerte bei der Messstelle, Erlebtes im Interview."
       - type: example
         title: Beispiel und Gegenbeispiel
         blocks:
           - type: text
             text: |
               Referat über Biber: „Im März wurden zwölf gezählt (Flussamt).“ Passt und ist belegt: hinein.
+
               „Das Lexikon nennt 48 Kilometer Flusslänge.“ Belegt, aber nicht zum Thema: heraus.
   - type: section
     id: uebung
     title: Wähle aus
     blocks:
+      - type: matching
+        id: sm-quellen
+        text: Wo suchst du die Antwort am besten?
+        pairs:
+          - left: Wie lang ist die Flusse?
+            right: Lexikonartikel
+          - left: Wie fühlt es sich an, frühmorgens Tiere zu beobachten?
+            right: Gespräch mit Frau Dorn
+          - left: Wie hoch stand das Wasser in diesem Frühling?
+            right: Messbuch des Flussamts
+          - left: Darf man heute mit dem Kanu aufs Wasser?
+            right: Seite des Verleihs von heute
+        explanation: Jede Frage hat eine Quelle, die es am besten weiß.
       - type: vue-component
         id: sm-sortieren
         component: Sortieren
@@ -72,19 +87,6 @@ blocks:
                 seed: 1,
                 answer: { "r3": "pruefen", "p1": "pruefen", "x8": "raus", "r2": "rein", "p3": "pruefen", "g1": "raus" },
               }
-      - type: matching
-        id: sm-quellen
-        text: Wo suchst du die Antwort am besten?
-        pairs:
-          - left: Wie lang ist die Flusse?
-            right: Lexikonartikel
-          - left: Wie fühlt es sich an, frühmorgens Tiere zu beobachten?
-            right: Gespräch mit Frau Dorn
-          - left: Wie hoch stand das Wasser in diesem Frühling?
-            right: Messbuch des Flussamts
-          - left: Darf man heute mit dem Kanu aufs Wasser?
-            right: Seite des Verleihs von heute
-        explanation: Jede Frage hat eine Quelle, die es am besten weiß.
       - type: open-task
         answer: [text]
         id: sm-auswahl

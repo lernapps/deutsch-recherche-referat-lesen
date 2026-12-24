@@ -115,3 +115,15 @@ blocks:
             correct: false
             info: Wer zu erkennen ist, entscheidet, wer das Bild bekommt.
         explanation: Eine Erlaubnis gilt nur so weit, wie gefragt wurde.
+      - type: open-task
+        id: oe-offen
+        task: "Schau dir ein erfundenes Profil an: „Mia, 13, Schule am Wehr, jeden Montag 16 Uhr beim Rudern.“ Alles ist für alle sichtbar. Schreib zwei Dinge auf, die Mia ändern sollte, jeweils mit Grund."
+        answer: [text]
+        points:
+          - {
+              text: "Zwei Angaben, die verraten, wo und wann man Mia antrifft.",
+              source: /privatsphaere/oeffentlich/#regel,
+            }
+          - { text: "Zu jeder ein Grund, was Fremde damit tun könnten.", source: /privatsphaere/oeffentlich/#regel }
+        solution: |
+          Die Trainingszeit soll weg, weil Fremde dann wissen, wann Mia wo ist. Auch die Schule soll nur die Freundesliste sehen, weil man Mia dort finden kann.

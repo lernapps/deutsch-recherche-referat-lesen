@@ -4,7 +4,7 @@ description: Offene und geschlossene Fragen unterscheiden und ordnen.
 competencies: [interview]
 scope: |
   Vor dem Interview steht das Ziel: Was will ich wissen? Offene Fragen laden zum Erzählen ein, geschlossene Fragen
-  lassen sich mit Ja, Nein oder einem Wort beantworten. Man beginnt mit einer leichten Frage, geht vom Allgemeinen zum
+  lassen sich mit Ja, Nein, einem Wort oder einer Zahl beantworten. Man beginnt mit einer leichten Frage, geht vom Allgemeinen zum
   Besonderen und schließt mit einer offenen Schlussfrage.
 blocks:
   - type: section
@@ -40,7 +40,7 @@ blocks:
         explanation: "Eine Frage, die die Antwort schon vorgibt, etwa „Sie finden doch auch …, oder?“"
       - type: definition
         term: Offene Frage
-        explanation: "Eine Frage, auf die man nicht nur mit Ja, Nein oder einem Wort antworten kann."
+        explanation: "Eine Frage, auf die ein Ja, ein Nein, ein Wort oder eine Zahl nicht reicht."
       - type: table
         caption: Zwei Arten
         header: [Art, Erkennungsprobe]

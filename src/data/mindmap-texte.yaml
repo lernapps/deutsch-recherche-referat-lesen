@@ -8,6 +8,7 @@
   zuHoch: "„{wort}“ hängt zu weit oben. Ist es wirklich so allgemein wie die anderen Begriffe auf dieser Ebene?"
   zuTief: "„{wort}“ hängt zu weit unten. Gehört es wirklich unter „{gewaehlt}“?"
   falsch: "„{wort}“ hängt am falschen Ast. Passt es zur Frage „{frage}“?"
+  keinOber: "„{wort}“ passt nicht unter „{gewaehlt}“. Ist „{gewaehlt}“ überhaupt ein Oberbegriff?"
   imText: "Im Text steht: „{satz}“"
   anzahl: "{n} Stichwörter hängen noch falsch."
   unbeantwortet: Hänge jedes Stichwort an.

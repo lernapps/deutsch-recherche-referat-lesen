@@ -31,6 +31,7 @@ const props = defineProps<{
     zuHoch: string;
     zuTief: string;
     falsch: string;
+    keinOber: string;
     imText: string;
     anzahl: string;
     unbeantwortet: string;

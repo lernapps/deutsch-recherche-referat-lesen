@@ -79,18 +79,19 @@ export function generate(seed: number, props: Props): Task {
   const eins = <T>(xs: readonly T[]) => xs[Math.floor(next() * xs.length)] as T;
   // Erst das Urteil ziehen, damit jedes gleich oft vorkommt.
   const ziel = eins(URTEILE);
+  const anlass = eins(d.anlaesse);
   const alle: { privat: Zusatz | null; wer: string; bild: Bild }[] = [];
   for (const privat of [null, null, null, null, ...d.privat])
     for (const wer of WERTE["wer"] as string[])
       for (const bild of d.bilder)
         // „ganz allein am Bootssteg“ passt nicht zu einem Bild mit Anderen.
-        if (privat?.id === "ort" && bild.wen !== "ich") continue;
+        // Der Fotoverkauf wäre ein neuer Zweck, für den noch niemand Ja gesagt hat.
+        if ((privat?.id === "ort" && bild.wen !== "ich") || (anlass.id === "rad" && bild.wen === "gefragt")) continue;
         else if (urteilVon(privat !== null, wer, bild.wen, bild.id === "selbst") === ziel)
           alle.push({ privat, wer, bild });
   const wahl = eins(alle);
   const figur = eins(d.figuren);
   const freund = eins(d.freunde);
-  const anlass = eins(d.anlaesse);
   const dauer = eins(["bleibt", "kurz"]);
   return {
     figur,

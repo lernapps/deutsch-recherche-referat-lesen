@@ -113,7 +113,7 @@ blocks:
               }
       - type: open-task
         id: mm-selbst
-        task: "Jetzt ohne Vorgaben. Lies: „Der Moorhüpfer hat lange Beine und eine gelbe Kehle. Er lebt zwischen Schilf und in alten Gräben. Er fängt Mücken und Käfer.“ Suche die Stichwörter, gib den Ästen selbst Namen und zeichne die Mindmap."
+        task: "Jetzt ohne Vorgaben. Lies: „Der Moorhüpfer hat lange Beine und eine gelbe Kehle. Er lebt zwischen Schilf und in alten Gräben. Er fängt Mücken und Käfer.“ Suche die Stichwörter, gib den Ästen selbst Namen zeichne die Mindmap auf Papier und schreib sie unten auf."
         answer: [text]
         points:
           - { text: "In der Mitte steht das Tier.", source: /visualisieren/mindmap/#regel }

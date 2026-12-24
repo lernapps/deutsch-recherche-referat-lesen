@@ -32,6 +32,7 @@ export interface Texte {
   zuHoch: string;
   zuTief: string;
   falsch: string;
+  keinOber: string;
   imText: string;
   anzahl: string;
   unbeantwortet: string;
@@ -108,8 +109,9 @@ export function reason(task: Task, answer: Answer | undefined, props: Props, _la
   if (ist < soll) teile.push(fuellen(t.zuHoch, { wort: k.wort }));
   else if (ist > soll) teile.push(fuellen(t.zuTief, { wort: k.wort, gewaehlt }));
   else {
-    const frage = task.karten.find((x) => x.id === wahl)?.frage ?? gewaehlt;
-    teile.push(fuellen(t.falsch, { wort: k.wort, frage }));
+    const frage = task.karten.find((x) => x.id === wahl)?.frage;
+    // Ein Stichwort ohne Leitfrage ist kein Oberbegriff.
+    teile.push(frage ? fuellen(t.falsch, { wort: k.wort, frage }) : fuellen(t.keinOber, { wort: k.wort, gewaehlt }));
   }
   if (k.satz) teile.push(fuellen(t.imText, { satz: k.satz }));
   if (offen.length > 1) teile.push(fuellen(t.anzahl, { n: offen.length }));

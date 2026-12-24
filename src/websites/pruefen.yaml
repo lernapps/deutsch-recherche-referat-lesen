@@ -68,7 +68,9 @@ blocks:
           - type: text
             text: |
               **verlässlich:** Seite des Flussamts, Name mit Fachbezug, neu, will informieren, nennt die Zählung.
+
               **mit Vorsicht:** Ein Fischer erzählt neu und sachlich, nennt aber keine Quelle.
+
               **nicht verlässlich:** Ein Laden ohne Namen verkauft Biberfutter und sagt nur „Fachleute raten“.
   - type: section
     id: pruefen

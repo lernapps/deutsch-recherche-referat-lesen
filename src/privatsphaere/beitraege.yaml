@@ -56,6 +56,7 @@ blocks:
           - type: text
             text: |
               „Mein Bild vom Fluss, ohne Menschen“ an die Freundesliste: so teilen.
+
               Dasselbe mit Toms Gesicht, ohne ihn zu fragen: ändern. Mit deiner Adresse für alle: nicht teilen.
   - type: section
     id: uebung
@@ -69,14 +70,11 @@ blocks:
           texte: { data: beitraege-texte }
         examples:
           accepted:
-            - {
-                seed: 1,
-                answer: { "wer": "freunde", "dauer": "kurz", "wozu": "unterhalten", "wen": "ich", "urteil": "so" },
-              }
+            - { seed: 1, answer: { "wer": "alle", "dauer": "kurz", "wozu": "verkaufen", "wen": "ich", "urteil": "so" } }
           rejected:
             - {
                 seed: 1,
-                answer: { "wer": "freunde", "dauer": "kurz", "wozu": "unterhalten", "wen": "ich", "urteil": "aendern" },
+                answer: { "wer": "alle", "dauer": "kurz", "wozu": "verkaufen", "wen": "ich", "urteil": "aendern" },
               }
       - type: single-choice
         id: be-foto
