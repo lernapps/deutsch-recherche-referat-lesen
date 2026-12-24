@@ -4,7 +4,7 @@
 archetype: explainer
 phase: code
 prePushFailures: 0
-failedChecks: { checks-pass: 3 }
+failedChecks: { checks-pass: 5 }
 ---
 
 # Plan: deutsch-recherche-referat-lesen, first version

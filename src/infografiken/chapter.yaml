@@ -1,0 +1,4 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Infografiken auswerten
+summary: Werte ablesen, Teile verbinden und die Aussage zusammenfassen.
+pages: [das-brauchst-du, ablesen, aussage]
