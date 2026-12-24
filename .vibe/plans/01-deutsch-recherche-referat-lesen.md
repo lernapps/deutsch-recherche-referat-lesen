@@ -232,7 +232,7 @@ page, which a link. -->
 - [x] Kapitel 3: InfografikLeser, Wiederholung, ablesen und aussage
 - [x] Kapitel 4: Mindmap, mindmap und skizze
 - [x] Kapitel 5: Wiederholung, fragen, fuehren, auswerten
-- [ ] Kapitel 6: Wiederholung, sammeln, gliedern, vortragen mit Vortragsuhr
+- [x] Kapitel 6: Wiederholung, sammeln, gliedern, vortragen mit Vortragsuhr
 - [ ] Kapitel 7: QuellenCheck Modus umgekehrt, Wiederholung, oeffentlich und beitraege; Rechtsaussagen an Quellen prüfen
 - [ ] Selbsteinschätzungen je Kapitel
 <!-- tasks: pages (8 added): the other pages or screens, after the pattern -->
