@@ -1,0 +1,145 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Zwei Texte vergleichen
+description: Gemeinsamkeiten und Unterschiede festhalten und mit Absender und Zweck erklären.
+competencies: [texte-vergleichend-lesen]
+scope: |
+  Zwei Texte zum selben Thema kann man Punkt für Punkt vergleichen: Was sagen beide? Was sagt nur einer? Andere
+  Wörter können denselben Inhalt haben. Unterschiede lassen sich oft mit Absender und Zweck erklären.
+blocks:
+  - type: section
+    id: einstieg
+    title: Ein Fluss, zwei Texte
+    blocks:
+      - type: text
+        text: "**Text A** steht in einem Lexikon."
+      - type: vue-component
+        id: lexikon-lesen
+        component: TextReader
+        props:
+          id: lexikon
+          name: "Text A: Die Flusse"
+          categories:
+            - { id: gleich, name: Gemeinsam }
+            - { id: anders, name: Nur hier }
+          text: { file: lexikon }
+          credit: { file: lexikon, as: credit }
+        nojs: { file: lexikon }
+      - type: text
+        text: "**Text B** steht auf einem Plakat des Bootsverleihs."
+      - type: vue-component
+        id: verleih-lesen
+        component: TextReader
+        props:
+          id: verleih
+          name: "Text B: Dein Abenteuer auf der Flusse"
+          categories:
+            - { id: gleich, name: Gemeinsam }
+            - { id: anders, name: Nur hier }
+          text: { file: verleih }
+          credit: { file: verleih, as: credit }
+        nojs: { file: verleih }
+      - type: single-choice
+        id: vg-einstieg
+        text: "Du willst vergleichen. Womit fängst du an?"
+        options:
+          - text: Ich zähle, welcher der beiden Texte mehr Sätze hat.
+            correct: false
+            info: Die Länge sagt nichts über den Inhalt.
+          - text: Ich suche zu jeder Aussage aus A eine passende in B.
+            correct: true
+            info: So findest du Gemeinsames und Fehlendes.
+          - text: Ich entscheide zuerst, welcher Text mir besser gefällt.
+            correct: false
+            info: Gefallen ist kein Vergleich.
+          - text: Ich lese nur die beiden Überschriften nebeneinander.
+            correct: false
+            info: Überschriften zeigen den Ton, nicht alle Aussagen.
+        explanation: Vergleiche Aussage für Aussage.
+  - type: section
+    id: regel
+    title: Gemeinsam, nur A, nur B
+    blocks:
+      - type: table
+        caption: Beim Vergleichen
+        header: [Frage, So prüfst du]
+        rows:
+          - ["Sagen beide das?", "Such in beiden Texten. Andere Wörter zählen auch."]
+          - ["Sagt es nur einer?", "Dann notiere, welcher."]
+          - ["Warum der Unterschied?", "Wer hat den Text geschrieben, und wozu?"]
+      - type: note
+        title: Typischer Fehler
+        blocks:
+          - type: text
+            text: Etwas aus eigenem Wissen in die Tabelle schreiben, das in keinem der beiden Texte steht.
+  - type: section
+    id: uebung
+    title: Sortiere und erkläre
+    blocks:
+      - type: vue-component
+        id: vg-sortieren
+        component: Sortieren
+        props:
+          runden: { data: sortieren }
+          auswahl: vergleich
+          anzahl: 6
+          texte:
+            karte: Wohin gehört jede Karte?
+            falsch: "Noch nicht: {n} Karte(n) falsch. Zum Beispiel „{karte}“ liegt nicht bei „{gewaehlt}“. {hinweis}"
+            unbeantwortet: Lege jede Karte in ein Fach.
+            grenzfall: Knifflige Karten
+        examples:
+          accepted:
+            - { seed: 1, answer: { n3: nurB, a3: nurA, b2: beide, a1: nurA, b3: beide, n2: nurB } }
+          rejected:
+            - { seed: 1, answer: { n3: nurA, a3: nurA, b2: beide, a1: nurA, b3: beide, n2: nurB } }
+      - type: single-choice
+        id: vg-zweck
+        text: "Die Regel zu den Biberburgen steht in A, aber nicht in B. Was erklärt das am besten?"
+        options:
+          - text: Der Verleih will Lust aufs Paddeln machen, Verbote stören dabei.
+            correct: true
+            info: Wozu ein Text geschrieben ist, bestimmt, was er auswählt.
+          - text: Im Lexikon steht immer mehr, weil dort mehr Platz vorhanden ist.
+            correct: false
+            info: Platz für einen Satz hätte auch das Plakat.
+          - text: Die Regel ist erfunden, sonst hätte der Verleih sie auch genannt.
+            correct: false
+            info: Dass ein Text etwas weglässt, zeigt nicht, dass es falsch ist.
+          - text: Der Verleih weiß sicher nichts davon, dass es Biber am Ufer gibt.
+            correct: false
+            info: B nennt selbst einen Biber.
+        explanation: Frag bei Unterschieden nach Absender und Zweck.
+      - type: text
+        text: "Nun an zwei Websites: Welche ist verlässlicher? Stell an beide die vier Fragen."
+      - type: vue-component
+        id: vg-quellen
+        component: QuellenCheck
+        props:
+          themen: { data: quellenthemen }
+          quellentypen: { data: quellentypen }
+          meldungen: { data: meldungen }
+          checkfragen: { data: checkfragen }
+          bisKapitel: 2
+          aktiv: "wer,wann,wozu,belege"
+          typen: website
+          modus: vergleichen
+          stufe: mehrere
+        examples:
+          accepted:
+            - { seed: 1, answer: { wahl: A } }
+          rejected:
+            - { seed: 1, answer: { wahl: B } }
+      - type: open-task
+        id: vg-begruenden
+        task: "Für dein Referat willst du etwas über die Flusse schreiben. Welchen Text nimmst du wofür? Schreib drei Sätze: eine Gemeinsamkeit, einen Unterschied und deine Entscheidung mit Grund."
+        points:
+          - {
+              text: "Eine Gemeinsamkeit, die wirklich in beiden Texten steht.",
+              source: /tiefer-lesen/vergleichen/#regel,
+            }
+          - { text: "Ein Unterschied mit A oder B genannt.", source: /tiefer-lesen/vergleichen/#regel }
+          - { text: "Entscheidung mit Grund aus Absender oder Zweck.", source: /tiefer-lesen/vergleichen/#regel }
+        solution: |
+          Beide Texte sagen, dass eine Brücke mit drei Bögen über die Flusse führt und dass Biber am Ufer sind. Nur A
+          nennt die Länge und die Regel zu den Biberburgen. Für Zahlen nehme ich A, weil ein Lexikon informieren will,
+          während B Boote vermieten möchte.

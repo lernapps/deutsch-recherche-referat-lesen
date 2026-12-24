@@ -1,0 +1,36 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Das brauchst du hier
+description: Die Kernaussage eines Absatzes in eigenen Worten sagen.
+recap: deutsch/kernaussagen-wiedergeben
+recapTitles:
+  deutsch/kernaussagen-wiedergeben: Kernaussagen wiedergeben
+scope: |
+  Wiederholung: Die Kernaussage ist das Wichtigste eines Absatzes, in eigenen Worten und kurz. Beispiele und
+  Einzelheiten gehören nicht hinein. Die eigene Meinung auch nicht.
+blocks:
+  - type: text
+    text: |
+      Kannst du das schon? Ich kann das Wichtigste eines Absatzes kurz in eigenen Worten sagen. Erst wenn du das
+      verstanden hast, kannst du Texte verknüpfen und vergleichen.
+  - type: table
+    caption: So findest du die Kernaussage
+    header: [Schritt, Frage an den Text]
+    rows:
+      - [Thema, "Worum geht es im Absatz?"]
+      - [Hauptsache, "Was sagt der Absatz über das Thema?"]
+      - [Kürzen, "Welche Beispiele und Zahlen kann ich weglassen?"]
+  - type: self-test
+    question: "„Biber fällen Bäume und bauen Dämme. Dadurch staut sich das Wasser, und neue Teiche entstehen.“ Was ist die Kernaussage?"
+    options:
+      - text: Biber fällen mit ihren Zähnen Bäume am Ufer.
+        correct: false
+        info: Das ist nur ein Teil. Der Absatz sagt, was daraus folgt.
+      - text: Biber verändern durch ihr Bauen die Landschaft.
+        correct: true
+        info: Bäume, Dämme und Teiche gehören zu diesem einen Gedanken.
+      - text: Ich finde Biberteiche sehr schön und wichtig.
+        correct: false
+        info: Das ist eine Meinung. Sie steht nicht im Absatz.
+      - text: Wasser fließt in Teichen langsamer als im Fluss.
+        correct: false
+        info: Das sagt der Absatz nicht.

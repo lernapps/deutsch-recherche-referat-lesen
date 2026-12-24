@@ -1,0 +1,50 @@
+# Sortierrunden (Komponente Sortieren, Kopie aus E13). Alles zu den Texten dieser App.
+- id: vergleich
+  auftrag: Lexikonartikel (A) und Werbetext (B) über die Flusse. Wo steht das?
+  faecher:
+    - { id: beide, name: In beiden }
+    - { id: nurA, name: Nur in A }
+    - { id: nurB, name: Nur in B }
+  karten:
+    - {
+        id: b1,
+        fach: beide,
+        text: "Über die Flusse führt eine Brücke mit drei Bögen.",
+        hinweis: "Such „Bögen“ in beiden Texten.",
+      }
+    - {
+        id: b2,
+        fach: beide,
+        text: "Am Ufer kann man Biber antreffen.",
+        hinweis: "Such den Biber in beiden Texten.",
+        grenzfall: "A sagt „Am Ufer leben Biber“, B sagt „winkt dir ein Biber vom Ufer aus zu“: andere Wörter, derselbe Inhalt.",
+      }
+    - {
+        id: b3,
+        fach: beide,
+        text: "Der Fluss gehört zu Flussdorf.",
+        hinweis: "Such „Flussdorf“ in beiden Texten.",
+        grenzfall: "A sagt, die Flusse fließt durch Flussdorf, B nennt ein Abenteuer „von Flussdorf“.",
+      }
+    - { id: a1, fach: nurA, text: "Der Fluss ist 48 Kilometer lang.", hinweis: "Welcher Text nennt Längen und Tiefen?" }
+    - {
+        id: a2,
+        fach: nurA,
+        text: "Im Frühling steht das Wasser höher.",
+        hinweis: "Welcher Text spricht über Jahreszeiten?",
+      }
+    - {
+        id: a3,
+        fach: nurA,
+        text: "Zu den Biberburgen muss man zeitweise Abstand halten.",
+        hinweis: "Such eine Regel. Welcher Text verbietet etwas?",
+        grenzfall: "Nur A nennt die Regel. B lässt sie weg, obwohl sie für Kanus wichtig ist.",
+      }
+    - {
+        id: n1,
+        fach: nurB,
+        text: "Zum Paddeln braucht man keine Übung.",
+        hinweis: "Welcher Text will, dass du mitmachst?",
+      }
+    - { id: n2, fach: nurB, text: "Ein Boot kostet 12 Euro pro Stunde.", hinweis: "Welcher Text verkauft etwas?" }
+    - { id: n3, fach: nurB, text: "Man soll sich beeilen.", hinweis: "Such einen Satz, der dich zum Kommen drängt." }

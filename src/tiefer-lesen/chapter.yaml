@@ -1,0 +1,4 @@
+# yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
+title: Tiefer lesen
+summary: Schlüsse ziehen und zwei Texte vergleichen.
+pages: [das-brauchst-du, zwischen-den-zeilen, vergleichen]
