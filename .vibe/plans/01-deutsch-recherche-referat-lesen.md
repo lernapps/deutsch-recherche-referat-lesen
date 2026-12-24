@@ -73,6 +73,8 @@ Die Kinder bereiten ein Referat wie Forschende vor: Material auf Websites, in Te
 
 **Abschlussprüfung (Fable):** behoben: zwei abgelehnte richtige Antworten (Markieren, Mindmap) und Impressum als Stelle, Quellen-Check an der Infografik ergänzt, Suchaufträge brauchen jetzt das Suchfeld, geschriebenes Interview, Mindmap mit selbst benannten Ästen, Reihenfolge leicht nach schwer, schwache Ablenker, Glossar, Abschlussaufgabe, keine Fotoeingabe. Bewusst so: die Website-Rückmeldung nennt nach dem ersten Fehler den kürzesten Weg (so vom Orchestrator gewünscht).
 
+**Nachprüfung der geänderten Seiten (beide Prüfer):** behoben: Eingabetaste im Suchfeld gab die Aufgabe ab, Quellenzeile und Jahr der Infografik kamen nicht an, zweideutige Beiträge, Mindmap-Rückmeldung, Zeilenumbrüche, verratene offene Aufgaben. Offen und bewusst so: Zuordnen und Ordnen nennen nur die Anzahl (Vorlage); Website-Suche gelingt mit einem Wort.
+
 ## Explore
 
 <!--
