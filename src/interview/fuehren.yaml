@@ -6,9 +6,14 @@ scope: |
   Im Interview hört man zu, fragt nach, wenn etwas unklar oder unvollständig ist, und bleibt höflich. Eine gute
   Nachfrage zielt auf das, was noch fehlt, und führt nicht schon zur Antwort.
 blocks:
+  - type: text
+    text: |
+      Deine Fragen stehen. Im echten Gespräch kommt aber selten die fertige Antwort: „Ach, da ist so einiges los.“ Mit so
+      einem Satz kannst du im Referat nichts anfangen. Dann musst du im richtigen Moment noch einmal fragen, so wie du auch
+      bei Freunden nachfragst, wenn sie nur halb erzählen.
   - type: section
-    id: einstieg
-    title: Zuhören, dann nachfragen
+    id: fund
+    title: „Nicht leicht“
     blocks:
       - type: single-choice
         id: fu-einstieg
@@ -29,24 +34,20 @@ blocks:
         explanation: Nachfragen holt, was noch fehlt.
   - type: section
     id: regel
-    title: Gute Nachfragen
+    title: Frag nach dem, was fehlt
     blocks:
+      - type: text
+        text: |
+          „Die Biber haben es nicht leicht“ klingt nach etwas, sagt aber nicht, was. Die gute Antwort darauf ist eine
+          **Nachfrage** nach genau diesem Loch. Je nachdem, was fehlt, klingt sie anders. Ist die Antwort zu allgemein,
+          fragst du: „Was meinen Sie genau mit …?“ Fehlt ein Beispiel, bittest du darum. Braucht sie eine Zahl, fragst du
+          nach ungefähr wie viel. Sagt jemand nicht, woher er etwas weiß, fragst du danach. Und frag so, dass die Person
+          frei antworten kann: „Sie finden das doch schlimm, oder?“ nimmt ihr das ab.
+
+          **Merke: Frag nach dem, was noch fehlt, und leg nichts in den Mund.**
       - type: definition
         term: Nachfrage
         explanation: "Eine weitere Frage, die klärt, was in einer Antwort noch fehlt oder unklar ist."
-      - type: table
-        caption: Wenn die Antwort …
-        header: [Wenn, Dann frag]
-        rows:
-          - ["zu allgemein ist", "Was meinen Sie genau mit …?"]
-          - ["kein Beispiel hat", "Haben Sie ein Beispiel?"]
-          - ["eine Zahl braucht", "Wie viele sind das ungefähr?"]
-          - ["nicht sagt, woher", "Woher wissen Sie das?"]
-      - type: note
-        title: Typischer Fehler
-        blocks:
-          - type: text
-            text: "Suggestivfragen wie „Sie finden das doch auch schlimm, oder?“ legen die Antwort fest."
   - type: section
     id: uebung
     title: Führe das Gespräch
@@ -159,12 +160,22 @@ blocks:
           - "Frau Dorn: „Die Ränder sind noch scharf und feucht.“"
         explanation: Jede Nachfrage knüpft an die letzte Antwort an.
       - type: open-task
-        answer: [text]
         id: fu-nachfrage
-        task: "Herr Weide sagt: „Früher war der Fluss anders.“ Schreib zwei Nachfragen, die klären, was er meint."
+        answer: [text]
+        task: |
+          Du interviewst Herrn Brink, einen Angler. Er sagt:
+
+          „Seit dem Sommer ist am Ufer einiges los. Manche machen da, was sie wollen. Und die Biber sind sowieso überall.“
+
+          Schreib zu jedem der drei Sätze eine höfliche Nachfrage und sag, was sie klären soll.
         points:
-          - { text: "Eine Nachfrage zielt auf „anders“: was, wie oder woran.", source: /interview/fuehren/#regel }
-          - { text: "Keine Nachfrage legt die Antwort schon fest.", source: /interview/fuehren/#regel }
-          - { text: "Höflich mit „Sie“.", kind: form }
+          - text: "Zu „einiges los“ frage ich, was genau seit dem Sommer passiert, mit einem Beispiel."
+            source: /interview/fuehren/#regel
+          - text: "Zu „manche“ frage ich, wer gemeint ist und was diese Leute tun."
+            source: /interview/fuehren/#regel
+          - text: "Zu „überall“ frage ich, wo oder wie viele und woher er das weiß."
+            source: /interview/fuehren/#regel
+          - text: "Keine meiner Nachfragen gibt die Antwort vor, etwa „Das sind doch die Kanufahrer, oder?“."
+            source: /interview/fuehren/#regel
         solution: |
-          Was war damals anders am Fluss? Können Sie ein Beispiel nennen, das Sie selbst erlebt haben?
+          „Was genau ist seit dem Sommer los? Haben Sie ein Beispiel?“ Damit erfahre ich, was er meint. „Wen meinen Sie mit ‚manche‘, und was tun die?“ Damit weiß ich, über wen er spricht. „Wo haben Sie die Biber gesehen, und wie viele waren es?“ So merke ich, ob er das selbst gesehen hat.

@@ -1,16 +1,30 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
 title: Fragen vorbereiten
-description: Offene und geschlossene Fragen unterscheiden und ordnen.
+description: Offene und geschlossene Fragen unterscheiden, Vorgaben erkennen und ordnen.
 competencies: [interview]
 scope: |
   Vor dem Interview steht das Ziel: Was will ich wissen? Offene Fragen laden zum Erzählen ein, geschlossene Fragen
-  lassen sich mit Ja, Nein, einem Wort oder einer Zahl beantworten. Man beginnt mit einer leichten Frage, geht vom Allgemeinen zum
-  Besonderen und schließt mit einer offenen Schlussfrage.
+  lassen sich mit Ja, Nein, einem Wort oder einer Zahl beantworten. Davon unabhängig kann jede Frage eine Antwort
+  vorgeben (Suggestivfrage). Man beginnt mit einer leichten Frage, geht vom Allgemeinen zum Besonderen und schließt mit
+  einer offenen Schlussfrage.
 blocks:
+  - type: text
+    text: |
+      Du hast gelesen, gemessen und gezeichnet. Manches steht aber nirgends, zum Beispiel wie es morgens am Fluss wirklich
+      ist. Das weiß ein Mensch, den du fragst. Ein Interview ist schnell vorbei, wenn die Fragen nur ein Ja holen. Das
+      kennst du auch von „Wie war’s?“, „Gut.“.
   - type: section
-    id: einstieg
-    title: Zwei Fragen, zwei Antworten
+    id: fund
+    title: Zwei Antworten
     blocks:
+      - type: text
+        text: |
+          Zweimal dieselbe Frau Dorn vom Flussamt (ausgedacht):
+
+          „Arbeiten Sie gern am Fluss?“ – „Ja.“
+
+          „Wie sieht Ihr Tag am Fluss aus?“ – „Um sieben lese ich die Messlatte ab, danach gehe ich die Ufer entlang und
+          zähle, was ich sehe …“
       - type: single-choice
         id: fg-einstieg
         text: "Du willst für dein Referat etwas vom Alltag am Fluss erfahren. Welche Frage bringt dir am meisten?"
@@ -30,39 +44,34 @@ blocks:
         explanation: "Offene Fragen bringen Erzählungen. Ein W-Wort allein genügt nicht."
   - type: section
     id: regel
-    title: Offen, geschlossen und die Reihenfolge
+    title: Was eine Frage mit der Antwort macht
     blocks:
+      - type: text
+        text: |
+          Die erste Frage lässt Platz für ein Wort, die zweite für eine Geschichte. Das ist der Unterschied zwischen
+          **geschlossen** und **offen**. Stell dir die kürzeste höfliche Antwort vor: Reicht ein Ja, ein Wort oder eine
+          Zahl, ist die Frage geschlossen. Ein Fragewort hilft dabei nicht immer, denn „Seit wann …?“ braucht nur eine Zahl.
+
+          Ganz unabhängig davon kann eine Frage auch eine Antwort **vorgeben**. „Sie finden doch auch, dass Biber nerven,
+          oder?“ ist geschlossen und gibt vor. „Warum ist die Flusse so schrecklich gefährlich?“ ist offen und gibt trotzdem
+          vor. Darum prüfst du jede Frage zweimal: Was kann man antworten, und was lege ich schon hinein?
+
+          Die Reihenfolge ist wie bei einem Gespräch: erst leicht, dann allgemein, dann genau, zum Schluss offen für alles,
+          was die Person noch sagen will.
+
+          **Merke: Frag offen, und leg keine Antwort in die Frage.**
+      - type: definition
+        term: Offene Frage
+        explanation: "Eine Frage, auf die ein Ja, ein Nein, ein Wort oder eine Zahl nicht reicht."
       - type: definition
         term: Geschlossene Frage
         explanation: "Eine Frage, auf die ein Ja, ein Nein, ein Wort oder eine Zahl reicht."
       - type: definition
         term: Suggestivfrage
         explanation: "Eine Frage, die die Antwort schon vorgibt, etwa „Sie finden doch auch …, oder?“"
-      - type: definition
-        term: Offene Frage
-        explanation: "Eine Frage, auf die ein Ja, ein Nein, ein Wort oder eine Zahl nicht reicht."
-      - type: table
-        caption: Zwei Arten
-        header: [Art, Erkennungsprobe]
-        rows:
-          - [offen, "Die Antwort braucht Erzählen. Oft mit Wie, Was, Warum."]
-          - [geschlossen, "Ja, Nein, ein Wort oder eine Zahl reichen."]
-      - type: note
-        title: Probe
-        blocks:
-          - type: text
-            text: Stell dir die kürzeste höfliche Antwort vor. Ist sie ein Wort oder eine Zahl, ist die Frage geschlossen.
-      - type: table
-        caption: Reihenfolge im Gespräch
-        header: [Teil, Beispiel]
-        rows:
-          - [leichter Einstieg, "Seit wann arbeiten Sie hier?"]
-          - [allgemein, "Was passiert am Fluss?"]
-          - [genauer, "Wie zählen Sie die Biber?"]
-          - [Schluss, "Was möchten Sie noch sagen?"]
   - type: section
     id: uebung
-    title: Sortiere und ordne
+    title: Prüfe und verbessere
     blocks:
       - type: vue-component
         id: fg-sortieren
@@ -87,15 +96,6 @@ blocks:
                 seed: 1,
                 answer: { "o6": "zu", "o2": "offen", "z1": "zu", "o5": "offen", "o4": "offen", "g1": "offen" },
               }
-      - type: ordering
-        id: fg-ordnen
-        text: "Bring die vier Fragen an Frau Dorn in eine gute Reihenfolge für das Gespräch."
-        items:
-          - "Seit wann arbeiten Sie beim Flussamt?"
-          - "Was geschieht im Lauf eines Jahres am Fluss?"
-          - "Woran erkennen Sie, dass ein Biberrevier bewohnt ist?"
-          - "Was sollten wir unbedingt noch wissen?"
-        explanation: Leichter Einstieg, dann allgemein, dann genauer, zum Schluss offen für alles Weitere.
       - type: single-choice
         id: fg-umbauen
         text: "„Ist die Flusse gefährlich?“ Wie wird daraus eine offene Frage, die nichts vorgibt?"
@@ -113,14 +113,36 @@ blocks:
             correct: false
             info: "Ein Ortsname reicht."
         explanation: "Offen ist eine Frage, die zum Erzählen bringt und nichts vorgibt."
+      - type: ordering
+        id: fg-ordnen
+        text: "Bring die vier Fragen an Frau Dorn in eine gute Reihenfolge für das Gespräch."
+        items:
+          - "Seit wann arbeiten Sie beim Flussamt?"
+          - "Was geschieht im Lauf eines Jahres am Fluss?"
+          - "Woran erkennen Sie, dass ein Biberrevier bewohnt ist?"
+          - "Was sollten wir unbedingt noch wissen?"
+        explanation: Leichter Einstieg, dann allgemein, dann genauer, zum Schluss offen für alles Weitere.
       - type: open-task
-        answer: [text]
         id: fg-eigene
-        task: "Du willst Herrn Weide nach seiner Arbeit am Wasser fragen. Schreib drei Fragen in der richtigen Reihenfolge: eine leichte zum Einstieg, eine offene zu seiner Arbeit, eine Schlussfrage."
+        answer: [text]
+        task: |
+          Nele will Frau Dorn interviewen. Ihr Ziel: herausfinden, **wie man Biber zählt**. Sie schickt dir ihren Entwurf und
+          fragt: „Geht das so?“
+
+          1. „Sie finden doch auch, dass Biber süß sind?“
+          2. „Arbeiten Sie gern beim Flussamt?“
+          3. „Gibt es hier viele Biber?“
+
+          Schreib Nele drei bessere Fragen in der richtigen Reihenfolge und sag zu jeder ihrer Fragen, was daran nicht
+          klappt.
         points:
-          - { text: "Drei Fragen in der Folge Einstieg, Hauptfrage, Schluss.", source: /interview/fragen/#regel }
-          - { text: "Mindestens die Hauptfrage ist offen.", source: /interview/fragen/#regel }
-          - { text: "Höflich mit „Sie“ formuliert.", kind: form }
+          - text: "Frage 1 gibt die Antwort vor und gehört gestrichen oder neutral gefragt."
+            source: /interview/fragen/#regel
+          - text: "Frage 2 und 3 sind geschlossen, und Frage 2 hat nichts mit dem Zählen zu tun."
+            source: /interview/fragen/#regel
+          - text: "Meine Hauptfrage ist offen und fragt nach dem Zählen, etwa „Wie gehen Sie vor, wenn Sie Biber zählen?“."
+            source: /interview/fragen/#regel
+          - text: "Meine Reihenfolge ist: leichter Einstieg, offene Hauptfrage, offene Schlussfrage."
+            source: /interview/fragen/#regel
         solution: |
-          Seit wann lesen Sie die Messlatte ab? Wie läuft ein Morgen am Fluss bei Ihnen ab? Was sollten wir unbedingt noch
-          wissen?
+          Frage 1 legt die Antwort fest, lass sie weg. Frage 2 bringt nur ein Ja und geht nicht ums Zählen, Frage 3 bringt nur „ja“ oder „eher viele“. Besser: „Seit wann arbeiten Sie beim Flussamt?“, dann „Wie gehen Sie vor, wenn Sie Biber zählen?“ und zum Schluss „Was sollten wir noch wissen?“

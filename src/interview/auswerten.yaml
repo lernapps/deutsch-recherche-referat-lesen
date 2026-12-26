@@ -8,9 +8,14 @@ scope: |
   sie, und woher weiß sie das? Eigene Erfahrung ist gut für das, was sie selbst erlebt hat; allgemeine Behauptungen
   prüft man mit einer zweiten Quelle.
 blocks:
+  - type: text
+    text: |
+      Das Gespräch ist vorbei, und deine Notizen sind voll. Im Referat willst du sagen, was Frau Dorn gesagt hat. Stellst du
+      ihr dabei Worte in den Mund, die sie nie gesagt hat, kann sie sich zu Recht ärgern, und genauso würdest du dich
+      ärgern, wenn jemand deine Sätze verdreht.
   - type: section
-    id: einstieg
-    title: Zitat oder nicht?
+    id: fund
+    title: Was steht in Anführungszeichen?
     blocks:
       - type: single-choice
         id: aw-einstieg
@@ -31,28 +36,22 @@ blocks:
         explanation: Ein Zitat ist genau, steht in Anführungszeichen und nennt die Person.
   - type: section
     id: regel
-    title: Zitat und Quelle
+    title: Zitieren und prüfen
     blocks:
+      - type: text
+        text: |
+          Anführungszeichen versprechen: Genau so hat es die Person gesagt. Schon ein fehlendes Wort bricht das Versprechen.
+          Willst du nur den Inhalt weitergeben, lässt du die Zeichen weg und schreibst „laut Frau Dorn …“. Beides nennt die
+          Person.
+
+          Außerdem ist die Person eine Quelle. Frag: Wer ist sie, und woher weiß sie das? Was sie selbst gesehen oder gezählt
+          hat, darfst du als ihre Erfahrung berichten. Spricht sie über alle Biber oder über Dinge, die sie nur gehört hat,
+          braucht es eine zweite Quelle.
+
+          **Merke: In Anführungszeichen steht nur, was wirklich gesagt wurde. Und jede Aussage hat eine Herkunft.**
       - type: definition
         term: Zitat
         explanation: "Die genauen Wörter einer Person, in Anführungszeichen und mit ihrem Namen."
-      - type: table
-        caption: Zwei Arten, etwas weiterzugeben
-        header: [Art, So geht es]
-        rows:
-          - ["wörtlich", "Genau die Wörter der Person, in Anführungszeichen, mit Namen"]
-          - ["sinngemäß", "In deinen Worten, ohne Anführungszeichen, mit Namen, zum Beispiel mit „laut …“"]
-      - type: table
-        caption: Zwei Fragen an die Person
-        header: [Frage, Worauf du achtest]
-        rows:
-          - ["**Wer?**", "Name und Fachbezug: Beruf oder Aufgabe passen zum Thema"]
-          - ["**Belege?**", "Hat sie selbst gezählt, gemessen oder nachgelesen? Oder selbst erlebt?"]
-      - type: note
-        title: Merke
-        blocks:
-          - type: text
-            text: Selbst Erlebtes darfst du berichten. Sagt jemand etwas über alle Biber, prüf es mit einer zweiten Quelle.
   - type: section
     id: uebung
     title: Werte aus
@@ -91,18 +90,26 @@ blocks:
             info: Das sagt nichts über heute.
         explanation: Frag bei jeder Notiz, woher die Person es weiß und von wann es ist.
       - type: open-task
-        answer: [text]
         id: aw-zitat
-        task: "Aus dem Gespräch: „Biber sind fleißig, aber scheu. Ich habe sie oft erst in der Dämmerung gesehen“, sagte Herr Weide. Schreib zwei Sätze für dein Referat: einen mit wörtlichem Zitat und einen sinngemäß."
+        answer: [text]
+        task: |
+          Pia hat in eure Notizen geschrieben: „Frau Dorn sagt: ‚Es gibt zwölf Biber, und es werden mehr.‘“ Außerdem will sie
+          sagen: „Die Biber fressen alle Fische.“
+
+          So stand es im Gespräch:
+
+          - Frau Dorn: „Bei der Zählung im März waren es zwölf Biber. Ich glaube, es werden mehr.“
+          - Herr Brink: „Die fressen alle Fische, hat mir einer erzählt.“
+
+          Schreib Pia, was an beiden Sätzen nicht geht, und gib ihr einen richtigen Satz mit Zitat.
         points:
-          - {
-              text: "Das wörtliche Zitat ist genau und steht in Anführungszeichen.",
-              source: /interview/auswerten/#einstieg,
-            }
-          - {
-              text: "Die sinngemäße Wiedergabe hat keine Anführungszeichen und bleibt bei dem, was er gesagt hat.",
-              source: /interview/auswerten/#regel,
-            }
-          - { text: "Beide Sätze nennen Herrn Weide.", kind: form }
+          - text: "Das Zitat ist nicht wörtlich: So hat Frau Dorn es nicht gesagt, in Anführungszeichen stehen nur ihre Wörter."
+            source: /interview/auswerten/#regel
+          - text: "„Es werden mehr“ ist eine Vermutung von Frau Dorn („Ich glaube“), keine gezählte Tatsache."
+            source: /interview/auswerten/#regel
+          - text: "Herr Brink hat es nur gehört, darum kommt die Sache mit den Fischen ohne zweite Quelle nicht ins Referat."
+            source: /interview/auswerten/#regel
+          - text: "Mein Zitat ist genau und nennt Frau Dorn, etwa mit „im März“."
+            source: /interview/auswerten/#regel
         solution: |
-          Herr Weide sagt: „Biber sind fleißig, aber scheu.“ Er berichtet, er habe sie oft erst in der Dämmerung gesehen.
+          Pia, so hat Frau Dorn es nicht gesagt, und „es werden mehr“ vermutet sie nur. Nimm: Frau Dorn vom Flussamt sagt: „Bei der Zählung im März waren es zwölf Biber.“ Die Sache mit den Fischen hat Herr Brink nur gehört, die lassen wir weg, bis wir sie geprüft haben.

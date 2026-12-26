@@ -139,7 +139,7 @@ page, which a link. -->
 - [x] tiefer-lesen: Wiederholung, zwischen-den-zeilen und vergleichen
 - [x] infografiken: Wiederholung, ablesen und aussage
 - [x] visualisieren: mindmap und skizze
-- [ ] interview: Wiederholung, fragen, fuehren, auswerten
+- [x] interview: Wiederholung, fragen, fuehren, auswerten
 - [ ] referat: Wiederholung, sammeln, gliedern, vortragen
 - [ ] privatsphaere: Wiederholung, oeffentlich und beitraege
 <!-- tasks: slices (7 added): one per competency, as written in Plan -->
