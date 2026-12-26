@@ -3,12 +3,16 @@ title: Die passende Skizze
 description: Mindmap, Ursache und Folge oder zeitliche Abfolge wählen.
 competencies: [textinhalt-visualisieren]
 scope: |
-  Die Form der Skizze hängt vom Text ab: Eine Mindmap ordnet Teile eines Themas. Pfeile von Ursache zu Folge zeigen,
-  warum etwas geschieht. Eine Reihe von Pfeilen zeigt die zeitliche Abfolge.
+  Eine Strukturskizze zeigt, wie Aussagen zusammenhängen. Die Form hängt vom Text ab: Eine Mindmap ordnet Teile eines
+  Themas. Pfeile von Ursache zu Folge zeigen, warum etwas geschieht. Eine Reihe von Pfeilen zeigt die zeitliche Abfolge.
 blocks:
+  - type: text
+    text: |
+      Die Mindmap ordnet Teile. Manche Texte sagen aber etwas anderes: warum der Uferweg gesperrt ist oder was man
+      nacheinander tun muss, um ein Boot zu bekommen. Zeichnest du das als Mindmap, verlierst du gerade das Wichtige.
   - type: section
-    id: einstieg
-    title: Teile oder Pfeile?
+    id: fund
+    title: Passt eine Mindmap?
     blocks:
       - type: single-choice
         id: sk-wahl
@@ -29,26 +33,21 @@ blocks:
         explanation: "Die Skizze zeigt, wie die Aussagen zusammenhängen."
   - type: section
     id: regel
-    title: Drei Formen
+    title: Die Skizze folgt dem Text
     blocks:
+      - type: text
+        text: |
+          In dem Beispiel bewirkt jeder Schritt den nächsten: Regen fällt, deshalb steigt der Fluss, deshalb wird der Weg
+          gesperrt. Ein Zusammenhang wie dieser braucht **Pfeile**, keine Äste. Alle diese Zeichnungen heißen
+          **Strukturskizzen**, und auch die Mindmap ist eine. Die Form wählst du danach, wie die Sätze zusammenhängen.
+          Nennt der Text Teile und Beispiele eines Themas, passt die Mindmap. Sagt er „weil“, „deshalb“ oder „dadurch“,
+          zeichnest du von der Ursache zur Folge. Geht es um Schritte mit „erst“, „dann“ oder „wenn … erledigt ist“,
+          zeichnest du eine Abfolge. Fehlen solche Wörter, fragst du: Macht das eine das andere, oder kommt es nur danach?
+
+          **Merke: Erst fragen: Teile, Ursache oder Reihenfolge? Dann zeichnen.**
       - type: definition
         term: Strukturskizze
         explanation: "Eine Zeichnung mit Stichwörtern und Linien oder Pfeilen, die zeigt, wie Aussagen zusammenhängen."
-      - type: table
-        caption: Welche Form wann?
-        header: [Im Text steht, Skizze]
-        rows:
-          - ["Teile und Beispiele eines Themas", "Mindmap"]
-          - ["„weil“, „deshalb“, „dadurch“", "Ursache → Folge"]
-          - ["„zuerst“, „dann“, „zum Schluss“", "Abfolge von Schritten"]
-      - type: example
-        title: Beispiel und Gegenbeispiel
-        blocks:
-          - type: text
-            text: |
-              „Die Brücke ist nass, deshalb ist sie glatt.“ → Pfeil: nass → glatt.
-
-              „Die Brücke hat drei Bögen und ein Geländer.“ Hier bewirkt nichts etwas: Das sind Teile, also Mindmap.
   - type: section
     id: uebung
     title: Skizziere
@@ -90,18 +89,22 @@ blocks:
         explanation: Die Reihenfolge der Sätze ist nicht immer die Reihenfolge des Geschehens.
       - type: open-task
         id: sk-referat
-        task: "Zeichne auf Papier eine Skizze zu diesem Text, wähle die Form selbst und schreib unten die Stichwörter auf: „Der Teichgleiter frisst Wasserlinsen. Er baut Nester aus Schilf. Die Jungen sind gestreift. Seine Flügel sind schmal, sein Schnabel ist blau.“ Nutze die Skizze dann als Gliederung für dein Referat."
         answer: [text]
+        task: |
+          Herr Weide schreibt eurer Gruppe. Nele war nicht dabei und fragt: „Kannst du mir das kurz skizzieren?“
+
+          „Gestern hat der Regen den Steg glitschig gemacht, deshalb haben wir ihn gesperrt. Wenn ihr ein Boot wollt: erst
+          die Weste holen, dann unterschreiben, dann einsteigen. Zum Steg gehören übrigens drei Bretter, zwei Pfosten und ein
+          Geländer.“
+
+          Skizziere die drei Teile der Nachricht für Nele, jeden in seiner Form. Schreib Pfeile als „→“ und sag zu jeder
+          Form in ein paar Wörtern, warum.
         points:
-          - {
-              text: "Form passt: Mindmap, weil der Text Teile eines Themas nennt.",
-              source: /visualisieren/skizze/#regel,
-            }
-          - {
-              text: "Oberbegriffe wie Nahrung, Junge und Aussehen stehen über den Einzelheiten.",
-              source: /visualisieren/mindmap/#regel,
-            }
-          - { text: "Nur Stichwörter, keine ganzen Sätze.", kind: form }
+          - text: "Regen → Steg glitschig → Steg gesperrt, weil eins das andere bewirkt („deshalb“)."
+            source: /visualisieren/skizze/#regel
+          - text: "Weste holen → unterschreiben → einsteigen, weil es Schritte nacheinander sind („erst, dann“)."
+            source: /visualisieren/skizze/#regel
+          - text: "Der Steg als Mindmap mit Bretter, Pfosten und Geländer, weil es Teile sind und nichts etwas bewirkt."
+            source: /visualisieren/skizze/#regel
         solution: |
-          Mitte: Teichgleiter. Äste: Nahrung (Wasserlinsen), Junge (gestreift), Nest (aus Schilf), Aussehen (schmale Flügel,
-          blauer Schnabel). Für das Referat werden aus den Ästen die drei Punkte des Hauptteils.
+          Ursache und Folge: Regen → glitschig → gesperrt („deshalb“). Abfolge: Weste → unterschreiben → einsteigen („erst, dann“). Mindmap: Steg in der Mitte, Äste Bretter (drei), Pfosten (zwei) und Geländer, denn das sind Teile.

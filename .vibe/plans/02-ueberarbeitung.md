@@ -138,7 +138,7 @@ page, which a link. -->
 - [x] websites: Wiederholung Anschluss, zurechtfinden und pruefen nach Nachtrag 7
 - [x] tiefer-lesen: Wiederholung, zwischen-den-zeilen und vergleichen
 - [x] infografiken: Wiederholung, ablesen und aussage
-- [ ] visualisieren: mindmap und skizze
+- [x] visualisieren: mindmap und skizze
 - [ ] interview: Wiederholung, fragen, fuehren, auswerten
 - [ ] referat: Wiederholung, sammeln, gliedern, vortragen
 - [ ] privatsphaere: Wiederholung, oeffentlich und beitraege
