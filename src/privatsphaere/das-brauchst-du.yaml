@@ -10,7 +10,8 @@ scope: |
 blocks:
   - type: text
     text: |
-      Kannst du das schon? Ich kann sagen, wozu ich ein Medium nutze.
+      Nach dem Vortrag gibt es Bilder und vielleicht Lust, sie zu teilen. Bevor du etwas ins Netz stellst, lohnt die Frage:
+      Wozu eigentlich? Kannst du das schon? Ich kann sagen, wozu ich ein Medium nutze.
   - type: table
     caption: Wozu man ein Medium nutzt
     header: [Zweck, Beispiel]

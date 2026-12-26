@@ -141,7 +141,7 @@ page, which a link. -->
 - [x] visualisieren: mindmap und skizze
 - [x] interview: Wiederholung, fragen, fuehren, auswerten
 - [x] referat: Wiederholung, sammeln, gliedern, vortragen
-- [ ] privatsphaere: Wiederholung, oeffentlich und beitraege
+- [x] privatsphaere: Wiederholung, oeffentlich und beitraege
 <!-- tasks: slices (7 added): one per competency, as written in Plan -->
 - [ ] A new pattern: load skill `lernapps-learner-check`, do its learner check on the page. Fix what it finds.
 - [ ] Do the learner check of skill `lernapps-learner-check` on each new or changed chapter or round, with its
