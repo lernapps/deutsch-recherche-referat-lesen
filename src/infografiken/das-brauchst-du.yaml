@@ -10,7 +10,9 @@ scope: |
 blocks:
   - type: text
     text: |
-      Kannst du das schon? Ich kann aus einem Säulendiagramm einen Wert ablesen und sagen, was er zählt.
+      Du hast Texte verglichen. In deinem Referat kommen auch Zahlen vor, und die stehen oft als Säulen in einem Bild.
+      Damit du sie richtig weitergibst, musst du ein Diagramm lesen können. Kannst du das schon? Ich kann aus einem
+      Säulendiagramm einen Wert ablesen und sagen, was er zählt.
   - type: table
     caption: Ein Diagramm in drei Schritten
     header: [Schritt, Frage]

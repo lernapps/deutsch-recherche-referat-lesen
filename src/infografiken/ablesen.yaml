@@ -3,59 +3,70 @@ title: Teile einer Infografik
 description: Werte ablesen und zwei Teile einer Infografik verknüpfen.
 competencies: [infografiken-auswerten]
 scope: |
-  Eine Infografik besteht aus Titel, Diagramm, Zeichen (Piktogrammen), kurzem Text und Quellenzeile. Ein Wert steht an
-  einer Stelle. Manche Fragen brauchen zwei Teile: zum Beispiel den Text und eine Säule.
+  Eine Infografik besteht aus Titel, Diagramm, Zeichen (Piktogrammen), kurzem Text und Quellenzeile. Jeder Teil sagt
+  etwas anderes. Manche Fragen kann man erst mit zwei Teilen beantworten, zum Beispiel mit dem Text und einer Säule.
 blocks:
+  - type: text
+    text: |
+      Du hast Texte verglichen. Zahlen stehen aber oft nicht in Sätzen, sondern in Bildern mit Säulen, zum Beispiel in
+      der Zeitung oder auf einem Aushang zum Vereinsfest. Wer nur eine Säule anschaut, sagt leicht etwas Falsches. Für
+      dein Referat musst du wissen, was die Zahl wirklich zählt.
   - type: section
-    id: einstieg
-    title: Zwei Teile, eine Antwort
+    id: fund
+    title: Eine Säule und ein Satz
     blocks:
       - type: single-choice
         id: ig-einstieg
-        text: "Unter einer Grafik steht: „2024 war jede zweite Gummiente gelb.“ Du willst wissen, wie viele gelbe Enten es 2024 waren. Was brauchst du?"
+        text: "Du willst wissen, wie viele gelbe Gummienten 2024 im Rennen waren. Was brauchst du?"
+        material:
+          - type: table
+            caption: Gummienten im Flussrennen (ausgedacht)
+            header: [Jahr, Höhe der Säule]
+            rows:
+              - ["2023", "10"]
+              - ["2024", "14"]
+          - type: text
+            text: "Unter dem Diagramm steht: „2024 war jede zweite Gummiente gelb.“"
         options:
-          - text: Nur den Satz unter der Grafik, denn dort steht die Zahl.
+          - text: Nur den Satz unter dem Diagramm, denn dort steht das Jahr.
             correct: false
-            info: Der Satz sagt einen Anteil, keine Anzahl.
+            info: Der Satz nennt einen Anteil, aber nicht, wie viele Enten es waren.
           - text: Den Satz und die Säule für 2024, beide zusammen.
             correct: true
             info: Die Säule sagt, wie viele Enten es waren. Der Satz sagt, welcher Teil davon gelb war.
-          - text: Nur die Säule für 2024, denn sie zählt alles.
+          - text: Nur die Säule für 2024, denn sie zählt alle Enten.
             correct: false
             info: Die Säule zählt alle Enten, nicht nur die gelben.
-          - text: Die Quellenzeile, weil dort jede Zahl steht.
+          - text: Beide Säulen, damit man die zwei Jahre zusammenzählt.
             correct: false
-            info: Die Quellenzeile sagt, wer gezählt hat.
-        explanation: Erst beide Teile zusammen geben die Antwort.
+            info: Gefragt ist nur nach 2024.
+        explanation: Weder die Säule noch der Satz allein genügt. Zusammen ergeben sie die Antwort.
   - type: section
     id: regel
-    title: Die Teile
+    title: Jeder Teil hat seine Aufgabe
     blocks:
+      - type: text
+        text: |
+          Du konntest die Frage nicht mit einem Blick beantworten, weil eine **Infografik** die Antworten auf mehrere
+          Teile verteilt. Der **Titel** sagt, worum es geht. Die Säulen im **Diagramm** zeigen Werte, die du vergleichen
+          kannst. Manchmal steht eine Menge auch als **Piktogramme** da, und die Erklärung daneben sagt, für wie viel ein
+          Zeichen steht. Ein kurzer Text nennt eine Besonderheit, oft zu einem Jahr. Die **Quellenzeile** unten sagt, wer
+          die Zahlen erhoben hat.
+
+          Frag dich deshalb zuerst: Wo steht, was ich suche? Oft brauchst du zwei Teile. Sind drei Zeichen zu sehen und
+          steht eines für 2, zeigt die Reihe 6. Die Säule mit Höhe 6 gehört dann zum selben Jahr.
+
+          **Merke: Lies erst, welcher Teil was sagt, und verbinde dann.**
       - type: definition
         term: Infografik
         explanation: "Titel, Diagramm, Zeichen und kurzer Text, die zusammen über ein Thema informieren."
       - type: definition
-        term: Quellenzeile
-        explanation: "Die Zeile unter einer Grafik, die sagt, woher die Zahlen stammen."
-      - type: definition
         term: Piktogramm
-        explanation: "Ein kleines Bild, das für eine Menge steht. Die Legende sagt, für wie viel."
-      - type: table
-        caption: Was steht wo?
-        header: [Teil, Das findest du dort]
-        rows:
-          - [Titel, "das Thema"]
-          - [Diagramm, "Werte zum Vergleichen"]
-          - [Zeichen, "eine Menge in Bildern, mit Angabe, wofür ein Zeichen steht"]
-          - [Text, "eine Besonderheit, oft zu einem Jahr"]
-          - [Quellenzeile, "wer die Zahlen erhoben hat und wann"]
-      - type: example
-        title: "Beispiel: verbinden"
-        blocks:
-          - type: text
-            text: |
-              Zeichen: „■ ■ ■“, ein Zeichen steht für 2. Das sind 6. Im Diagramm hat nur die Säule für 2023 die Höhe 6.
-              Also zeigt die Reihe das Jahr 2023.
+        explanation: "Ein kleines Bild, das für eine Menge steht. Die Erklärung daneben sagt, für wie viel."
+  - type: section
+    id: uebung
+    title: Lies und verbinde
+    blocks:
       - type: matching
         id: ig-teile
         text: Du hast eine Infografik über Störche. Wo findest du die Antwort?
@@ -69,12 +80,8 @@ blocks:
           - left: Wer hat die Störche gezählt?
             right: Quellenzeile
         explanation: Jeder Teil hat eine Aufgabe. Erst wenn du sie kennst, suchst du gezielt.
-  - type: section
-    id: uebung
-    title: Lies und verbinde
-    blocks:
       - type: text
-        text: "Zuerst: Lies einen Wert aus **einem** Teil."
+        text: "Lies zuerst einen Wert aus **einem** Teil."
       - type: vue-component
         id: ig-ablesen
         component: InfografikLeser
@@ -103,10 +110,28 @@ blocks:
             - { seed: 1, answer: "2022" }
       - type: open-task
         id: ig-offen
-        task: "Eine Infografik zeigt eine Säule je Jahr für gezählte Störche und darunter den Satz „2024 war jeder zweite Storch ein Jungtier.“ Schreib auf, wie du herausfindest, wie viele Jungtiere es 2024 waren."
         answer: [text]
+        task: |
+          Jonas will in sein Referat schreiben: „2025 gab es 18 Jungstörche.“ Er hat sich dabei die Infografik unten
+          angeschaut.
+
+          Schreib Jonas, ob sein Satz stimmt, und wenn nicht, welchen Satz er besser nimmt. Erkläre ihm, wie du auf die
+          Zahl kommst.
+        material:
+          - type: table
+            caption: Gezählte Störche in Flussdorf (ausgedacht)
+            header: [Jahr, Höhe der Säule]
+            rows:
+              - ["2024", "12"]
+              - ["2025", "18"]
+          - type: text
+            text: "Unter dem Diagramm: „2025 war jeder dritte Storch ein Jungtier.“ Quellenzeile: „Zählung der Naturschutzgruppe, 2025.“"
         points:
-          - { text: "Du liest zuerst die Säule für 2024 ab.", source: /infografiken/ablesen/#regel }
-          - { text: "Du nimmst den Satz dazu und halbierst den Wert.", source: /infografiken/ablesen/#regel }
+          - text: "Jonas’ Satz stimmt nicht: 18 sind alle gezählten Störche 2025, nicht nur die Jungen."
+            source: /infografiken/ablesen/#regel
+          - text: "Ich habe die Säule für 2025 und den Satz verbunden: ein Drittel von 18 sind 6 Jungstörche."
+            source: /infografiken/ablesen/#regel
+          - text: "Mein neuer Satz nennt die 6 Jungstörche, das Jahr 2025 und wer gezählt hat."
+            source: /infografiken/ablesen/#regel
         solution: |
-          Ich lese die Höhe der Säule für 2024 ab. Der Satz sagt, dass die Hälfte Jungtiere waren. Also halbiere ich die Zahl.
+          Dein Satz stimmt nicht, Jonas. 18 ist die Zahl aller Störche 2025. Jeder dritte davon war ein Jungtier, und ein Drittel von 18 sind 6. Schreib lieber: „2025 zählte die Naturschutzgruppe 18 Störche, 6 davon waren Jungtiere.“
