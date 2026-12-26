@@ -5,11 +5,17 @@ competencies: [privatsphaere-im-netz]
 scope: |
   In sozialen Netzwerken legt man fest, wer etwas sieht: die Freundesliste oder alle. Manches teilt man nicht
   öffentlich (Adresse, Telefonnummer, Standort, Abwesenheit). Fotos, auf denen andere zu erkennen sind, teilt man nur,
-  wenn sie zugestimmt haben. Was geteilt ist, kann gespeichert und weitergeleitet werden.
+  wenn sie zugestimmt haben. Ein Bild kann beides betreffen, zum Beispiel wenn es andere zeigt und den Ort verrät. Was
+  geteilt ist, kann gespeichert und weitergeleitet werden.
 blocks:
+  - type: text
+    text: |
+      Dein Referat ist fertig, und vom Projekttag gibt es schöne Bilder. Vielleicht willst du sie teilen oder ein Profil
+      anlegen. Dann entscheidest du, wer was erfährt. Eine Angabe allein wirkt harmlos, mehrere zusammen verraten manchmal,
+      wo man dich findet.
   - type: section
-    id: einstieg
-    title: Wer sieht was?
+    id: fund
+    title: Was verrät Leas Profil?
     blocks:
       - type: multiple-choice
         id: oe-einstieg
@@ -30,28 +36,24 @@ blocks:
         explanation: Einzelne Angaben verraten zusammen oft mehr als jede für sich.
   - type: section
     id: regel
-    title: Drei Arten von Angaben
+    title: Zwei Fragen vor dem Teilen
     blocks:
-      - type: table
-        caption: Vor dem Teilen
-        header: [Art, Beispiele]
-        rows:
-          - ["nicht öffentlich", "Adresse, Telefonnummer, Standort, wann niemand zu Hause ist"]
-          - ["nur mit Erlaubnis", "Fotos oder Videos, auf denen andere zu erkennen sind"]
-          - ["unbedenklich", "eigene Zeichnung, Bild vom Ort ohne Menschen"]
-      - type: note
-        title: Merke
-        blocks:
-          - type: text
-            text: |
-              **Frag erst, dann poste.** Auch eine Klassengruppe zählt.
-              - Ist die abgebildete Person noch nicht 16, fragst du auch ihre Eltern.
-              - Ein Ja gilt nur für den Kreis, nach dem du gefragt hast.
-              - Gelöschtes kann schon jemand gespeichert haben.
-              - Unsicher? Frag Eltern oder eine Lehrkraft.
+      - type: text
+        text: |
+          Trikot und Trainingszeit stehen getrennt, zusammen sagen sie aber, wo und wann man Lea antrifft. Darum fragst du bei
+          jeder Angabe zuerst: **Verrät das etwas darüber, wo man mich findet oder wie man mich erreicht?** Adresse, Nummer,
+          Standort und „gerade ist niemand zu Hause“ gehören nicht an alle. Dazu kommt eine zweite Frage, die nichts mit
+          dir allein zu tun hat: **Ist jemand anderes zu erkennen?** Dann brauchst du die Erlaubnis. Ein Bild kann beide
+          Fragen mit Ja beantworten, etwa ein Teamfoto vor der Turnhalle mit Trainingszeit. Dann gelten beide Regeln.
+
+          Für die Erlaubnis gilt: Frag vorher, auch für eine Klassengruppe. Ist die Person noch nicht 16, fragst du auch ihre
+          Eltern. Ein Ja gilt nur für den Kreis, nach dem du gefragt hast, und was einmal weg ist, kann jemand gespeichert
+          haben. Bist du unsicher, fragst du Eltern oder eine Lehrkraft.
+
+          **Merke: Frag zuerst: Findet man mich damit, und ist jemand anderes drauf?**
   - type: section
     id: uebung
-    title: Ordne ein
+    title: Ordne und begründe
     blocks:
       - type: vue-component
         id: oe-sortieren
@@ -117,13 +119,26 @@ blocks:
         explanation: Eine Erlaubnis gilt nur so weit, wie gefragt wurde.
       - type: open-task
         id: oe-offen
-        task: "Schau dir ein erfundenes Profil an: „Mia, 13, Schule am Wehr, jeden Montag 16 Uhr beim Rudern.“ Alles ist für alle sichtbar. Schreib zwei Dinge auf, die Mia ändern sollte, jeweils mit Grund."
         answer: [text]
+        task: |
+          Hanna schreibt dir: „Ich habe mein neues Profil fertig. Passt alles?“
+
+          Schreib Hanna, was sie ändern sollte und warum. Sag bei jedem Punkt, was ein Fremder damit erfahren könnte oder
+          wen sie fragen muss.
+        material:
+          - type: table
+            caption: Hannas Profil, für alle sichtbar (ausgedacht)
+            header: [Teil, Inhalt]
+            rows:
+              - [Profilbild, "Hanna und ihre Freundin Pia im Ruderboot, beide gut zu erkennen"]
+              - [Infozeile, "Schule am Wehr, jeden Montag 16 Uhr beim Rudern"]
+              - [Letzter Beitrag, "„Mein selbst gemaltes Schild für den Projekttag.“ Nur das Schild im Bild."]
         points:
-          - {
-              text: "Zwei Angaben, die verraten, wo und wann man Mia antrifft.",
-              source: /privatsphaere/oeffentlich/#regel,
-            }
-          - { text: "Zu jeder ein Grund, was Fremde damit tun könnten.", source: /privatsphaere/oeffentlich/#regel }
+          - text: "Trainingstag und Uhrzeit und die Schule verraten, wo und wann man Hanna findet, und sollen nicht an alle."
+            source: /privatsphaere/oeffentlich/#regel
+          - text: "Auf dem Profilbild ist Pia zu erkennen. Hanna braucht Pias Ja und das ihrer Eltern, und auch ihr eigenes Gesicht muss nicht an alle."
+            source: /privatsphaere/oeffentlich/#regel
+          - text: "Das Schild ohne Menschen ist unbedenklich und darf bleiben."
+            source: /privatsphaere/oeffentlich/#regel
         solution: |
-          Die Trainingszeit soll weg, weil Fremde dann wissen, wann Mia wo ist. Auch die Schule soll nur die Freundesliste sehen, weil man Mia dort finden kann.
+          Hanna, nimm die Trainingszeit raus und zeig die Schule höchstens deiner Freundesliste, sonst weiß jeder, wo er dich montags findet. Beim Profilbild brauchst du Pias Ja und das ihrer Eltern, oder du nimmst ein Bild ohne sie. Dein Schild ist in Ordnung, da ist niemand zu erkennen.

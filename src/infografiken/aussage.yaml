@@ -7,48 +7,55 @@ scope: |
   geht, wer Grafiken eine Vorhersage oder einen Grund entnimmt, der nicht darin steht. Zur Grafik gehört der
   Quellen-Check: Wer hat gezählt, wann, wozu, welche Belege?
 blocks:
+  - type: text
+    text: |
+      Du kannst Werte ablesen und Teile einer Grafik verbinden. Im Referat sagst du aber nicht vier Zahlen hintereinander auf, sondern einen Satz
+      dazu, was die Grafik zeigt. Genau dabei sagen viele mehr, als dasteht, auch in der Werbung: „Immer mehr!“
   - type: section
-    id: einstieg
-    title: Was sagt die Grafik?
+    id: fund
+    title: Stimmt die Zusammenfassung?
     blocks:
       - type: single-choice
         id: ia-einstieg
-        text: "Eine Grafik zeigt gezählte Frösche: 2022: 20, 2023: 12, 2024: 8, 2025: 16. Jemand fasst zusammen: „Bis 2024 wurden es weniger, 2025 haben sie sich verdoppelt und sind so viele wie noch nie.“ Was ist falsch?"
+        text: "Jemand fasst zusammen: „Bis 2024 wurden es weniger, 2025 haben sie sich verdoppelt und sind so viele wie noch nie.“ Was ist falsch?"
+        material:
+          - type: table
+            caption: Gezählte Frösche (ausgedacht)
+            header: [Jahr, Frösche]
+            rows:
+              - ["2022", "20"]
+              - ["2023", "12"]
+              - ["2024", "8"]
+              - ["2025", "16"]
         options:
           - text: Von 2022 bis 2024 sind es gar nicht weniger geworden.
             correct: false
             info: 20, 12, 8 sinkt jedes Mal.
-          - text: Verdoppelt haben sie sich 2025 nicht.
+          - text: Verdoppelt haben sie sich im Jahr 2025 nicht.
             correct: false
             info: Von 8 auf 16 ist das Doppelte.
           - text: So viele wie noch nie sind es nicht, 2022 waren es mehr.
             correct: true
             info: 16 ist weniger als 20.
-          - text: Die Zahl für 2025 steht gar nicht in der Grafik.
+          - text: Die Zahl für 2025 steht gar nicht in der Tabelle.
             correct: false
             info: Sie steht mit 16 darin.
         explanation: Prüfe jeden Teil einer Zusammenfassung an den Zahlen.
   - type: section
     id: regel
-    title: So fasst du zusammen
+    title: Sagen, was die Säulen zeigen
     blocks:
-      - type: table
-        caption: In vier Schritten
-        header: [Schritt, Frage]
-        rows:
-          - ["Thema", "Worum geht es? Lies den Titel."]
-          - ["Verlauf", "Steigt, fällt oder wechselt die Zahl?"]
-          - ["Besonderes", "Wo ist sie am höchsten oder niedrigsten?"]
-          - ["Grenze", "Steht das wirklich in der Grafik, oder rate ich?"]
-          - ["Quelle", "Wer gibt sie heraus, von wann sind die Zahlen, und steht eine Quellenzeile da?"]
-      - type: example
-        title: "Beispiel: Störche 4, 6, 9, 7"
-        blocks:
-          - type: text
-            text: |
-              Gut: „Die Zahl stieg bis zum dritten Jahr und sank zuletzt. Am höchsten war sie im dritten Jahr.“
+      - type: text
+        text: |
+          Zwei Drittel des Satzes stimmten, und trotzdem war er falsch. Ein guter Satz zur Grafik prüft jeden Teil an den
+          Zahlen. Dafür gehst du so vor: Lies den Titel für das Thema. Geh dann die Säulen der Reihe nach durch und sag,
+          ob die Zahl steigt, fällt oder die Richtung wechselt. Nenne, wo sie am höchsten ist. Zeigt eine Grafik zum Beispiel Störche mit 4, 6,
+          9 und 7, heißt das: Die Zahl stieg bis zum dritten Jahr und sank zuletzt.
 
-              Zu weit: „Sie sank, weil es kälter wurde.“ Ein Grund steht in keiner Säule.
+          Hör dort auf. Warum sie sank, steht in keiner Säule, und was nächstes Jahr kommt, auch nicht. Am Ende schaust du
+          in die Quellenzeile: Wer hat gezählt, von wann sind die Zahlen, und will dieser Jemand dir etwas verkaufen?
+
+          **Merke: Sag nur, was die Zahlen zeigen: Verlauf und höchste Stelle, keinen Grund und keine Vorhersage.**
   - type: section
     id: uebung
     title: Aussage und Quelle
@@ -83,7 +90,7 @@ blocks:
             info: Runden ändert nichts daran, woher die Zahlen kommen.
         explanation: Stell an die Quellenzeile die Fragen Wer? Wann? Belege?
       - type: text
-        text: "Jetzt der Quellen-Check an einer Grafik: Wer gibt die Grafik heraus, wie alt sind die Zahlen, und was sagt die Quellenzeile?"
+        text: "Jetzt drei der vier Fragen an eine Grafik: Wer gibt die Grafik heraus, wie alt sind die Zahlen, und was sagt die Quellenzeile?"
       - type: vue-component
         id: ia-check
         component: QuellenCheck
@@ -117,13 +124,33 @@ blocks:
                   },
               }
       - type: open-task
-        answer: [text]
         id: ia-zwei-saetze
-        task: "Fasse diese Grafik in zwei Sätzen zusammen: „Gezählte Frösche am Teich: 2022: 6, 2023: 11, 2024: 15, 2025: 9. Quelle: Zählung der Naturschutzgruppe, 2025.“"
+        answer: [text]
+        task: |
+          Herr Weide vom Flussamt schickt dir diesen Zettel vom Bootsverleih und fragt: „Stimmt das? Kannst du die Zahlen
+          prüfen?“
+
+          Der Zettel sagt: „Immer mehr Kanus werden bei uns ausgeliehen, weil wir neue haben. Nächstes Jahr werden es
+          noch mehr!“
+
+          Schreib Herrn Weide drei Sätze: Was stimmt an den Zahlen, was nicht, was weiß man gar nicht, und wer hat gezählt?
+        material:
+          - type: table
+            caption: Ausgeliehene Kanus (ausgedacht)
+            header: [Jahr, Kanus]
+            rows:
+              - ["2022", "80"]
+              - ["2023", "95"]
+              - ["2024", "120"]
+              - ["2025", "105"]
+          - type: text
+            text: "Quellenzeile: „Zählung des Bootsverleihs am Steg, 2025.“"
         points:
-          - { text: "Der Verlauf stimmt: erst gestiegen, 2025 wieder gesunken.", source: /infografiken/aussage/#regel }
-          - { text: "Du nennst die Quelle oder wer gezählt hat.", source: /infografiken/aussage/#regel }
-          - { text: "Du gibst keinen Grund und keine Vorhersage an.", source: /infografiken/aussage/#regel }
+          - text: "„Immer mehr“ stimmt nicht: Die Zahl stieg bis 2024 und sank 2025 von 120 auf 105."
+            source: /infografiken/aussage/#regel
+          - text: "Der Grund „neue Kanus“ und die Vorhersage stehen nicht in den Zahlen."
+            source: /infografiken/aussage/#regel
+          - text: "Gezählt hat der Verleih selbst, der Kanus vermieten will. Das habe ich dazu gesagt."
+            source: /infografiken/aussage/#regel
         solution: |
-          Die Zahl der gezählten Frösche stieg von 2022 bis 2024 und sank 2025 auf 9. Gezählt hat die
-          Naturschutzgruppe.
+          Von 2022 bis 2024 wurden mehr Kanus ausgeliehen, aber 2025 waren es mit 105 weniger als die 120 davor. Warum, steht nicht in der Grafik, und auch nicht, was nächstes Jahr kommt. Die Zahlen stammen vom Verleih selbst, der Kanus vermieten will.

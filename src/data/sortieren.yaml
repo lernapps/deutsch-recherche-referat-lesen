@@ -23,7 +23,7 @@
     - {
         id: b3,
         fach: beide,
-        text: "Der Fluss gehört zu Flussdorf.",
+        text: "Die Flusse ist in Flussdorf.",
         hinweis: "Such „Flussdorf“ in beiden Texten.",
         grenzfall: "A sagt, die Flusse fließt durch Flussdorf, B nennt ein Abenteuer „von Flussdorf“.",
       }
@@ -173,7 +173,7 @@
     - {
         id: p2,
         fach: pruefen,
-        text: "Werbung für Pantoffeln: Biber lieben Flussdorf besonders.",
+        text: "Werbung für Pantoffeln: In Flussdorf leben fünfzig Biber.",
         hinweis: "Wozu wurde das geschrieben?",
       }
     - {
@@ -241,25 +241,25 @@
         id: g3,
         fach: nie,
         auch: erlaubnis,
-        text: "Unter Leas Teamfoto stehen Ort und Uhrzeit des Trainings",
+        text: "Unter Leas Teamfoto stehen Ort und Uhrzeit des Trainings.",
         hinweis: "Was verraten Bild und Satz zusammen?",
         grenzfall: "Der Satz verrät Ort und Zeit, das Foto zeigt andere. Ohne den Satz und mit Erlaubnis aller ginge das Bild.",
       }
     - {
         id: d8,
         fach: nie,
-        text: "Ein Foto von Leas neuer Fahrkarte mit Name und Wohnort",
+        text: "Ein Foto von Leas neuer Fahrkarte mit Name und Wohnort.",
         hinweis: "Was kann man darauf lesen?",
       }
     - {
         id: d9,
         fach: nie,
-        text: "Lea schreibt, dass ihre Eltern erst spät heimkommen",
+        text: "Lea schreibt, dass ihre Eltern erst spät heimkommen.",
         hinweis: "Was verrät der Satz über die Wohnung?",
       }
     - {
         id: f9,
         fach: frei,
-        text: "Leas selbst gebautes Vogelhaus, ohne Fenster und Schild im Bild",
+        text: "Leas selbst gebautes Vogelhaus, ohne Fenster und Schild im Bild.",
         hinweis: "Ist jemand zu erkennen oder zu finden?",
       }

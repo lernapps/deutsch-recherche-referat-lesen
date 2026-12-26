@@ -6,47 +6,46 @@ scope: |
   Aus gesammeltem Material kommt nur ins Referat, was zum Thema passt und aus einer geprüften Quelle stammt. Unsicheres
   prüft man zuerst, Fremdes lässt man weg.
 blocks:
+  - type: text
+    text: |
+      Du hast jetzt Zahlen von Websites, Schlüsse aus Texten, eine Mindmap und die Antworten aus dem Interview. Dein
+      Referat dauert aber nur wenige Minuten. Wer alles vorliest, langweilt die Klasse, und das Wichtige geht unter.
   - type: section
-    id: einstieg
-    title: Nicht alles muss hinein
+    id: fund
+    title: Dreißig Notizen, vier Minuten
     blocks:
       - type: single-choice
         id: sm-einstieg
-        text: "Du hast 30 Notizen für 4 Minuten Referat über Biber. Wie wählst du aus?"
+        text: "Dein Referat „Biber in Flussdorf“ dauert vier Minuten. Welche Notiz gehört hinein?"
         options:
-          - text: "Ich nehme alles, was ich selbst spannend fand."
+          - text: "Lexikon: Die Flusse ist 48 Kilometer lang."
             correct: false
-            info: "Spannend heißt noch nicht passend oder geprüft."
-          - text: "Ich nehme, was zu meinen Fragen passt und geprüft ist."
+            info: Belegt, aber es geht nicht um Biber.
+          - text: "Flussamt, März: In Flussdorf leben zwölf Biber."
             correct: true
-            info: "Weniger Stoff, den man sicher kennt, ist besser."
-          - text: "Ich nehme, was auf den meisten Websites steht."
+            info: Zum Thema und von einer Stelle, die gezählt hat.
+          - text: "Jemand am Ufer: Biber fressen alle Fische."
             correct: false
-            info: "Oft abgeschrieben ist nicht dasselbe wie geprüft."
-          - text: "Ich nehme die neuesten Notizen, egal wozu sie sind."
+            info: Zum Thema, aber niemand weiß, woher das kommt.
+          - text: "Verleih: Ein Kanu kostet 12 Euro pro Stunde."
             correct: false
-            info: "Neu allein passt nicht zum Thema."
-        explanation: "Sammeln heißt noch nicht vortragen."
+            info: Das gehört nicht zu den Bibern.
+        explanation: Sammeln heißt noch nicht vortragen.
   - type: section
     id: regel
     title: Zwei Filter
     blocks:
-      - type: table
-        caption: Jede Notiz durch beide Filter
-        header: [Filter, Frage]
-        rows:
-          - [Thema, "Beantwortet das eine Frage meines Referats?"]
-          - [Quelle, "Wer, wann, wozu, Belege: Ist es geprüft?"]
       - type: text
-        text: "Wo findest du was? Feste Daten im Lexikon, Messwerte bei der Messstelle, Erlebtes im Interview."
-      - type: example
-        title: Beispiel und Gegenbeispiel
-        blocks:
-          - type: text
-            text: |
-              Referat über Biber: „Im März wurden zwölf gezählt (Flussamt).“ Passt und ist belegt: hinein.
+        text: |
+          Spannend oder oft gelesen reicht nicht. Jede Notiz muss durch zwei Filter. Der erste fragt nach dem **Thema**:
+          Beantwortet sie eine Frage meines Referats? „Das Lexikon nennt 48 Kilometer Flusslänge“ ist belegt, hat aber in
+          einem Referat über Biber nichts zu suchen. Der zweite fragt nach der **Quelle** mit Wer, Wann, Wozu und Belegen.
+          Was ihn noch nicht besteht, legst du nicht weg, sondern prüfst es erst.
 
-              „Das Lexikon nennt 48 Kilometer Flusslänge.“ Belegt, aber nicht zum Thema: heraus.
+          Und wo suchst du die Antwort, die noch fehlt? Feste Angaben stehen im Lexikon, Messwerte hat die Messstelle, und
+          wie sich etwas anfühlt, weiß nur, wer es erlebt hat.
+
+          **Merke: Hinein kommt nur, was zum Thema passt und geprüft ist.**
   - type: section
     id: uebung
     title: Wähle aus
@@ -62,7 +61,7 @@ blocks:
           - left: Wie hoch stand das Wasser in diesem Frühling?
             right: Messbuch des Flussamts
           - left: Darf man heute mit dem Kanu aufs Wasser?
-            right: Seite des Verleihs von heute
+            right: Neues vom Flussamt von heute
         explanation: Jede Frage hat eine Quelle, die es am besten weiß.
       - type: vue-component
         id: sm-sortieren
@@ -88,16 +87,34 @@ blocks:
                 answer: { "r3": "pruefen", "p1": "pruefen", "x8": "raus", "r2": "rein", "p3": "pruefen", "g1": "raus" },
               }
       - type: open-task
-        answer: [text]
         id: sm-auswahl
-        task: "Dein Thema ist „Die Flusse in Flussdorf“. Nenne drei Fragen, die dein Referat beantworten soll, und zu jeder, wo du die Antwort suchst."
+        answer: [text]
+        task: |
+          Lea schickt dir ihren Notizzettel. Sie hält das Referat „Biber und das Wasser in Flussdorf“. „Kann alles rein?“,
+          fragt sie.
+
+          Schreib Lea zu jeder Notiz: rein, raus oder erst prüfen, und warum.
+        material:
+          - type: table
+            caption: Leas Notizzettel (ausgedacht)
+            header: [Nr., Notiz]
+            rows:
+              - ["1", "Flussamt, März: Beim Altarm stehen zwei Biberdämme, das Wasser ist dort höher."]
+              - ["2", "Lexikon: Die Flusse ist 48 Kilometer lang."]
+              - ["3", "Website ohne Namen: „Biberdämme reißen jede Brücke ein!“"]
+              - ["4", "Frau Dorn: Spaziergänger beschweren sich, weil der Uferweg nass ist."]
+              - [
+                  "5",
+                  "Zettel vom Bootsverleih: „Durch die Biberdämme steht das Wasser bei uns am Steg einen Meter höher!“",
+                ]
         points:
-          - { text: "Drei Fragen, die zum Thema gehören.", source: /referat/sammeln/#regel }
-          - {
-              text: "Zu jeder Frage eine passende Quelle, zum Beispiel Lexikon, Flussamt oder Interview.",
-              source: /referat/sammeln/#regel,
-            }
-          - { text: "Fragen als ganze Fragen formuliert.", kind: form }
+          - text: "Notiz 1 und 4 kommen hinein: Sie handeln von Bibern und Wasser und stammen vom Flussamt."
+            source: /referat/sammeln/#regel
+          - text: "Notiz 2 stimmt, gehört aber nicht zum Thema, also raus."
+            source: /referat/sammeln/#regel
+          - text: "Notiz 3 muss ich erst prüfen, weil niemand dahintersteht. Die Behauptung kommt so nicht ins Referat."
+            source: /referat/sammeln/#regel
+          - text: "Notiz 5 passt zum Thema, kommt aber vom Verleih und nennt keinen Beleg. Ich muss sie erst prüfen."
+            source: /referat/sammeln/#regel
         solution: |
-          Wie lang ist die Flusse? (Lexikon) Wie hoch steht sie im Frühling? (Messbuch des Flussamts) Welche Tiere leben dort?
-          (Interview mit Frau Dorn)
+          Nimm 1 und 4: Beide sagen etwas über Biber und Wasser und kommen vom Flussamt. 2 stimmt, hat aber nichts mit Bibern zu tun. 3 nennt keinen Namen, die prüfen wir erst beim Flussamt. Bei 5 frag beim Flussamt nach, der Verleih nennt keinen Beleg.

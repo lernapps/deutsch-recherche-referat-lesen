@@ -10,7 +10,8 @@ scope: |
 blocks:
   - type: text
     text: |
-      Kannst du das schon? Ich kann je nach Ziel eine passende Lesetechnik wählen. Auf Websites brauchst du alle drei:
+      Für dein Referat am Projekttag holst du Angaben von Websites. Dort liest du nicht alles, sondern wählst je nach
+      Ziel. Kannst du das schon? Ich kann je nach Ziel eine passende Lesetechnik wählen.
   - type: table
     caption: Lesetechniken
     header: [Technik, Wann du sie nimmst]

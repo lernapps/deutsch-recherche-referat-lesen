@@ -10,7 +10,8 @@ scope: |
 blocks:
   - type: text
     text: |
-      Kannst du das schon? Ich kann beim Zuhören kurz mitschreiben. Das brauchst du gleich beim Interview.
+      Für dein Referat fragst du gleich einen Menschen. Während er redet, kannst du nicht jedes Wort abschreiben, sonst
+      ist die nächste Antwort weg. Kannst du das schon? Ich kann beim Zuhören kurz mitschreiben.
   - type: table
     caption: So schreibst du mit
     header: [Du notierst, Beispiel]

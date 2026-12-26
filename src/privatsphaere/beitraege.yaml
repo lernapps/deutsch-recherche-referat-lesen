@@ -5,11 +5,17 @@ competencies: [privatsphaere-im-netz]
 scope: |
   Vier Fragen an den eigenen Beitrag: Wer sieht ihn? Wie lange bleibt er? Wozu teile ich ihn? Wen zeigt oder nennt er
   außer mir? Urteil: „nicht teilen“, wenn Privates für alle sichtbar ist. „ändern“, wenn andere nicht gefragt wurden,
-  wenn Privates für die Freundesliste sichtbar ist oder ein Bild mit anderen oder mit dem eigenen Gesicht an alle geht. Sonst „so teilen“.
+  wenn Privates für die Freundesliste sichtbar ist oder ein Bild mit anderen oder mit dem eigenen Gesicht an alle geht.
+  Sonst „so teilen“.
 blocks:
+  - type: text
+    text: |
+      Du weißt jetzt, was andere über dich erfahren können. Am häufigsten entscheidet sich das in einer Sekunde: kurz
+      tippen, abschicken. Bei Websites hast du gefragt: Wer, wann, wozu, Belege? Jetzt bist du selbst die Quelle, die Fragen
+      ändern sich ein wenig, und du stellst sie dir, bevor du etwas schickst.
   - type: section
-    id: einstieg
-    title: Erst prüfen, dann posten
+    id: fund
+    title: Kommt vorbei!
     blocks:
       - type: single-choice
         id: be-einstieg
@@ -32,14 +38,13 @@ blocks:
     id: regel
     title: Vier Fragen an dich
     blocks:
-      - type: table
-        caption: Umgekehrter Quellen-Check
-        header: [Frage, Worauf du achtest]
-        rows:
-          - ["Wer sieht ihn?", "Freundesliste oder alle"]
-          - ["Wie lange bleibt er?", "Andere können ihn speichern"]
-          - ["Wozu teile ich ihn?", "informieren, unterhalten, verkaufen, überzeugen"]
-          - ["Wen zeigt er?", "Sind andere dabei, und haben sie zugestimmt?"]
+      - type: text
+        text: |
+          Ein Satz an alle kann nicht mehr zurückgeholt werden, sobald jemand ihn gespeichert hat. Deshalb stellst du vorher
+          vier Fragen: **Wer** sieht den Beitrag, die Freundesliste oder alle? **Wie lange** bleibt er, auch als Kopie bei
+          anderen? **Wozu** teilst du ihn: informieren, unterhalten, verkaufen oder überzeugen? Und **wen** zeigt oder nennt
+          er außer dir, und haben diese Personen zugestimmt? Das Wozu entscheidet mit: Reicht für dein Ziel ein kleinerer Kreis, teilst du nur dort.
+          Die Antworten führen zu einem von drei Urteilen.
       - type: table
         caption: Dein Urteil
         header: [Urteil, Wann?]
@@ -47,17 +52,11 @@ blocks:
           - ["nicht teilen", "Privates, und alle sehen es"]
           - [
               "ändern",
-              "jemand ungefragt; Privates für die Freundesliste; für alle: Bild mit anderen oder mit deinem Gesicht",
+              "Jemand ist ungefragt dabei. Oder Privates geht an die Freundesliste. Oder an alle geht ein Bild mit anderen oder mit deinem Gesicht.",
             ]
           - ["so teilen", "nichts davon"]
-      - type: example
-        title: Zwei Beiträge
-        blocks:
-          - type: text
-            text: |
-              „Mein Bild vom Fluss, ohne Menschen“ an die Freundesliste: so teilen.
-
-              Dasselbe mit Toms Gesicht, ohne ihn zu fragen: ändern. Mit deiner Adresse für alle: nicht teilen.
+      - type: text
+        text: "**Merke: Erst die vier Fragen, dann abschicken.**"
   - type: section
     id: uebung
     title: Prüfe die Beiträge
@@ -94,31 +93,56 @@ blocks:
             info: "Gerade am Gesicht erkennt man sie."
         explanation: "Wer zu erkennen ist, entscheidet mit."
       - type: open-task
-        answer: [text]
         id: be-fall
-        task: "Im Klassenchat soll ein Foto vom Uferputz geteilt werden. Darauf sind Pia, Ali und Nele. Schreib drei Sätze: Was tust du vorher, was, wenn jemand Nein sagt, und was schreibst du darunter?"
+        answer: [text]
+        task: |
+          Finn schreibt dir: „Ich stelle das jetzt für alle ein, okay?“
+
+          Sag Finn, ob er das so teilen soll. Stell dabei die vier Fragen und schreib ihm eine bessere Fassung.
+        material:
+          - type: table
+            caption: Finns Beitrag, sichtbar für alle (ausgedacht)
+            header: [Teil, Inhalt]
+            rows:
+              - [Bild, "Finn, Ali und Nele am Bootssteg. Ali und Nele wissen nichts davon."]
+              - [Text, "„Heute allein ohne Eltern am Bootssteg bis 18 Uhr! Kommt rum!“"]
         points:
-          - {
-              text: "Alle, die zu erkennen sind, und ihre Eltern werden vorher gefragt.",
-              source: /privatsphaere/oeffentlich/#regel,
-            }
-          - { text: "Bei Nein: Bild nicht teilen oder die Person weglassen.", source: /privatsphaere/beitraege/#regel }
-          - { text: "Unter dem Bild steht nichts Privates.", source: /privatsphaere/oeffentlich/#regel }
+          - text: "Urteil „nicht teilen“: Alle könnten lesen, dass Finn allein ist, wo und bis wann."
+            source: /privatsphaere/beitraege/#regel
+          - text: "Ali und Nele sind zu erkennen und nicht gefragt. Sie und ihre Eltern müssen erst Ja sagen."
+            source: /privatsphaere/oeffentlich/#regel
+          - text: "Der Beitrag kann gespeichert werden, auch wenn Finn ihn später löscht."
+            source: /privatsphaere/beitraege/#regel
+          - text: "Meine bessere Fassung geht nur an die Freundesliste, ohne Ort, Zeit und andere im Bild, denn zum Treffen reicht der kleine Kreis."
+            source: /privatsphaere/beitraege/#regel
         solution: |
-          Ich frage zuerst Pia, Ali und Nele und ihre Eltern, ob ich das Foto im Klassenchat teilen darf. Sagt jemand Nein, schicke ich ein Bild ohne
-          diese Person oder gar keins. Darunter schreibe ich nur, dass wir das Ufer sauber gemacht haben.
+          Finn, bitte nicht so. Du willst doch nur jemanden zum Treffen finden. Wer das liest, weiß, dass du allein bist, wo und bis wann, und jeder kann es speichern. Ali und Nele sind zu sehen, die haben gar nicht Ja gesagt. Stell lieber nur an deine Freundesliste: „Wer hat Lust, sich mit mir zu treffen? Schreibt mir.“ Das Foto kommt erst dazu, wenn Ali, Nele und ihre Eltern einverstanden sind.
       - type: open-task
         id: be-projekt
-        task: "Zum Abschluss des Projekttags: Du willst dein Referat als Plakat mit einem Foto der Gruppe teilen. Nenne in Stichwörtern eine geprüfte Quelle, deine drei Teile, eine Stichwortkarte und was du vor dem Teilen klärst."
         answer: [text]
+        task: |
+          Zum Abschluss: Emil will euer Referat als Plakat ins Netz stellen und schickt dir diesen Entwurf. „So?“
+
+          Schreib Emil, was er vor dem Teilen ändern muss. Denk an alles, was du in diesem Projekt geprüft hast.
+        material:
+          - type: table
+            caption: Emils Entwurf, sichtbar für alle (ausgedacht)
+            header: [Teil, Inhalt]
+            rows:
+              - [Bild, "Emil, Sami und du vor dem Plakat"]
+              - [
+                  Text,
+                  "„Biber in Flussdorf: hundert Biber! Quelle: Internet. Kommt heute Nachmittag alle zu mir, Ahornstraße 7!“",
+                ]
+              - [Deine Notiz, "Flussamt, Zählung März: zwölf Biber in vier Familien."]
         points:
-          - { text: "Quelle mit Wer und Wann, die du geprüft hast.", source: /websites/pruefen/#regel }
-          - { text: "Einleitung, Hauptteil, Schluss.", source: /referat/gliedern/#regel }
-          - { text: "Stichwörter statt Sätze auf der Karte.", source: /referat/vortragen/#regel }
-          - {
-              text: "Alle auf dem Foto und ihre Eltern fragen, Kreis nennen.",
-              source: /privatsphaere/oeffentlich/#regel,
-            }
+          - text: "„Hundert Biber“ ist nicht belegt. Besser: zwölf Biber in vier Familien, Flussamt, Zählung März."
+            source: /websites/pruefen/#regel
+          - text: "„Quelle: Internet“ nennt niemanden. Die Quelle heißt Flussamt."
+            source: /infografiken/aussage/#regel
+          - text: "Die Adresse und die Einladung für alle gehören nicht hinein."
+            source: /privatsphaere/oeffentlich/#regel
+          - text: "Vor dem Teilen fragen wir alle auf dem Bild und ihre Eltern, sonst ein Bild ohne Gesichter."
+            source: /privatsphaere/oeffentlich/#regel
         solution: |
-          Quelle: Flussamt, Zählung März. Teile: Frage nach den nächtlichen Baumfällern; Nahrung, Damm, Schutz; Zusammenfassung
-          und Quelle. Karte: 12 Tiere – 4 Familien – März. Vorher: alle und ihre Eltern fragen, ob das Plakat ins Schulhaus darf.
+          Emil, ändere vier Dinge. Schreib „Zwölf Biber in vier Familien (Flussamt, Zählung März)“ statt „hundert Biber, Internet“. Lass die Adresse und die Einladung weg. Bevor das Bild rausgeht, fragen wir Sami und unsere Eltern, oder wir nehmen nur das Plakat ohne uns.

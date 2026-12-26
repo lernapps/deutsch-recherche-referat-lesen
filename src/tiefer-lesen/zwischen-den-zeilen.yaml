@@ -6,12 +6,17 @@ scope: |
   Manches sagt ein Text nicht wörtlich. Man schließt es aus Stellen im Text und aus dem, was man selbst weiß. Ein
   Schluss braucht einen Beleg im Text. Wer mehr behauptet, als die Stellen hergeben, deutet zu weit.
 blocks:
+  - type: text
+    text: |
+      Auf den Websites hast du Angaben gesucht, die wörtlich dastehen. Viel Wichtiges steht aber nirgends
+      ausdrücklich. Wenn eine Freundin schreibt „Ich bleib heute lieber drin“, fragst du dich, was los ist. Und auch wenn
+      du für dein Referat eine Beobachtung vom Ufer liest, musst du merken, was sie verrät, ohne etwas dazuzuerfinden.
   - type: section
-    id: einstieg
-    title: Was steht da nicht?
+    id: fund
+    title: Woran merkt man den Regen?
     blocks:
       - type: text
-        text: Lies zuerst. Du darfst markieren, musst aber nicht. Eine Andeutung sagt etwas, ohne es auszusprechen.
+        text: Lies den Text über einen Morgen am Fluss. Du darfst markieren, musst aber nicht.
       - type: vue-component
         id: morgen-lesen
         component: TextReader
@@ -42,25 +47,23 @@ blocks:
         explanation: Du verbindest Stellen mit dem, was du über Regen weißt.
   - type: section
     id: regel
-    title: Schließen mit Beleg
+    title: Aus Stellen und Wissen wird ein Schluss
     blocks:
-      - type: table
-        caption: Drei Schritte
-        header: [Schritt, Frage]
-        rows:
-          - ["Stellen sammeln", "Welche Sätze passen zusammen?"]
-          - ["Wissen dazunehmen", "Was weiß ich, was der Text nicht sagt?"]
-          - ["Schluss prüfen", "Zeigen die Stellen wirklich so viel, oder rate ich?"]
-      - type: example
-        title: "Beispiel: ein anderer Morgen"
-        blocks:
-          - type: text
-            text: |
-              „Lea zieht den Reißverschluss bis zum Kinn hoch. Ihr Atem bildet kleine Wolken.“
-              Schluss: Es ist kalt. Beleg: Reißverschluss und Atemwolken. Zu weit wäre: „Lea friert seit Stunden.“
+      - type: text
+        text: |
+          Der Text verrät den Regen, ohne ihn zu nennen. Du legst zwei Stellen nebeneinander, den aufgeweichten Weg und
+          die Tropfen, und nimmst dazu, was du über Regen weißt. Daraus entsteht ein **Schluss**: etwas, das im Text nur
+          angedeutet ist. Er braucht immer Stellen, auf die du zeigen kannst. Sind es nur eine halbe Stelle und viel
+          Fantasie, rätst du.
+
+          Prüfe deshalb jeden Schluss rückwärts: Zeigen meine Stellen wirklich so viel? An einem anderen Morgen zieht Lea
+          den Reißverschluss bis zum Kinn hoch, und ihr Atem bildet kleine Wolken. Daraus folgt: Es ist kalt. „Lea friert
+          seit Stunden“ folgt daraus nicht, denn von Stunden verraten die Stellen nichts.
+
+          **Merke: Ein Schluss geht nur so weit wie die Stellen, die ihn tragen.**
   - type: section
     id: uebung
-    title: Finde und schließe
+    title: Belege deine Schlüsse
     blocks:
       - type: vue-component
         id: zz-markieren
@@ -90,10 +93,27 @@ blocks:
           rejected:
             - { seed: 1, answer: [{ from: 0, to: 0 }] }
       - type: single-choice
+        id: zz-wissen
+        text: "Herr Weide lächelt und macht ein Foto. Welches eigene Wissen erklärt das am besten?"
+        options:
+          - text: "Wer draußen arbeitet, fotografiert oft, was am Ufer beschädigt ist."
+            correct: false
+            info: "Dazu passt das Lächeln nicht."
+          - text: "Biber sind selten zu sehen, und ihre Spuren freuen Menschen."
+            correct: true
+            info: "So verbindest du die Späne mit seiner Freude."
+          - text: "Nach Regen sehen Ufer und Wasser auf Fotos besonders schön aus."
+            correct: false
+            info: "Er kniet sich zum Baumstumpf, nicht zum Wasser."
+          - text: "Ein umgestürzter Baum muss gemeldet werden, am besten mit Bild."
+            correct: false
+            info: "Auch das erklärt nicht, warum er sich freut."
+        explanation: "Ein Schluss entsteht aus Textstellen und eigenem Wissen."
+      - type: single-choice
         id: zz-biber
         text: "Unterhalb der Brücke liegt ein Baum im Wasser. Welcher Schluss folgt aus den Spuren an ihm?"
         options:
-          - text: Ein Biber hat den Baum vor nicht langer Zeit angenagt.
+          - text: Ein Biber hat den Baum vor nicht langer Zeit gefällt.
             correct: true
             info: Spitzer Stumpf und Späne zeigen Nagen. Helles Holz ist noch frisch.
           - text: Unter der Brücke wohnt eine Familie mit mehreren Bibern.
@@ -123,37 +143,23 @@ blocks:
             correct: false
             info: Zu wenig. Das steht schon im Text, ein Schluss sagt mehr.
         explanation: Prüfe bei jedem Schluss, ob er über die Stellen hinausgeht.
-      - type: single-choice
-        id: zz-wissen
-        text: "Herr Weide lächelt und macht ein Foto. Welches eigene Wissen erklärt das am besten?"
-        options:
-          - text: "Wer draußen arbeitet, fotografiert oft, was am Ufer beschädigt ist."
-            correct: false
-            info: "Dazu passt das Lächeln nicht."
-          - text: "Biber sind selten zu sehen, und ihre Spuren freuen Menschen."
-            correct: true
-            info: "So verbindest du die Späne mit seiner Freude."
-          - text: "Nach Regen sehen Ufer und Wasser auf Fotos besonders schön aus."
-            correct: false
-            info: "Er kniet sich zum Baumstumpf, nicht zum Wasser."
-          - text: "Ein umgestürzter Baum muss gemeldet werden, am besten mit Bild."
-            correct: false
-            info: "Auch das erklärt nicht, warum er sich freut."
-        explanation: "Ein Schluss entsteht aus Textstellen und eigenem Wissen."
       - type: open-task
-        answer: [text]
         id: zz-begruenden
-        task: "Ein neuer Fall: „Im Flur stehen nasse Gummistiefel. Auf dem Tisch steht eine halb volle Tasse Kakao, sie ist noch warm.“ Was kannst du schließen? Schreib zwei Sätze: deinen Schluss und die Stellen, die ihn stützen."
+        answer: [text]
+        task: |
+          Nele schreibt in eure Referatsgruppe: „Bin gerade am Bootssteg vorbei. Alle Kanus hängen an der Kette. In der
+          Hütte brennt Licht, und vor der Tür sind nasse Stiefelabdrücke, die hineinführen.“
+
+          Tom antwortet sofort: „1. Der Verleih hat für immer zu. 2. Gerade ist jemand aus dem Nassen in die Hütte gegangen.
+          3. Die Kanus sind kaputt.“
+
+          Schreib Tom zurück: Welcher Schluss stimmt, welche gehen zu weit? Belege jede Antwort mit Neles Nachricht.
         points:
-          - {
-              text: "Ein Schluss, zum Beispiel: Jemand war gerade draußen und ist noch in der Nähe.",
-              source: /tiefer-lesen/zwischen-den-zeilen/#regel,
-            }
-          - {
-              text: "Beide Stellen genannt: Stiefel und warmer Kakao.",
-              source: /tiefer-lesen/zwischen-den-zeilen/#regel,
-            }
-          - { text: "Du sagst „wohl“ oder „vermutlich“, weil es nicht im Text steht.", kind: form }
+          - text: "Schluss 2 ist gedeckt: Die Abdrücke sind nass und führen hinein, und drinnen brennt Licht."
+            source: /tiefer-lesen/zwischen-den-zeilen/#regel
+          - text: "Schluss 1 geht zu weit: Kanus an der Kette zeigen nur, dass sie gerade nicht fahren, nicht, dass der Verleih für immer zu ist."
+            source: /tiefer-lesen/zwischen-den-zeilen/#regel
+          - text: "Schluss 3 geht zu weit: In der Nachricht steht nichts über Schäden an den Kanus."
+            source: /tiefer-lesen/zwischen-den-zeilen/#regel
         solution: |
-          Vermutlich ist gerade jemand aus dem Regen oder vom Wasser heimgekommen und noch in der Nähe, denn die Stiefel
-          sind nass und der Kakao ist noch warm.
+          Nur dein zweiter Schluss passt: Die Abdrücke sind noch nass und führen in die Hütte, und dort brennt Licht, also ist wohl gerade jemand hineingegangen. Dass der Verleih für immer zu ist, folgt nicht, denn angekettete Kanus sagen nur, dass gerade niemand fährt. Und von kaputten Kanus steht bei Nele gar nichts.

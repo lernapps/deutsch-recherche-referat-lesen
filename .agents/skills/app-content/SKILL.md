@@ -23,9 +23,19 @@ Einheiten-App `subject: deutsch`; jede Seite ein Strang. Wiederholungsseiten in 
 
 ## Content structure
 
-- Jede Lernseite: `einstieg` (Ziel in Ich-Form, erste Aufgabe), `regel` (Prinzip, Beispiel, Gegenbeispiel, typischer Fehler), `uebung` (leicht → schwer, in der Regel mindestens vier Übungen, mindestens zwei Arten, mindestens eine eingebaute Frage). Schlusssatz mit dem nächsten Schritt.
-- Jedes Kapitel endet mit `open-task` (Checkliste, Musterlösung); deshalb `scope` in `app.yaml` und auf jeder Seite.
+Aufbau jeder Lernseite (Nachtrag 7 der Regeln lernapps/apps#488), Muster `src/websites/zurechtfinden.yaml`:
+
+1. `text` ohne Überschrift: knüpft an die vorige Seite an und sagt an einer Lage aus dem Leben, wozu man das lernt (nicht „Hier lernst du …“).
+2. Abschnitt `fund`: Material und eine Frage, an der das Kind selbst etwas bemerkt, noch ohne Definition.
+3. Abschnitt `regel`: eine zusammenhängende Erklärung im Fließtext, die diesen Fund erklärt, höchstens ein `**Merke: …**`. `definition` nur für ein neues Fachwort, `table` nur, wenn sie eine Regel trägt, die nirgends sonst steht (Urteil-Tabelle beim Quellen-Check). Keine zweite Box mit demselben Inhalt.
+4. Abschnitt `uebung`: begründen und anwenden, leicht → schwer, am Ende `open-task`.
+
+Offene Aufgabe: eine Nachricht an das Kind (Absender, Lage) mit abgedrucktem, ausgedachtem Material (`material`, meist eine `table`); sie verlangt mehr als die Aufgaben davor (Fehler finden, urteilen, reparieren). `points` nennen den Inhalt, der an diesem Material drinstehen muss (2–4), die `solution` erfüllt genau diese Punkte.
+
+- Wiederholungsseiten: erster Satz sagt, wozu man die Wiederholung im Kapitel braucht.
+- Jedes Kapitel endet mit `open-task`; deshalb `scope` in `app.yaml` und auf jeder Seite.
 - Rahmen: Projekttag „Leben am Fluss“ in Flussdorf; jedes Kind hält ein Referat und führt ein Interview. Alle Websites, Personen, Zahlen, Einrichtungen sind erfunden und so gekennzeichnet; Adressen enden auf `.example`.
+- Namen in offenen Aufgaben wechseln; wer einen Fehler macht und wer es richtig weiß, ist gemischt, kein Name einer bestimmten Herkunft steht gehäuft für Fehler.
 - Höchstens 350 Wörter Lesetext je Seite. Kein Werkzeug vor der Seite, die es einführt.
 
 ## Terminology
@@ -45,6 +55,7 @@ Komponenten in `src/components/`, Herkunft im Dateikopf; Daten in `src/data/`, a
 - Zwischen den Zeilen: jede richtige Folgerung hat einen Beleg im Text; falsche Optionen sind Überinterpretationen, die zu weit gehen, nie offensichtlich falsche Sätze.
 - Geschriebenes Interview (Seite `fuehren`): Text mit nummerierten Stellen, je Stelle eine Frage nach der Nachfrage.
 - Offene Aufgaben: `answer: [text]`, denn die App nutzt laut Bauauftrag keine Kamera. Die letzte Seite hat eine Abschlussaufgabe zum ganzen Projekt.
+- Kategorien auf einer Ebene; überlappen sie (offen/geschlossen und Suggestivfrage; eigener Ort und Erlaubnis anderer), ist die Überlappung selbst Thema.
 - Feste Fragen: gleich viele Optionen, Ablenker aus demselben Text, etwa gleich lang; ein Test prüft, dass die richtige Option an allen Plätzen vorkommt.
 - Rückmeldung sagt warum (Probe, Signal) und verrät die Lösung nicht.
 
@@ -58,7 +69,7 @@ Lernlandkarte, Bauauftrag #1499, Regeln #488, K-11 und K-16 (lernapps/app-templa
 
 ## Adding a chapter or round
 
-1. Baustein und Strang auf der Karte; Karte nicht ändern. 2. Fakten prüfen. 3. Daten in `src/data/`, lange Texte in `src/texts/*.md` mit Quelle und Lizenz. Eine neue Website, ein neues Tier oder Infografik-Thema ist nur ein Dateneintrag (`websites.yaml`, `mindmap.yaml`, `infografik-themen.yaml`). 4. Seite nach Muster `src/websites/zurechtfinden.yaml`, in `chapter.yaml` und `app.yaml` eintragen. 5. 1 bis 3 ihrer Übungen in `selfAssessment` aufnehmen, wie Skill `lernapps-explainer-self-assessment` sagt. 6. `npx --no -- lernapps check`, Commit.
+1. Baustein und Strang auf der Karte; Karte nicht ändern. 2. Fakten prüfen. 3. Daten in `src/data/`, lange Texte in `src/texts/*.md` mit Quelle und Lizenz. Eine neue Website, ein neues Tier oder Infografik-Thema ist nur ein Dateneintrag (`websites.yaml`, `mindmap.yaml`, `infografik-themen.yaml`). 4. Seite nach dem Aufbau oben (Muster `src/websites/zurechtfinden.yaml`), in `chapter.yaml` und `app.yaml` eintragen. 5. 1 bis 3 ihrer Übungen in `selfAssessment` aufnehmen, wie Skill `lernapps-explainer-self-assessment` sagt. 6. `npx --no -- lernapps check`, Commit.
 
 ## Rules learned from mistakes
 
