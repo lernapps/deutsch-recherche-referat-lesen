@@ -90,7 +90,7 @@ blocks:
         id: sm-auswahl
         answer: [text]
         task: |
-          Lea schickt dir ihren Notizzettel. Euer Referat heißt „Biber und das Wasser in Flussdorf“. „Kann alles rein?“,
+          Lea schickt dir ihren Notizzettel. Sie hält das Referat „Biber und das Wasser in Flussdorf“. „Kann alles rein?“,
           fragt sie.
 
           Schreib Lea zu jeder Notiz: rein, raus oder erst prüfen, und warum.

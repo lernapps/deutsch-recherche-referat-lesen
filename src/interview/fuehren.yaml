@@ -17,7 +17,7 @@ blocks:
     blocks:
       - type: single-choice
         id: fu-einstieg
-        text: "Du interviewst Frau Dorn, die Leiterin des Flussamts. Sie sagt: „Die Biber haben es hier nicht leicht.“ Was tust du?"
+        text: "Du interviewst Frau Dorn, die beim Flussamt arbeitet. Sie sagt: „Die Biber haben es hier nicht leicht.“ Was tust du?"
         options:
           - text: "Du gehst sofort zur nächsten Frage auf deiner Liste."
             correct: false
@@ -178,4 +178,4 @@ blocks:
           - text: "Keine meiner Nachfragen gibt die Antwort vor, etwa „Das sind doch die Kanufahrer, oder?“."
             source: /interview/fuehren/#regel
         solution: |
-          „Was genau ist seit dem Sommer los? Haben Sie ein Beispiel?“ Damit erfahre ich, was er meint. „Wen meinen Sie mit ‚manche‘, und was tun die?“ Damit weiß ich, über wen er spricht. „Wo haben Sie die Biber gesehen, und wie viele waren es?“ So merke ich, ob er das selbst gesehen hat.
+          „Was genau ist seit dem Sommer los? Haben Sie ein Beispiel?“ Damit erfahre ich, was er meint. „Wen meinen Sie mit ‚manche‘, und was tun die?“ Damit weiß ich, über wen er spricht. „Wo haben Sie die Biber gesehen, wie viele waren es, und woher wissen Sie das?“ So merke ich, ob er das selbst gesehen hat.

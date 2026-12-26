@@ -8,7 +8,7 @@ scope: |
 blocks:
   - type: text
     text: |
-      Du hast Texte verglichen. Zahlen stehen aber oft nicht in Sätzen, sondern in Bildern mit Säulen, zum Beispiel in
+      Zahlen für dein Referat stehen oft nicht in Sätzen, sondern in Bildern mit Säulen, zum Beispiel in
       der Zeitung oder auf einem Aushang zum Vereinsfest. Wer nur eine Säule anschaut, sagt leicht etwas Falsches. Für
       dein Referat musst du wissen, was die Zahl wirklich zählt.
   - type: section
@@ -20,7 +20,7 @@ blocks:
         text: "Du willst wissen, wie viele gelbe Gummienten 2024 im Rennen waren. Was brauchst du?"
         material:
           - type: table
-            caption: Gummienten im Flussrennen (ausgedacht)
+            caption: Gummienten im Flussrennen, so hoch sind die Säulen (ausgedacht)
             header: [Jahr, Höhe der Säule]
             rows:
               - ["2023", "10"]
@@ -47,8 +47,8 @@ blocks:
     blocks:
       - type: text
         text: |
-          Du konntest die Frage nicht mit einem Blick beantworten, weil eine **Infografik** die Antworten auf mehrere
-          Teile verteilt. Der **Titel** sagt, worum es geht. Die Säulen im **Diagramm** zeigen Werte, die du vergleichen
+          Weder der Satz noch die Säule allein reicht, denn eine **Infografik** verteilt die Antworten auf mehrere
+          Teile. Der **Titel** sagt, worum es geht. Die Säulen im **Diagramm** zeigen Werte, die du vergleichen
           kannst. Manchmal steht eine Menge auch als **Piktogramme** da, und die Erklärung daneben sagt, für wie viel ein
           Zeichen steht. Ein kurzer Text nennt eine Besonderheit, oft zu einem Jahr. Die **Quellenzeile** unten sagt, wer
           die Zahlen erhoben hat.
@@ -115,7 +115,7 @@ blocks:
           Jonas will in sein Referat schreiben: „2025 gab es 18 Jungstörche.“ Er hat sich dabei die Infografik unten
           angeschaut.
 
-          Schreib Jonas, ob sein Satz stimmt, und wenn nicht, welchen Satz er besser nimmt. Erkläre ihm, wie du auf die
+          Schreib Jonas, ob sein Satz stimmt, und wenn nicht, welchen Satz er besser nimmt, mit Jahr und wer gezählt hat. Erkläre ihm, wie du auf die
           Zahl kommst.
         material:
           - type: table

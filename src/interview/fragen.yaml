@@ -10,7 +10,7 @@ scope: |
 blocks:
   - type: text
     text: |
-      Du hast gelesen, gemessen und gezeichnet. Manches steht aber nirgends, zum Beispiel wie es morgens am Fluss wirklich
+      Du hast gelesen, verglichen und gezeichnet. Manches steht aber nirgends, zum Beispiel wie es morgens am Fluss wirklich
       ist. Das weiß ein Mensch, den du fragst. Ein Interview ist schnell vorbei, wenn die Fragen nur ein Ja holen. Das
       kennst du auch von „Wie war’s?“, „Gut.“.
   - type: section
@@ -52,14 +52,14 @@ blocks:
           **geschlossen** und **offen**. Stell dir die kürzeste höfliche Antwort vor: Reicht ein Ja, ein Wort oder eine
           Zahl, ist die Frage geschlossen. Ein Fragewort hilft dabei nicht immer, denn „Seit wann …?“ braucht nur eine Zahl.
 
-          Ganz unabhängig davon kann eine Frage auch eine Antwort **vorgeben**. „Sie finden doch auch, dass Biber nerven,
+          Ganz unabhängig davon kann eine Frage auch eine Antwort **vorgeben**, dann heißt sie **Suggestivfrage**. „Sie finden doch auch, dass Biber nerven,
           oder?“ ist geschlossen und gibt vor. „Warum ist die Flusse so schrecklich gefährlich?“ ist offen und gibt trotzdem
           vor. Darum prüfst du jede Frage zweimal: Was kann man antworten, und was lege ich schon hinein?
 
           Die Reihenfolge ist wie bei einem Gespräch: erst leicht, dann allgemein, dann genau, zum Schluss offen für alles,
-          was die Person noch sagen will.
+          was die Person noch sagen will. Der leichte Einstieg darf ruhig geschlossen sein.
 
-          **Merke: Frag offen, und leg keine Antwort in die Frage.**
+          **Merke: Wo du erzählt bekommen willst, frag offen, und leg keine Antwort in die Frage.**
       - type: definition
         term: Offene Frage
         explanation: "Eine Frage, auf die ein Ja, ein Nein, ein Wort oder eine Zahl nicht reicht."
@@ -142,7 +142,7 @@ blocks:
             source: /interview/fragen/#regel
           - text: "Meine Hauptfrage ist offen und fragt nach dem Zählen, etwa „Wie gehen Sie vor, wenn Sie Biber zählen?“."
             source: /interview/fragen/#regel
-          - text: "Meine Reihenfolge ist: leichter Einstieg, offene Hauptfrage, offene Schlussfrage."
+          - text: "Meine Reihenfolge ist: leichter Einstieg (darf geschlossen sein), offene Hauptfrage, offene Schlussfrage."
             source: /interview/fragen/#regel
         solution: |
           Frage 1 legt die Antwort fest, lass sie weg. Frage 2 bringt nur ein Ja und geht nicht ums Zählen, Frage 3 bringt nur „ja“ oder „eher viele“. Besser: „Seit wann arbeiten Sie beim Flussamt?“, dann „Wie gehen Sie vor, wenn Sie Biber zählen?“ und zum Schluss „Was sollten wir noch wissen?“

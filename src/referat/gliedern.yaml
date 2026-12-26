@@ -101,8 +101,8 @@ blocks:
         task: |
           Ali hält das Referat „Biber an der Flusse“ und schickt dir seinen Plan: „Schau mal, passt das?“
 
-          Schreib Ali, was du ändern würdest, und gib ihm eine neue Gliederung in Stichwörtern. Benutze nur Angaben aus seinem
-          Plan und dein Wissen aus dem Projekt.
+          Schreib Ali, was du ändern würdest, und gib ihm eine neue Gliederung in Stichwörtern. Benutze nur seinen Plan und die
+          Notizen darunter.
         material:
           - type: table
             caption: Alis Plan (ausgedacht)
@@ -111,6 +111,8 @@ blocks:
               - [Einleitung, "Ich habe viel gefunden."]
               - [Hauptteil, "Biber fällen Bäume · Kanu kostet 12 Euro · Damm staut Wasser · Brücke 1872 gebaut"]
               - [Schluss, "Biber wiegen viel. Danke."]
+          - type: text
+            text: "Alis Notizen: „Flussamt: Im Herbst wird wieder gezählt.“ „Lexikon: Biber bauen Dämme.“"
         points:
           - text: "Die Einleitung bekommt eine Neugierfrage und nennt das Thema Biber."
             source: /referat/gliedern/#regel

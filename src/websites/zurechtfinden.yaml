@@ -9,8 +9,7 @@ scope: |
 blocks:
   - type: text
     text: |
-      Du kannst einen Text gezielt nach einer Angabe durchsuchen. Für dein Referat am Projekttag „Leben am Fluss“
-      stehen die Angaben aber auf Websites, und eine Website hat viele Seiten. Wer jede davon liest, ist abends noch
+      Du kannst einen Text gezielt nach einer Angabe durchsuchen. Für dein Referat stehen die Angaben aber auf Websites, und eine Website hat viele Seiten. Wer jede davon liest, ist abends noch
       nicht fertig. Darum lohnt es sich zu wissen, wo man klicken muss: für das Referat, und genauso, wenn du wissen
       willst, ob das Schwimmbad heute offen hat.
   - type: section

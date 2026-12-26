@@ -9,7 +9,7 @@ scope: |
 blocks:
   - type: text
     text: |
-      Du kannst einzelne Werte ablesen. Im Referat sagst du aber nicht vier Zahlen hintereinander auf, sondern einen Satz
+      Du kannst Werte ablesen und Teile einer Grafik verbinden. Im Referat sagst du aber nicht vier Zahlen hintereinander auf, sondern einen Satz
       dazu, was die Grafik zeigt. Genau dabei sagen viele mehr, als dasteht, auch in der Werbung: „Immer mehr!“
   - type: section
     id: fund
@@ -49,8 +49,8 @@ blocks:
         text: |
           Zwei Drittel des Satzes stimmten, und trotzdem war er falsch. Ein guter Satz zur Grafik prüft jeden Teil an den
           Zahlen. Dafür gehst du so vor: Lies den Titel für das Thema. Geh dann die Säulen der Reihe nach durch und sag,
-          ob die Zahl steigt, fällt oder die Richtung wechselt. Nenne, wo sie am höchsten ist. Bei den Störchen mit 4, 6,
-          9, 7 heißt das: Die Zahl stieg bis zum dritten Jahr und sank zuletzt.
+          ob die Zahl steigt, fällt oder die Richtung wechselt. Nenne, wo sie am höchsten ist. Zeigt eine Grafik zum Beispiel Störche mit 4, 6,
+          9 und 7, heißt das: Die Zahl stieg bis zum dritten Jahr und sank zuletzt.
 
           Hör dort auf. Warum sie sank, steht in keiner Säule, und was nächstes Jahr kommt, auch nicht. Am Ende schaust du
           in die Quellenzeile: Wer hat gezählt, von wann sind die Zahlen, und will dieser Jemand dir etwas verkaufen?
@@ -90,7 +90,7 @@ blocks:
             info: Runden ändert nichts daran, woher die Zahlen kommen.
         explanation: Stell an die Quellenzeile die Fragen Wer? Wann? Belege?
       - type: text
-        text: "Jetzt der Quellen-Check an einer Grafik: Wer gibt die Grafik heraus, wie alt sind die Zahlen, und was sagt die Quellenzeile?"
+        text: "Jetzt die vier Fragen an eine Grafik: Wer gibt die Grafik heraus, wie alt sind die Zahlen, und was sagt die Quellenzeile?"
       - type: vue-component
         id: ia-check
         component: QuellenCheck
@@ -127,10 +127,10 @@ blocks:
         id: ia-zwei-saetze
         answer: [text]
         task: |
-          Herr Weide vom Flussamt schickt dir diesen Zettel vom Bootsverleih und fragt: „Stimmt das? Du hast dir doch die
-          Zahlen angeschaut.“
+          Herr Weide vom Flussamt schickt dir diesen Zettel vom Bootsverleih und fragt: „Stimmt das? Kannst du die Zahlen
+          prüfen?“
 
-          Der Zettel sagt: „Immer mehr Menschen paddeln auf der Flusse, weil wir neue Kanus haben. Nächstes Jahr werden es
+          Der Zettel sagt: „Immer mehr Kanus werden bei uns ausgeliehen, weil wir neue haben. Nächstes Jahr werden es
           noch mehr!“
 
           Schreib Herrn Weide drei Sätze: Was stimmt an den Zahlen, was nicht, und was weiß man gar nicht?

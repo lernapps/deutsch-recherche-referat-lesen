@@ -54,7 +54,8 @@ blocks:
           informieren oder lieber etwas verkaufen, unterhalten oder überzeugen? Und welche **Belege** nennt sie, also
           woher hat sie ihr Wissen? „Fachleute sagen“ ist kein Beleg.
 
-          Wie die Antworten zusammen zählen, zeigt die Tabelle. Die Antworten stehen selten alle auf der Startseite.
+          **Gut** ist: ein Name mit Fachbezug, ein Datum, das zur Angabe passt, der Zweck informieren und eine genannte
+          Quelle oder Messung. Wie die Antworten zusammen zählen, zeigt die Tabelle. Die Antworten stehen selten alle auf der Startseite.
       - type: definition
         term: Fachbezug
         explanation: "Beruf oder Aufgabe einer Person haben mit dem Thema zu tun."
@@ -200,4 +201,4 @@ blocks:
           - text: "Urteil „mit Vorsicht“: Lea darf nicht „heute“ sagen. Sie holt den neuen Wert beim Flussamt oder nennt den alten mit seinem Jahr."
             source: /websites/pruefen/#regel
         solution: |
-          So kannst du das nicht sagen. Die Seite kommt zwar von Frau Aydin von der Messstelle, sie informiert nur, und Frau Aydin hat selbst abgelesen. Aber der letzte Eintrag ist zwei Jahre alt, und das Wasser steht jeden Tag anders, darum ist sie nur mit Vorsicht zu nutzen. Frag beim Flussamt nach dem Wert von heute, oder sag „im April vor zwei Jahren waren es 210 Zentimeter“.
+          So kannst du das nicht sagen. Die Seite kommt zwar von Frau Aydin von der Messstelle, sie informiert nur, und als Beleg nennt sie, dass Frau Aydin selbst abgelesen hat. Aber der letzte Eintrag ist zwei Jahre alt, und das Wasser steht jeden Tag anders, darum ist sie nur mit Vorsicht zu nutzen. Frag beim Flussamt nach dem Wert von heute, oder sag „im April vor zwei Jahren waren es 210 Zentimeter“.

@@ -11,8 +11,8 @@ blocks:
   - type: text
     text: |
       Du weißt jetzt, was andere über dich erfahren können. Am häufigsten entscheidet sich das in einer Sekunde: kurz
-      tippen, abschicken. Bei Websites hast du gefragt: Wer, wann, wozu, Belege? Jetzt bist du selbst die Quelle und
-      stellst dir die Fragen, bevor du etwas schickst.
+      tippen, abschicken. Bei Websites hast du gefragt: Wer, wann, wozu, Belege? Jetzt bist du selbst die Quelle, die Fragen
+      ändern sich ein wenig, und du stellst sie dir, bevor du etwas schickst.
   - type: section
     id: fund
     title: Kommt vorbei!
@@ -114,8 +114,10 @@ blocks:
             source: /privatsphaere/beitraege/#regel
           - text: "Meine bessere Fassung geht nur an die Freundesliste, ohne Ort und Zeit und ohne Fremde im Bild."
             source: /privatsphaere/beitraege/#regel
+          - text: "Zum Wozu: Finn will wohl jemanden zum Treffen finden, dafür muss es nicht an alle."
+            source: /privatsphaere/beitraege/#regel
         solution: |
-          Finn, bitte nicht so. Wer das liest, weiß, dass du allein bist, wo und bis wann, und jeder kann es speichern. Ali und Nele sind zu sehen, die haben gar nicht Ja gesagt. Stell lieber nur an deine Freundesliste: „Wer hat Lust, sich mit mir zu treffen? Schreibt mir.“ Das Foto kommt erst dazu, wenn Ali, Nele und ihre Eltern einverstanden sind.
+          Finn, bitte nicht so. Du willst doch nur jemanden zum Treffen finden. Wer das liest, weiß, dass du allein bist, wo und bis wann, und jeder kann es speichern. Ali und Nele sind zu sehen, die haben gar nicht Ja gesagt. Stell lieber nur an deine Freundesliste: „Wer hat Lust, sich mit mir zu treffen? Schreibt mir.“ Das Foto kommt erst dazu, wenn Ali, Nele und ihre Eltern einverstanden sind.
       - type: open-task
         id: be-projekt
         answer: [text]

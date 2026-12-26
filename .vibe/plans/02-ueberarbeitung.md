@@ -50,6 +50,8 @@ Die 14 Lernseiten sagen, wozu sie da sind, leiten aus einem Fund eine Erklärung
 
 **Didaktik je Seite:** Anschluss und Wozu, Fund, eine Erklärung im Fließtext, höchstens ein Merksatz, Definition nur für neue Wörter, Üben als Begründen, offene Aufgabe mit Lage, Adressat, Material, Inhaltscheckliste und Musterlösung.
 
+**Prüfungen (2026-12-26):** Fach- und Lerner-Durchgang (je ein Sub-Agent) fanden widersprüchliche Musterlösungen und Checklisten, fehlende Erklärung für „gut“ beim Website-Urteil, Namen mit wechselndem Beruf und unklare Wörter; behoben. Bewusst so: Zuordnungen und Generatoren wie bisher; BeitragsCheck fragt „Wer“ und „Wie lange“ an den Angaben des Beitrags (Kopie aus der Vorlage).
+
 **Umfang:** keine neuen Bausteine, Seiten, Komponenten oder Fakten. **Quellen:** wie im ersten Plan; keine neuen.
 
 ## Explore
@@ -143,10 +145,10 @@ page, which a link. -->
 - [x] referat: Wiederholung, sammeln, gliedern, vortragen
 - [x] privatsphaere: Wiederholung, oeffentlich und beitraege
 <!-- tasks: slices (7 added): one per competency, as written in Plan -->
-- [ ] A new pattern: load skill `lernapps-learner-check`, do its learner check on the page. Fix what it finds.
-- [ ] Do the learner check of skill `lernapps-learner-check` on each new or changed chapter or round, with its
+- [x] A new pattern: load skill `lernapps-learner-check`, do its learner check on the page. Fix what it finds.
+- [x] Do the learner check of skill `lernapps-learner-check` on each new or changed chapter or round, with its
       whole-app brief. Fix what it finds.
-- [ ] A new pattern: do the subject check of skill `lernapps-learner-check` on the page. Fix what it finds.
+- [x] A new pattern: do the subject check of skill `lernapps-learner-check` on the page. Fix what it finds.
 - [ ] **Checkpoint:** the pattern page, after the first slice. Show it to the creator. A new pattern: ask whether
       the others may follow it, and wait.
 - [ ] Update the content guide so that it describes the app as it is now (`app-content-matches`).
