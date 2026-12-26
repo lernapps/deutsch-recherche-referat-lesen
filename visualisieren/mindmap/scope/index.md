@@ -1,7 +1,8 @@
 # Eine Mindmap bauen
 
 Eine Mindmap hat das Thema in der Mitte, Äste mit Oberbegriffen und Unteräste. Jedes Stichwort hängt an dem Begriff,
-zu dem es als Teil oder Beispiel gehört. Ein Beispiel steht tiefer als sein Oberbegriff.
+zu dem es als Teil oder Beispiel gehört. Ein Beispiel steht tiefer als sein Oberbegriff. Die Mindmap ist eine Art
+Strukturskizze.
 
 ## Gehört nicht dazu
 

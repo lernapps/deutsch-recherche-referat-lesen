@@ -43,7 +43,9 @@ Diese Seite ist eine Wiederholung: Sie wiederholt etwas, das das Kind schon kön
 
 Kurz vortragen und gezielt recherchieren.
 
-Kannst du das schon? Ich kann mit Suchwörtern Material finden und kurz frei darüber sprechen.
+Nach dem Interview hast du viel Stoff. Jetzt machst du daraus dein Referat und trägst es vor. Dafür musst du gezielt
+suchen können, wenn noch etwas fehlt, und kurz vor anderen sprechen. Kannst du das schon? Ich kann mit Suchwörtern
+Material finden und kurz frei darüber sprechen.
 
 Zwei Werkzeuge:
 - Aufgabe | So gehst du vor

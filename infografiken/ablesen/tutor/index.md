@@ -43,36 +43,36 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Werte ablesen und zwei Teile einer Infografik verknüpfen.
 
-### Zwei Teile, eine Antwort
+Zahlen für dein Referat stehen oft nicht in Sätzen, sondern in Bildern mit Säulen, zum Beispiel in
+der Zeitung oder auf einem Aushang zum Vereinsfest. Wer nur eine Säule anschaut, sagt leicht etwas Falsches. Für
+dein Referat musst du wissen, was die Zahl wirklich zählt.
+
+### Eine Säule und ein Satz
 
 - Aufgabe `ig-einstieg` (unten)
 
-### Die Teile
+### Jeder Teil hat seine Aufgabe
+
+Weder der Satz noch die Säule allein reicht, denn eine **Infografik** verteilt die Antworten auf mehrere
+Teile. Der **Titel** sagt, worum es geht. Die Säulen im **Diagramm** zeigen Werte, die du vergleichen
+kannst. Manchmal steht eine Menge auch als **Piktogramme** da, und die Erklärung daneben sagt, für wie viel ein
+Zeichen steht. Ein kurzer Text nennt eine Besonderheit, oft zu einem Jahr. Die **Quellenzeile** unten sagt, wer
+die Zahlen erhoben hat.
+
+Frag dich deshalb zuerst: Wo steht, was ich suche? Oft brauchst du zwei Teile. Sind drei Zeichen zu sehen und
+steht eines für 2, zeigt die Reihe 6. Such die Säule mit der Höhe 6, dann kennst du das Jahr der Reihe.
+
+**Merke: Lies erst, welcher Teil was sagt, und verbinde dann.**
 
 - **Infografik**: Titel, Diagramm, Zeichen und kurzer Text, die zusammen über ein Thema informieren.
 
-- **Quellenzeile**: Die Zeile unter einer Grafik, die sagt, woher die Zahlen stammen.
-
-- **Piktogramm**: Ein kleines Bild, das für eine Menge steht. Die Legende sagt, für wie viel.
-
-Was steht wo?:
-- Teil | Das findest du dort
-- Titel | das Thema
-- Diagramm | Werte zum Vergleichen
-- Zeichen | eine Menge in Bildern, mit Angabe, wofür ein Zeichen steht
-- Text | eine Besonderheit, oft zu einem Jahr
-- Quellenzeile | wer die Zahlen erhoben hat und wann
-
-**Beispiel: Beispiel: verbinden**
-
-Zeichen: „■ ■ ■“, ein Zeichen steht für 2. Das sind 6. Im Diagramm hat nur die Säule für 2023 die Höhe 6.
-Also zeigt die Reihe das Jahr 2023.
-
-- Aufgabe `ig-teile` (unten)
+- **Piktogramm**: Ein kleines Bild, das für eine Menge steht. Die Erklärung daneben sagt, für wie viel.
 
 ### Lies und verbinde
 
-Zuerst: Lies einen Wert aus **einem** Teil.
+- Aufgabe `ig-teile` (unten)
+
+Lies zuerst einen Wert aus **einem** Teil.
 
 - Aufgabe `ig-ablesen` (unten)
 
@@ -84,22 +84,22 @@ Jetzt brauchst du **zwei** Angaben: zwei Säulen oder eine Säule und den Text.
 
 ### Aufgabe ig-einstieg
 
-- Aufgabe: Unter einer Grafik steht: „2024 war jede zweite Gummiente gelb.“ Du willst wissen, wie viele gelbe Enten es 2024 waren. Was brauchst du?
+- Aufgabe: Du willst wissen, wie viele gelbe Gummienten 2024 im Rennen waren. Was brauchst du?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Nur den Satz unter der Grafik, denn dort steht die Zahl. – Der Satz sagt einen Anteil, keine Anzahl.
+  - ✗ Nur den Satz unter dem Diagramm, denn dort steht das Jahr. – Der Satz nennt einen Anteil, aber nicht, wie viele Enten es waren.
   - ✓ Den Satz und die Säule für 2024, beide zusammen. – Die Säule sagt, wie viele Enten es waren. Der Satz sagt, welcher Teil davon gelb war.
-  - ✗ Nur die Säule für 2024, denn sie zählt alles. – Die Säule zählt alle Enten, nicht nur die gelben.
-  - ✗ Die Quellenzeile, weil dort jede Zahl steht. – Die Quellenzeile sagt, wer gezählt hat.
+  - ✗ Nur die Säule für 2024, denn sie zählt alle Enten. – Die Säule zählt alle Enten, nicht nur die gelben.
+  - ✗ Beide Säulen, damit man die zwei Jahre zusammenzählt. – Gefragt ist nur nach 2024.
 - Lösung: Den Satz und die Säule für 2024, beide zusammen.
-- Erklärung: Erst beide Teile zusammen geben die Antwort.
+- Erklärung: Weder die Säule noch der Satz allein genügt. Zusammen ergeben sie die Antwort.
 - Link: [../?via=tutor#ig-einstieg](../?via=tutor#ig-einstieg)
 
 ### Aufgabe ig-teile
 
 - Aufgabe: Du hast eine Infografik über Störche. Wo findest du die Antwort?
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Worum geht es überhaupt? – Titel; In welchem Jahr gab es die meisten Störche? – Diagramm; Wie viele Störche stehen für ein kleines Storchenbild? – Legende bei den Zeichen; Wer hat die Störche gezählt? – Quellenzeile
+- Lösung: Worum geht es überhaupt? – Titel; In welchem Jahr gab es die meisten Störche? – Diagramm; Für wie viele Störche steht ein kleines Storchenbild? – Erklärung neben den Zeichen; Wer hat die Störche gezählt? – Quellenzeile
 - Erklärung: Jeder Teil hat eine Aufgabe. Erst wenn du sie kennst, suchst du gezielt.
 - Link: [../?via=tutor#ig-teile](../?via=tutor#ig-teile)
 
@@ -174,8 +174,7 @@ Jetzt brauchst du **zwei** Angaben: zwei Säulen oder eine Säule und den Text.
   - Nr. 58: **Uferputz an der Flusse** - 2022: 6 volle Müllsäcke - 2023: 18 volle Müllsäcke - 2024: 24 volle Müllsäcke - 2025: 14 volle Müllsäcke 2024 war in jedem zweiten Sack vor allem Plastik. Reihe für 2025: 7 × ■ (steht für 2) Quelle: Zählung des Uferputz-Teams Flussdorf, 2025. Alles ausgedacht. Wie viele volle Müllsäcke waren es 2024? → Lösung: 24
   - Nr. 59: **Uferputz an der Flusse** - 2022: 22 volle Müllsäcke - 2023: 16 volle Müllsäcke - 2024: 12 volle Müllsäcke - 2025: 10 volle Müllsäcke 2025 war in jedem zweiten Sack vor allem Plastik. Reihe für 2022: 11 × ■ (steht für 2) Quelle: Zählung des Uferputz-Teams Flussdorf, 2025. Alles ausgedacht. In welchem Jahr ist die Zahl der vollen Müllsäcke am niedrigsten? - 2022 - 2023 - 2024 - 2025 → Lösung: 2025
   - Nr. 60: **Gummienten im Flussrennen** - 2022: 4 Gummienten - 2023: 6 Gummienten - 2024: 8 Gummienten - 2025: 12 Gummienten 2022 war jede zweite Gummiente gelb. Reihe für 2025: 6 × ■ (steht für 2) Quelle: Zählung des Entenklubs Flussdorf, 2025. Alles ausgedacht. Wie viele Gummienten waren es 2022? → Lösung: 4
-  - Nr. 61: **Uferputz an der Flusse** - 2022: 24 volle Müllsäcke - 2023: 18 volle Müllsäcke - 2024: 10 volle Müllsäcke - 2025: 22 volle Müllsäcke 2025 war in jedem zweiten Sack vor allem Plastik. Reihe für 2022: 12 × ■ (steht für 2) Quelle: Zählung des Uferputz-Teams Flussdorf, 2025. Alles ausgedacht. In welchem Jahr ist die Zahl der vollen Müllsäcke am höchsten? - 2022 - 2023 - 2024 - 2025 → Lösung: 2022
-- Hier stehen die Nummern 1 bis 61 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 60 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe ig-verknuepfen
 
@@ -248,17 +247,22 @@ Jetzt brauchst du **zwei** Angaben: zwei Säulen oder eine Säule und den Text.
   - Nr. 58: **Uferputz an der Flusse** - 2022: 6 volle Müllsäcke - 2023: 18 volle Müllsäcke - 2024: 24 volle Müllsäcke - 2025: 14 volle Müllsäcke 2024 war in jedem zweiten Sack vor allem Plastik. Eine Reihe aus einem der Jahre: 7 × ■ (steht für 2) Quelle: Zählung des Uferputz-Teams Flussdorf, 2025. Alles ausgedacht. Welches Jahr zeigt die Reihe aus Zeichen? - 2022 - 2023 - 2024 - 2025 → Lösung: 2025
   - Nr. 59: **Uferputz an der Flusse** - 2022: 22 volle Müllsäcke - 2023: 16 volle Müllsäcke - 2024: 12 volle Müllsäcke - 2025: 10 volle Müllsäcke 2025 war in jedem zweiten Sack vor allem Plastik. Reihe für 2022: 11 × ■ (steht für 2) Quelle: Zählung des Uferputz-Teams Flussdorf, 2025. Alles ausgedacht. Wie groß ist der Unterschied zwischen 2025 und 2022 (volle Müllsäcke)? → Lösung: 12
   - Nr. 60: **Gummienten im Flussrennen** - 2022: 4 Gummienten - 2023: 6 Gummienten - 2024: 8 Gummienten - 2025: 12 Gummienten 2022 war jede zweite Gummiente gelb. Reihe für 2025: 6 × ■ (steht für 2) Quelle: Zählung des Entenklubs Flussdorf, 2025. Alles ausgedacht. Wie viele Gummienten waren 2022 gelb? → Lösung: 2
-  - Nr. 61: **Uferputz an der Flusse** - 2022: 24 volle Müllsäcke - 2023: 18 volle Müllsäcke - 2024: 10 volle Müllsäcke - 2025: 22 volle Müllsäcke 2025 war in jedem zweiten Sack vor allem Plastik. Eine Reihe aus einem der Jahre: 12 × ■ (steht für 2) Quelle: Zählung des Uferputz-Teams Flussdorf, 2025. Alles ausgedacht. Welches Jahr zeigt die Reihe aus Zeichen? - 2022 - 2023 - 2024 - 2025 → Lösung: 2022
-  - Nr. 62: **Gummienten im Flussrennen** - 2022: 10 Gummienten - 2023: 14 Gummienten - 2024: 20 Gummienten - 2025: 22 Gummienten 2025 war jede zweite Gummiente gelb. Reihe für 2024: 10 × ■ (steht für 2) Quelle: Zählung des Entenklubs Flussdorf, 2025. Alles ausgedacht. Wie groß ist der Unterschied zwischen 2025 und 2024 (Gummienten)? → Lösung: 2
-- Hier stehen die Nummern 1 bis 62 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
+- Hier stehen die Nummern 1 bis 60 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe ig-offen
 
-- Aufgabe: Eine Infografik zeigt eine Säule je Jahr für gezählte Störche und darunter den Satz „2024 war jeder zweite Storch ein Jungtier.“ Schreib auf, wie du herausfindest, wie viele Jungtiere es 2024 waren.
+- Aufgabe: Jonas will in sein Referat schreiben: „2025 gab es 18 Jungstörche.“ Er hat sich dabei die Infografik unten angeschaut. Schreib Jonas, ob sein Satz stimmt, und wenn nicht, welchen Satz er besser nimmt, mit Jahr und wer gezählt hat. Erkläre ihm, wie du auf die Zahl kommst.
+- Material:
+  - Gezählte Störche in Flussdorf (ausgedacht):
+  - - Jahr | Höhe der Säule
+  - - 2024 | 12
+  - - 2025 | 18
+  - Unter dem Diagramm: „2025 war jeder dritte Storch ein Jungtier.“ Quellenzeile: „Zählung der Naturschutzgruppe, 2025.“
 - Antwortformat: in eigenen Worten eintippen
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Du liest zuerst die Säule für 2024 ab. Quelle: [/infografiken/ablesen/#regel](../../../infografiken/ablesen/#regel)
-  - P2 (Inhalt) Du nimmst den Satz dazu und halbierst den Wert. Quelle: [/infografiken/ablesen/#regel](../../../infografiken/ablesen/#regel)
-- Musterantwort: Ich lese die Höhe der Säule für 2024 ab. Der Satz sagt, dass die Hälfte Jungtiere waren. Also halbiere ich die Zahl.
+  - P1 (Inhalt) Jonas’ Satz stimmt nicht: 18 sind alle gezählten Störche 2025, nicht nur die Jungen. Quelle: [/infografiken/ablesen/#regel](../../../infografiken/ablesen/#regel)
+  - P2 (Inhalt) Ich habe die Säule für 2025 und den Satz verbunden: ein Drittel von 18 sind 6 Jungstörche. Quelle: [/infografiken/ablesen/#regel](../../../infografiken/ablesen/#regel)
+  - P3 (Inhalt) Mein neuer Satz nennt die 6 Jungstörche, das Jahr 2025 und wer gezählt hat. Quelle: [/infografiken/ablesen/#regel](../../../infografiken/ablesen/#regel)
+- Musterantwort: Dein Satz stimmt nicht, Jonas. 18 ist die Zahl aller Störche 2025. Jeder dritte davon war ein Jungtier, und ein Drittel von 18 sind 6. Schreib lieber: „2025 zählte die Naturschutzgruppe 18 Störche, 6 davon waren Jungtiere.“
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#ig-offen](../?via=tutor#ig-offen)

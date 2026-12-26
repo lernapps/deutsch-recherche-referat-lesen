@@ -1,7 +1,7 @@
 # Teile einer Infografik
 
-Eine Infografik besteht aus Titel, Diagramm, Zeichen (Piktogrammen), kurzem Text und Quellenzeile. Ein Wert steht an
-einer Stelle. Manche Fragen brauchen zwei Teile: zum Beispiel den Text und eine Säule.
+Eine Infografik besteht aus Titel, Diagramm, Zeichen (Piktogrammen), kurzem Text und Quellenzeile. Jeder Teil sagt
+etwas anderes. Manche Fragen kann man erst mit zwei Teilen beantworten, zum Beispiel mit dem Text und einer Säule.
 
 ## Gehört nicht dazu
 

@@ -42,7 +42,7 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 - Selbsteinschätzung des Kapitels
 - „Das brauchst du hier“
-- „Auf einer Website finden“ · Aufgaben A1, A2
+- „Angaben auf Websites finden“ · Aufgaben A1, A2
 - „Darf die Website ins Referat?“ · Aufgaben A3
 
 ### Kapitel „Tiefer lesen“
@@ -90,6 +90,6 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 ## Die Aufgaben dieser Selbsteinschätzung
 
-- A1: Aufgabe zf-suche der Seite „Auf einer Website finden“
-- A2: Aufgabe zf-zwei der Seite „Auf einer Website finden“
+- A1: Aufgabe zf-suche der Seite „Angaben auf Websites finden“
+- A2: Aufgabe zf-zwei der Seite „Angaben auf Websites finden“
 - A3: Aufgabe website-urteil der Seite „Darf die Website ins Referat?“

@@ -43,7 +43,8 @@ Diese Seite ist eine Wiederholung: Sie wiederholt etwas, das das Kind schon kön
 
 Drei Arten zu lesen, die du auf Websites brauchst.
 
-Kannst du das schon? Ich kann je nach Ziel eine passende Lesetechnik wählen. Auf Websites brauchst du alle drei:
+Für dein Referat am Projekttag holst du Angaben von Websites. Dort liest du nicht alles, sondern wählst je nach
+Ziel. Kannst du das schon? Ich kann je nach Ziel eine passende Lesetechnik wählen.
 
 Lesetechniken:
 - Technik | Wann du sie nimmst

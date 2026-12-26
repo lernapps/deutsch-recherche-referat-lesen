@@ -43,25 +43,25 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Mindmap, Ursache und Folge oder zeitliche Abfolge wählen.
 
-### Teile oder Pfeile?
+Die Mindmap ordnet Teile. Manche Texte sagen aber etwas anderes: warum der Uferweg gesperrt ist oder was man
+nacheinander tun muss, um ein Boot zu bekommen. Zeichnest du das als Mindmap, verlierst du gerade das Wichtige.
+
+### Passt eine Mindmap?
 
 - Aufgabe `sk-wahl` (unten)
 
-### Drei Formen
+### Die Skizze folgt dem Text
+
+In dem Beispiel bewirkt jeder Schritt den nächsten: Regen fällt, deshalb steigt der Fluss, deshalb wird der Weg
+gesperrt. Ein Zusammenhang wie dieser braucht **Pfeile**, keine Äste. Alle diese Zeichnungen heißen
+**Strukturskizzen**, und auch die Mindmap ist eine. Die Form wählst du danach, wie die Sätze zusammenhängen.
+Nennt der Text Teile und Beispiele eines Themas, passt die Mindmap. Sagt er „weil“, „deshalb“ oder „dadurch“,
+zeichnest du von der Ursache zur Folge. Geht es um Schritte mit „erst“, „dann“ oder „wenn … erledigt ist“,
+zeichnest du eine Abfolge. Fehlen solche Wörter, fragst du: Macht das eine das andere, oder kommt es nur danach?
+
+**Merke: Erst fragen: Teile, Ursache oder Reihenfolge? Dann zeichnen.**
 
 - **Strukturskizze**: Eine Zeichnung mit Stichwörtern und Linien oder Pfeilen, die zeigt, wie Aussagen zusammenhängen.
-
-Welche Form wann?:
-- Im Text steht | Skizze
-- Teile und Beispiele eines Themas | Mindmap
-- „weil“, „deshalb“, „dadurch“ | Ursache → Folge
-- „zuerst“, „dann“, „zum Schluss“ | Abfolge von Schritten
-
-**Beispiel: Beispiel und Gegenbeispiel**
-
-„Die Brücke ist nass, deshalb ist sie glatt.“ → Pfeil: nass → glatt.
-
-„Die Brücke hat drei Bögen und ein Geländer.“ Hier bewirkt nichts etwas: Das sind Teile, also Mindmap.
 
 ### Skizziere
 
@@ -88,7 +88,7 @@ Welche Form wann?:
 
 ### Aufgabe sk-ursache
 
-- Aufgabe: „Der Uferweg ist seit Montag gesperrt. Am Sonntag stand das Wasser knöchelhoch auf ihm. Am Samstag hatte es den ganzen Tag gegossen, und Herr Weide trug seine grüne Jacke. In der Nacht stieg die Flusse um einen halben Meter.“ Baue die Kette von der ersten Ursache zur letzten Folge. Eine Angabe im Text ist keine Ursache.
+- Aufgabe: „Der Uferweg ist seit Montag gesperrt. Am Sonntag stand das Wasser knöchelhoch auf ihm. Am Samstag hatte es den ganzen Tag gegossen, und Herr Weide trug seine grüne Jacke. In der Nacht stieg die Flusse um einen halben Meter.“ Baue die Kette von der ersten Ursache zur letzten Folge.
 - Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
 - Lösung: 1. Es regnet den ganzen Tag., 2. Die Flusse steigt um einen halben Meter., 3. Wasser steht auf dem Uferweg., 4. Der Weg wird gesperrt.
 - Erklärung: Die Reihenfolge im Text ist nicht die Reihenfolge des Geschehens. Die grüne Jacke bewirkt nichts.
@@ -117,12 +117,12 @@ Welche Form wann?:
 
 ### Aufgabe sk-referat
 
-- Aufgabe: Zeichne auf Papier eine Skizze zu diesem Text, wähle die Form selbst und schreib unten die Stichwörter auf: „Der Teichgleiter frisst Wasserlinsen. Er baut Nester aus Schilf. Die Jungen sind gestreift. Seine Flügel sind schmal, sein Schnabel ist blau.“ Nutze die Skizze dann als Gliederung für dein Referat.
+- Aufgabe: Herr Weide schreibt eurer Gruppe. Nele war nicht dabei und fragt: „Kannst du mir das kurz skizzieren?“ „Gestern hat der Regen den Steg glitschig gemacht, deshalb haben wir ihn gesperrt. Wenn ihr ein Boot wollt: erst die Weste holen, dann unterschreiben, dann einsteigen. Zum Steg gehören übrigens drei Bretter, zwei Pfosten und ein Geländer.“ Skizziere die drei Teile der Nachricht für Nele, jeden in seiner Form. Schreib Pfeile als „→“ und sag zu jeder Form in ein paar Wörtern, warum.
 - Antwortformat: in eigenen Worten eintippen
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Form passt: Mindmap, weil der Text Teile eines Themas nennt. Quelle: [/visualisieren/skizze/#regel](../../../visualisieren/skizze/#regel)
-  - P2 (Inhalt) Oberbegriffe wie Nahrung, Junge und Aussehen stehen über den Einzelheiten. Quelle: [/visualisieren/mindmap/#regel](../../../visualisieren/mindmap/#regel)
-  - P3 (Form) Nur Stichwörter, keine ganzen Sätze.
-- Musterantwort: Mitte: Teichgleiter. Äste: Nahrung (Wasserlinsen), Junge (gestreift), Nest (aus Schilf), Aussehen (schmale Flügel, blauer Schnabel). Für das Referat werden aus den Ästen die drei Punkte des Hauptteils.
+  - P1 (Inhalt) Regen → Steg glitschig → Steg gesperrt, weil eins das andere bewirkt („deshalb“). Quelle: [/visualisieren/skizze/#regel](../../../visualisieren/skizze/#regel)
+  - P2 (Inhalt) Weste holen → unterschreiben → einsteigen, weil es Schritte nacheinander sind („erst, dann“). Quelle: [/visualisieren/skizze/#regel](../../../visualisieren/skizze/#regel)
+  - P3 (Inhalt) Der Steg als Mindmap mit Bretter, Pfosten und Geländer, weil es Teile sind und nichts etwas bewirkt. Quelle: [/visualisieren/skizze/#regel](../../../visualisieren/skizze/#regel)
+- Musterantwort: Ursache und Folge: Regen → glitschig → gesperrt („deshalb“). Abfolge: Weste → unterschreiben → einsteigen („erst, dann“). Mindmap: Steg in der Mitte, Äste Bretter (drei), Pfosten (zwei) und Geländer, denn das sind Teile.
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#sk-referat](../?via=tutor#sk-referat)

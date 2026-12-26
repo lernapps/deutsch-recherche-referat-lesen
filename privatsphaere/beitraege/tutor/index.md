@@ -43,30 +43,29 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Die vier Fragen an eine Quelle drehen sich um: Du bist selbst die Quelle.
 
-### Erst prüfen, dann posten
+Du weißt jetzt, was andere über dich erfahren können. Am häufigsten entscheidet sich das in einer Sekunde: kurz
+tippen, abschicken. Bei Websites hast du gefragt: Wer, wann, wozu, Belege? Jetzt bist du selbst die Quelle, die Fragen
+ändern sich ein wenig, und du stellst sie dir, bevor du etwas schickst.
+
+### Kommt vorbei!
 
 - Aufgabe `be-einstieg` (unten)
 
 ### Vier Fragen an dich
 
-Umgekehrter Quellen-Check:
-- Frage | Worauf du achtest
-- Wer sieht ihn? | Freundesliste oder alle
-- Wie lange bleibt er? | Andere können ihn speichern
-- Wozu teile ich ihn? | informieren, unterhalten, verkaufen, überzeugen
-- Wen zeigt er? | Sind andere dabei, und haben sie zugestimmt?
+Ein Satz an alle kann nicht mehr zurückgeholt werden, sobald jemand ihn gespeichert hat. Deshalb stellst du vorher
+vier Fragen: **Wer** sieht den Beitrag, die Freundesliste oder alle? **Wie lange** bleibt er, auch als Kopie bei
+anderen? **Wozu** teilst du ihn: informieren, unterhalten, verkaufen oder überzeugen? Und **wen** zeigt oder nennt
+er außer dir, und haben diese Personen zugestimmt? Das Wozu entscheidet mit: Reicht für dein Ziel ein kleinerer Kreis, teilst du nur dort.
+Die Antworten führen zu einem von drei Urteilen.
 
 Dein Urteil:
 - Urteil | Wann?
 - nicht teilen | Privates, und alle sehen es
-- ändern | jemand ungefragt; Privates für die Freundesliste; für alle: Bild mit anderen oder mit deinem Gesicht
+- ändern | Jemand ist ungefragt dabei. Oder Privates geht an die Freundesliste. Oder an alle geht ein Bild mit anderen oder mit deinem Gesicht.
 - so teilen | nichts davon
 
-**Beispiel: Zwei Beiträge**
-
-„Mein Bild vom Fluss, ohne Menschen“ an die Freundesliste: so teilen.
-
-Dasselbe mit Toms Gesicht, ohne ihn zu fragen: ändern. Mit deiner Adresse für alle: nicht teilen.
+**Merke: Erst die vier Fragen, dann abschicken.**
 
 ### Prüfe die Beiträge
 
@@ -185,25 +184,37 @@ Dasselbe mit Toms Gesicht, ohne ihn zu fragen: ändern. Mit deiner Adresse für 
 
 ### Aufgabe be-fall
 
-- Aufgabe: Im Klassenchat soll ein Foto vom Uferputz geteilt werden. Darauf sind Pia, Ali und Nele. Schreib drei Sätze: Was tust du vorher, was, wenn jemand Nein sagt, und was schreibst du darunter?
+- Aufgabe: Finn schreibt dir: „Ich stelle das jetzt für alle ein, okay?“ Sag Finn, ob er das so teilen soll. Stell dabei die vier Fragen und schreib ihm eine bessere Fassung.
+- Material:
+  - Finns Beitrag, sichtbar für alle (ausgedacht):
+  - - Teil | Inhalt
+  - - Bild | Finn, Ali und Nele am Bootssteg. Ali und Nele wissen nichts davon.
+  - - Text | „Heute allein ohne Eltern am Bootssteg bis 18 Uhr! Kommt rum!“
 - Antwortformat: in eigenen Worten eintippen
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Alle, die zu erkennen sind, und ihre Eltern werden vorher gefragt. Quelle: [/privatsphaere/oeffentlich/#regel](../../../privatsphaere/oeffentlich/#regel)
-  - P2 (Inhalt) Bei Nein: Bild nicht teilen oder die Person weglassen. Quelle: [/privatsphaere/beitraege/#regel](../../../privatsphaere/beitraege/#regel)
-  - P3 (Inhalt) Unter dem Bild steht nichts Privates. Quelle: [/privatsphaere/oeffentlich/#regel](../../../privatsphaere/oeffentlich/#regel)
-- Musterantwort: Ich frage zuerst Pia, Ali und Nele und ihre Eltern, ob ich das Foto im Klassenchat teilen darf. Sagt jemand Nein, schicke ich ein Bild ohne diese Person oder gar keins. Darunter schreibe ich nur, dass wir das Ufer sauber gemacht haben.
+  - P1 (Inhalt) Urteil „nicht teilen“: Alle könnten lesen, dass Finn allein ist, wo und bis wann. Quelle: [/privatsphaere/beitraege/#regel](../../../privatsphaere/beitraege/#regel)
+  - P2 (Inhalt) Ali und Nele sind zu erkennen und nicht gefragt. Sie und ihre Eltern müssen erst Ja sagen. Quelle: [/privatsphaere/oeffentlich/#regel](../../../privatsphaere/oeffentlich/#regel)
+  - P3 (Inhalt) Der Beitrag kann gespeichert werden, auch wenn Finn ihn später löscht. Quelle: [/privatsphaere/beitraege/#regel](../../../privatsphaere/beitraege/#regel)
+  - P4 (Inhalt) Meine bessere Fassung geht nur an die Freundesliste, ohne Ort, Zeit und andere im Bild, denn zum Treffen reicht der kleine Kreis. Quelle: [/privatsphaere/beitraege/#regel](../../../privatsphaere/beitraege/#regel)
+- Musterantwort: Finn, bitte nicht so. Du willst doch nur jemanden zum Treffen finden. Wer das liest, weiß, dass du allein bist, wo und bis wann, und jeder kann es speichern. Ali und Nele sind zu sehen, die haben gar nicht Ja gesagt. Stell lieber nur an deine Freundesliste: „Wer hat Lust, sich mit mir zu treffen? Schreibt mir.“ Das Foto kommt erst dazu, wenn Ali, Nele und ihre Eltern einverstanden sind.
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#be-fall](../?via=tutor#be-fall)
 
 ### Aufgabe be-projekt
 
-- Aufgabe: Zum Abschluss des Projekttags: Du willst dein Referat als Plakat mit einem Foto der Gruppe teilen. Nenne in Stichwörtern eine geprüfte Quelle, deine drei Teile, eine Stichwortkarte und was du vor dem Teilen klärst.
+- Aufgabe: Zum Abschluss: Emil will euer Referat als Plakat ins Netz stellen und schickt dir diesen Entwurf. „So?“ Schreib Emil, was er vor dem Teilen ändern muss. Denk an alles, was du in diesem Projekt geprüft hast.
+- Material:
+  - Emils Entwurf, sichtbar für alle (ausgedacht):
+  - - Teil | Inhalt
+  - - Bild | Emil, Sami und du vor dem Plakat
+  - - Text | „Biber in Flussdorf: hundert Biber! Quelle: Internet. Kommt heute Nachmittag alle zu mir, Ahornstraße 7!“
+  - - Deine Notiz | Flussamt, Zählung März: zwölf Biber in vier Familien.
 - Antwortformat: in eigenen Worten eintippen
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Quelle mit Wer und Wann, die du geprüft hast. Quelle: [/websites/pruefen/#regel](../../../websites/pruefen/#regel)
-  - P2 (Inhalt) Einleitung, Hauptteil, Schluss. Quelle: [/referat/gliedern/#regel](../../../referat/gliedern/#regel)
-  - P3 (Inhalt) Stichwörter statt Sätze auf der Karte. Quelle: [/referat/vortragen/#regel](../../../referat/vortragen/#regel)
-  - P4 (Inhalt) Alle auf dem Foto und ihre Eltern fragen, Kreis nennen. Quelle: [/privatsphaere/oeffentlich/#regel](../../../privatsphaere/oeffentlich/#regel)
-- Musterantwort: Quelle: Flussamt, Zählung März. Teile: Frage nach den nächtlichen Baumfällern; Nahrung, Damm, Schutz; Zusammenfassung und Quelle. Karte: 12 Tiere – 4 Familien – März. Vorher: alle und ihre Eltern fragen, ob das Plakat ins Schulhaus darf.
+  - P1 (Inhalt) „Hundert Biber“ ist nicht belegt. Besser: zwölf Biber in vier Familien, Flussamt, Zählung März. Quelle: [/websites/pruefen/#regel](../../../websites/pruefen/#regel)
+  - P2 (Inhalt) „Quelle: Internet“ nennt niemanden. Die Quelle heißt Flussamt. Quelle: [/infografiken/aussage/#regel](../../../infografiken/aussage/#regel)
+  - P3 (Inhalt) Die Adresse und die Einladung für alle gehören nicht hinein. Quelle: [/privatsphaere/oeffentlich/#regel](../../../privatsphaere/oeffentlich/#regel)
+  - P4 (Inhalt) Vor dem Teilen fragen wir alle auf dem Bild und ihre Eltern, sonst ein Bild ohne Gesichter. Quelle: [/privatsphaere/oeffentlich/#regel](../../../privatsphaere/oeffentlich/#regel)
+- Musterantwort: Emil, ändere vier Dinge. Schreib „Zwölf Biber in vier Familien (Flussamt, Zählung März)“ statt „hundert Biber, Internet“. Lass die Adresse und die Einladung weg. Bevor das Bild rausgeht, fragen wir Sami und unsere Eltern, oder wir nehmen nur das Plakat ohne uns.
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#be-projekt](../?via=tutor#be-projekt)

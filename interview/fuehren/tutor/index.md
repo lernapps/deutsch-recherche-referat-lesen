@@ -43,24 +43,25 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Bei unklaren Antworten die passende Nachfrage wählen.
 
-### Zuhören, dann nachfragen
+Deine Fragen stehen. Im echten Gespräch kommt aber selten die fertige Antwort: „Ach, da ist so einiges los.“ Mit so
+einem Satz kannst du im Referat nichts anfangen. Dann musst du im richtigen Moment noch einmal fragen, so wie du auch
+bei Freunden nachfragst, wenn sie nur halb erzählen.
+
+### „Nicht leicht“
 
 - Aufgabe `fu-einstieg` (unten)
 
-### Gute Nachfragen
+### Frag nach dem, was fehlt
+
+„Die Biber haben es nicht leicht“ klingt nach etwas, sagt aber nicht, was. Die gute Antwort darauf ist eine
+**Nachfrage** nach genau diesem Loch. Je nachdem, was fehlt, klingt sie anders. Ist die Antwort zu allgemein,
+fragst du: „Was meinen Sie genau mit …?“ Fehlt ein Beispiel, bittest du darum. Braucht sie eine Zahl, fragst du
+nach ungefähr wie viel. Sagt jemand nicht, woher er etwas weiß, fragst du danach. Und frag so, dass die Person
+frei antworten kann: „Sie finden das doch schlimm, oder?“ lässt kaum eine andere Antwort zu.
+
+**Merke: Frag nach dem, was noch fehlt, und leg der Person nichts in den Mund.**
 
 - **Nachfrage**: Eine weitere Frage, die klärt, was in einer Antwort noch fehlt oder unklar ist.
-
-Wenn die Antwort …:
-- Wenn | Dann frag
-- zu allgemein ist | Was meinen Sie genau mit …?
-- kein Beispiel hat | Haben Sie ein Beispiel?
-- eine Zahl braucht | Wie viele sind das ungefähr?
-- nicht sagt, woher | Woher wissen Sie das?
-
-**Merke: Typischer Fehler**
-
-Suggestivfragen wie „Sie finden das doch auch schlimm, oder?“ legen die Antwort fest.
 
 ### Führe das Gespräch
 
@@ -94,7 +95,7 @@ Frau Dorn: „Vor allem Spaziergänger, weil der Uferweg nass ist. Und im Sommer
 
 ### Aufgabe fu-einstieg
 
-- Aufgabe: Du interviewst Frau Dorn, die Leiterin des Flussamts. Sie sagt: „Die Biber haben es hier nicht leicht.“ Was tust du?
+- Aufgabe: Du interviewst Frau Dorn, die beim Flussamt arbeitet. Sie sagt: „Die Biber haben es hier nicht leicht.“ Was tust du?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
   - ✗ Du gehst sofort zur nächsten Frage auf deiner Liste. – Dann weißt du nicht, was „nicht leicht“ bedeutet.
@@ -175,12 +176,13 @@ Frau Dorn: „Vor allem Spaziergänger, weil der Uferweg nass ist. Und im Sommer
 
 ### Aufgabe fu-nachfrage
 
-- Aufgabe: Herr Weide sagt: „Früher war der Fluss anders.“ Schreib zwei Nachfragen, die klären, was er meint.
+- Aufgabe: Du interviewst Herrn Brink, einen Angler. Er sagt: „Seit dem Sommer ist am Ufer einiges los. Manche machen da, was sie wollen. Und die Biber sind sowieso überall.“ Schreib zu jedem der drei Sätze eine höfliche Nachfrage und sag, was sie klären soll.
 - Antwortformat: in eigenen Worten eintippen
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Eine Nachfrage zielt auf „anders“: was, wie oder woran. Quelle: [/interview/fuehren/#regel](../../../interview/fuehren/#regel)
-  - P2 (Inhalt) Keine Nachfrage legt die Antwort schon fest. Quelle: [/interview/fuehren/#regel](../../../interview/fuehren/#regel)
-  - P3 (Form) Höflich mit „Sie“.
-- Musterantwort: Was war damals anders am Fluss? Können Sie ein Beispiel nennen, das Sie selbst erlebt haben?
+  - P1 (Inhalt) Zu „einiges los“ frage ich, was genau seit dem Sommer passiert, mit einem Beispiel. Quelle: [/interview/fuehren/#regel](../../../interview/fuehren/#regel)
+  - P2 (Inhalt) Zu „manche“ frage ich, wer gemeint ist und was diese Leute tun. Quelle: [/interview/fuehren/#regel](../../../interview/fuehren/#regel)
+  - P3 (Inhalt) Zu „überall“ frage ich, wo oder wie viele und woher er das weiß. Quelle: [/interview/fuehren/#regel](../../../interview/fuehren/#regel)
+  - P4 (Inhalt) Keine meiner Nachfragen gibt die Antwort vor, etwa „Das sind doch die Kanufahrer, oder?“. Quelle: [/interview/fuehren/#regel](../../../interview/fuehren/#regel)
+- Musterantwort: „Was genau ist seit dem Sommer los? Haben Sie ein Beispiel?“ Damit erfahre ich, was er meint. „Wen meinen Sie mit ‚manche‘, und was tun die?“ Damit weiß ich, über wen er spricht. „Wo sind die Biber überall? Haben Sie das selbst gesehen?“ So merke ich, ob er das selbst gesehen hat.
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#fu-nachfrage](../?via=tutor#fu-nachfrage)

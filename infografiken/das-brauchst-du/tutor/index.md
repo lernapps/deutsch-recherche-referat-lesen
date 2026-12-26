@@ -43,7 +43,9 @@ Diese Seite ist eine Wiederholung: Sie wiederholt etwas, das das Kind schon kön
 
 Titel, Achsen und Werte eines Säulendiagramms lesen.
 
-Kannst du das schon? Ich kann aus einem Säulendiagramm einen Wert ablesen und sagen, was er zählt.
+Du hast Texte verglichen. In deinem Referat kommen auch Zahlen vor, und die stehen oft als Säulen in einem Bild.
+Damit du sie richtig weitergibst, musst du ein Diagramm lesen können. Kannst du das schon? Ich kann aus einem
+Säulendiagramm einen Wert ablesen und sagen, was er zählt.
 
 Ein Diagramm in drei Schritten:
 - Schritt | Frage

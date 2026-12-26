@@ -43,25 +43,27 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Einleitung, Hauptteil und Schluss mit ihrer Aufgabe für das Publikum.
 
-### Womit beginnen?
+Du hast ausgewählt, was hineinkommt. Legst du es einfach nacheinander auf den Tisch, weiß niemand, warum er
+zuhören soll und was er sich merken soll. Wenn in der Klasse jemand etwas erzählt, hörst du ja auch nur weiter zu,
+wenn du neugierig bist.
+
+### Welcher erste Satz?
 
 - Aufgabe `gl-einstieg` (unten)
 
-### Drei Teile, drei Aufgaben
+### Drei Teile mit je einer Aufgabe
+
+Der gute Anfang stellt eine Frage, über die man nachdenkt. Damit tut er, was die **Einleitung** tun soll: neugierig
+machen und das Thema nennen. Im **Hauptteil** lernen deine Zuhörer etwas, in zwei bis vier Punkten
+nacheinander, und jeder Punkt gehört zum Thema. Der **Schluss** gibt ihnen mit, was sie sich merken sollen, sagt,
+wie es weitergeht, und nennt die Quellen. Ein neuer Punkt gehört dort nicht hin. „Übrigens wiegen Biber viel. Das
+war’s.“ erfüllt keine dieser Aufgaben.
+
+Der Plan, was in welcher Reihenfolge kommt, ist die **Gliederung**.
+
+**Merke: Neugierig machen, etwas erzählen, zum Merken zusammenfassen.**
 
 - **Gliederung**: Der Plan eines Referats: was in Einleitung, Hauptteil und Schluss in welcher Reihenfolge kommt.
-
-Was das Publikum in jedem Teil braucht:
-- Teil | Das Publikum soll
-- Einleitung | neugierig werden und das Thema kennen
-- Hauptteil | etwas erfahren, zwei bis vier Punkte nacheinander
-- Schluss | sich das Wichtigste merken, einen Ausblick hören, die Quellen erfahren
-
-**Beispiel: Guter und schwacher Schluss**
-
-Gut: „Biberdämme stauen das Wasser, ein Rohr kann helfen. Nächstes Jahr wird wieder gezählt. Quelle: Flussamt.“
-
-Schwach: „Übrigens wiegen Biber viel. Das war’s.“ Neues statt Zusammenfassung, keine Quelle.
 
 ### Gliedere
 
@@ -81,7 +83,7 @@ Schwach: „Übrigens wiegen Biber viel. Das war’s.“ Neues statt Zusammenfas
   - ✗ Mein Thema sind jetzt die Biber. – Das nennt das Thema, weckt aber wenig Neugier.
   - ✓ Wisst ihr, wer nachts an unserem Ufer Bäume fällt? – Die Frage bringt die Klasse zum Mitdenken.
   - ✗ Biber sind Säugetiere mit breitem Schwanz. – Eine Tatsache, aber ohne Grund zuzuhören.
-  - ✗ Ich habe leider nicht viel gefunden. – Das nimmt der Klasse die Lust.
+  - ✗ Heute erzähle ich euch alles über Biber. – Das verspricht zu viel und macht noch nicht neugierig.
 - Lösung: Wisst ihr, wer nachts an unserem Ufer Bäume fällt?
 - Erklärung: Die Einleitung soll Neugier wecken und das Thema nennen.
 - Link: [../?via=tutor#gl-einstieg](../?via=tutor#gl-einstieg)
@@ -118,12 +120,20 @@ Schwach: „Übrigens wiegen Biber viel. Das war’s.“ Neues statt Zusammenfas
 
 ### Aufgabe gl-eigene
 
-- Aufgabe: Schreib zu „Die Flusse in Flussdorf“ eine Gliederung in Stichwörtern: Einleitung mit einer Neugierfrage, drei Punkte im Hauptteil, Schluss mit Quellen.
+- Aufgabe: Ali hält das Referat „Biber an der Flusse“ und schickt dir seinen Plan: „Schau mal, passt das?“ Schreib Ali, was du ändern würdest, und gib ihm eine neue Gliederung in Stichwörtern. Benutze nur seinen Plan und die Notizen darunter.
+- Material:
+  - Alis Plan (ausgedacht):
+  - - Teil | Stichwörter
+  - - Einleitung | Ich habe viel gefunden.
+  - - Hauptteil | Biber fällen Bäume · Kanu kostet 12 Euro · Damm staut Wasser · Brücke 1872 gebaut
+  - - Schluss | Biber wiegen viel. Danke.
+  - Alis Notizen: „Flussamt: Im Herbst wird wieder gezählt.“ „Lexikon: Biber bauen Dämme.“
 - Antwortformat: in eigenen Worten eintippen
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Drei Teile: Einleitung, Hauptteil, Schluss. Quelle: [/referat/gliedern/#regel](../../../referat/gliedern/#regel)
-  - P2 (Inhalt) Zwei bis vier Punkte, die alle zum Thema gehören. Quelle: [/referat/gliedern/#regel](../../../referat/gliedern/#regel)
-  - P3 (Inhalt) Der Schluss hat Zusammenfassung, Ausblick und Quellen. Quelle: [/referat/gliedern/#regel](../../../referat/gliedern/#regel)
-- Musterantwort: Einleitung: Wie tief ist unser Fluss? Hauptteil: Länge und Verlauf, Tiere am Ufer, Schutz und Regeln. Schluss: Zusammenfassung; Ausblick: Im Herbst wird wieder gezählt. Quellen: Lexikon, Flussamt, Interview mit Frau Dorn.
+  - P1 (Inhalt) Die Einleitung bekommt eine Neugierfrage und nennt das Thema Biber. Quelle: [/referat/gliedern/#regel](../../../referat/gliedern/#regel)
+  - P2 (Inhalt) „Kanu 12 Euro“ und „Brücke 1872“ fliegen raus, weil sie nicht zu den Bibern gehören. Quelle: [/referat/gliedern/#regel](../../../referat/gliedern/#regel)
+  - P3 (Inhalt) Der Hauptteil geht von den Bäumen zum Damm zur Folge, zum Beispiel höherem Wasser. Quelle: [/referat/gliedern/#regel](../../../referat/gliedern/#regel)
+  - P4 (Inhalt) Der Schluss fasst zusammen, gibt einen Ausblick und nennt Quellen, ohne neuen Punkt wie das Gewicht. Quelle: [/referat/gliedern/#regel](../../../referat/gliedern/#regel)
+- Musterantwort: Ali, wirf die Kanus und die Brücke raus. Einleitung: „Wisst ihr, wer nachts an unserem Ufer Bäume fällt?“ Thema Biber. Hauptteil: Biber fällen Bäume – sie bauen damit Dämme – das Wasser steigt. Schluss: Merkt euch: Dämme stauen Wasser; im Herbst wird wieder gezählt; Quelle: Flussamt und Lexikon.
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#gl-eigene](../?via=tutor#gl-eigene)

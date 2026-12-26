@@ -42,7 +42,7 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 - Selbsteinschätzung des Kapitels
 - „Das brauchst du hier“
-- „Auf einer Website finden“
+- „Angaben auf Websites finden“
 - „Darf die Website ins Referat?“
 
 ### Kapitel „Tiefer lesen“

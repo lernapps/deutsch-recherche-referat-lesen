@@ -43,8 +43,9 @@ Diese Seite ist eine Wiederholung: Sie wiederholt etwas, das das Kind schon kön
 
 Die Kernaussage eines Absatzes in eigenen Worten sagen.
 
-Kannst du das schon? Ich kann das Wichtigste eines Absatzes kurz in eigenen Worten sagen. Erst wenn du das
-verstanden hast, kannst du Texte verknüpfen und vergleichen.
+Auf den Websites hast du Angaben gesucht. Jetzt geht es um ganze Texte für dein Referat: was sie andeuten und wo
+sie sich unterscheiden. Dafür musst du erst sagen können, worum es in einem Absatz geht. Kannst du das schon? Ich
+kann das Wichtigste eines Absatzes kurz in eigenen Worten sagen.
 
 So findest du die Kernaussage:
 - Schritt | Frage an den Text

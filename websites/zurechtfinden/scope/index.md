@@ -1,9 +1,8 @@
-# Auf einer Website finden
+# Angaben auf Websites finden
 
-Eine Website liest man nicht von oben bis unten. Man sucht gezielt: zuerst das Menü lesen und überlegen, unter
-welchem Punkt die Angabe steht, dann Links im Text folgen, dann das Suchfeld nutzen. Wer für die Website
-verantwortlich ist, steht im Impressum, meist ganz unten. Teile einer Website: Startseite, Menü, Unterseite, Link,
-Suchfeld, Impressum.
+Eine Website liest man nicht von oben bis unten. Jede Unterseite hat ein Thema. Zu ihr führen drei Wege: ein
+Menüpunkt, ein Link im Text oder das Suchfeld. Wer für die Website verantwortlich ist, steht auf der Unterseite
+Impressum, meist unten verlinkt. Eine aktuelle Ausnahme (Aktuelles) gilt vor der allgemeinen Regel.
 
 ## Gehört nicht dazu
 

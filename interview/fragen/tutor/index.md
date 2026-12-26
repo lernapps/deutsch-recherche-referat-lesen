@@ -41,43 +41,51 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 ## Kontext: die Seite „Fragen vorbereiten“
 
-Offene und geschlossene Fragen unterscheiden und ordnen.
+Offene und geschlossene Fragen unterscheiden, Vorgaben erkennen und ordnen.
 
-### Zwei Fragen, zwei Antworten
+Du hast gelesen, verglichen und gezeichnet. Manches steht aber nirgends, zum Beispiel wie es morgens am Fluss wirklich
+ist. Das weiß ein Mensch, den du fragst. Ein Interview ist schnell vorbei, wenn die Fragen nur ein Ja holen. Das
+kennst du auch von „Wie war’s?“, „Gut.“.
+
+### Zwei Antworten
+
+Zweimal dieselbe Frau Dorn vom Flussamt (ausgedacht):
+
+„Arbeiten Sie gern am Fluss?“ – „Ja.“
+
+„Was haben Sie heute Morgen erlebt?“ – „Um sieben habe ich die Messlatte abgelesen, dann lag am Ufer ein
+frisch angenagter Baum …“
 
 - Aufgabe `fg-einstieg` (unten)
 
-### Offen, geschlossen und die Reihenfolge
+### Was eine Frage mit der Antwort macht
+
+Die erste Frage lässt Platz für ein Wort, die zweite für eine Geschichte. Das ist der Unterschied zwischen
+**geschlossen** und **offen**. Stell dir die kürzeste höfliche Antwort vor: Reicht ein Ja, ein Wort oder eine
+Zahl, ist die Frage geschlossen. Ein Fragewort hilft dabei nicht immer, denn „Seit wann …?“ braucht nur eine Zahl.
+
+Ganz unabhängig davon kann eine Frage auch eine Antwort **vorgeben**, dann heißt sie **Suggestivfrage**. „Sie finden doch auch, dass Biber nerven,
+oder?“ ist geschlossen und gibt vor. „Warum ist die Flusse so schrecklich gefährlich?“ ist offen und gibt trotzdem
+vor. Darum prüfst du jede Frage zweimal: Was kann man antworten, und was lege ich schon hinein?
+
+Die Reihenfolge ist wie bei einem Gespräch: erst leicht, dann allgemein, dann genau, zum Schluss offen für alles,
+was die Person noch sagen will. Der leichte Einstieg darf ruhig geschlossen sein.
+
+**Merke: Wo du erzählt bekommen willst, frag offen, und leg keine Antwort in die Frage.**
+
+- **Offene Frage**: Eine Frage, auf die ein Ja, ein Nein, ein Wort oder eine Zahl nicht reicht.
 
 - **Geschlossene Frage**: Eine Frage, auf die ein Ja, ein Nein, ein Wort oder eine Zahl reicht.
 
 - **Suggestivfrage**: Eine Frage, die die Antwort schon vorgibt, etwa „Sie finden doch auch …, oder?“
 
-- **Offene Frage**: Eine Frage, auf die ein Ja, ein Nein, ein Wort oder eine Zahl nicht reicht.
-
-Zwei Arten:
-- Art | Erkennungsprobe
-- offen | Die Antwort braucht Erzählen. Oft mit Wie, Was, Warum.
-- geschlossen | Ja, Nein, ein Wort oder eine Zahl reichen.
-
-**Merke: Probe**
-
-Stell dir die kürzeste höfliche Antwort vor. Ist sie ein Wort oder eine Zahl, ist die Frage geschlossen.
-
-Reihenfolge im Gespräch:
-- Teil | Beispiel
-- leichter Einstieg | Seit wann arbeiten Sie hier?
-- allgemein | Was passiert am Fluss?
-- genauer | Wie zählen Sie die Biber?
-- Schluss | Was möchten Sie noch sagen?
-
-### Sortiere und ordne
+### Prüfe und verbessere
 
 - Aufgabe `fg-sortieren` (unten)
 
-- Aufgabe `fg-ordnen` (unten)
-
 - Aufgabe `fg-umbauen` (unten)
+
+- Aufgabe `fg-ordnen` (unten)
 
 - Aufgabe `fg-eigene` (unten)
 
@@ -159,17 +167,7 @@ Reihenfolge im Gespräch:
   - Nr. 54: Du interviewst Frau Dorn vom Flussamt. Offene Fragen laden zum Erzählen ein, geschlossene Fragen kann man mit Ja, Nein, einem Wort oder einer Zahl beantworten. Offene Frage · Geschlossene Frage - Können Sie mir erzählen, wie Sie den ersten Biber gesehen haben? - Wer liest bei Ihnen die Messlatte ab? - Haben Sie schon einmal einen Biber gesehen? - Wie läuft ein Morgen am Wehr ab? - Was erleben Sie beim Zählen der Biber? - Wie verändert sich die Flusse im Frühling? → Lösung: - Können Sie mir erzählen, wie Sie den ersten Biber gesehen haben? → Offene Frage / Geschlossene Frage - Wer liest bei Ihnen die Messlatte ab? → Geschlossene Frage - Haben Sie schon einmal einen Biber gesehen? → Geschlossene Frage - Wie läuft ein Morgen am Wehr ab? → Offene Frage - Was erleben Sie beim Zählen der Biber? → Offene Frage - Wie verändert sich die Flusse im Frühling? → Offene Frage
   - Nr. 55: Du interviewst Frau Dorn vom Flussamt. Offene Fragen laden zum Erzählen ein, geschlossene Fragen kann man mit Ja, Nein, einem Wort oder einer Zahl beantworten. Offene Frage · Geschlossene Frage - Haben Sie schon einmal einen Biber gesehen? - Wer liest bei Ihnen die Messlatte ab? - Gibt es Biber in Flussdorf? - Wie viele Biber sind es? - Was erleben Sie beim Zählen der Biber? - Seit wann gibt es das Flussamt? → Lösung: - Haben Sie schon einmal einen Biber gesehen? → Geschlossene Frage - Wer liest bei Ihnen die Messlatte ab? → Geschlossene Frage - Gibt es Biber in Flussdorf? → Geschlossene Frage - Wie viele Biber sind es? → Geschlossene Frage - Was erleben Sie beim Zählen der Biber? → Offene Frage - Seit wann gibt es das Flussamt? → Geschlossene Frage
   - Nr. 56: Du interviewst Frau Dorn vom Flussamt. Offene Fragen laden zum Erzählen ein, geschlossene Fragen kann man mit Ja, Nein, einem Wort oder einer Zahl beantworten. Offene Frage · Geschlossene Frage - Haben Sie schon einmal einen Biber gesehen? - Was ist bei Ihrer letzten Zählung passiert? - Können Sie mir erzählen, wie Sie den ersten Biber gesehen haben? - Wie verändert sich die Flusse im Frühling? - Was erleben Sie beim Zählen der Biber? - Wer liest bei Ihnen die Messlatte ab? → Lösung: - Haben Sie schon einmal einen Biber gesehen? → Geschlossene Frage - Was ist bei Ihrer letzten Zählung passiert? → Offene Frage - Können Sie mir erzählen, wie Sie den ersten Biber gesehen haben? → Offene Frage / Geschlossene Frage - Wie verändert sich die Flusse im Frühling? → Offene Frage - Was erleben Sie beim Zählen der Biber? → Offene Frage - Wer liest bei Ihnen die Messlatte ab? → Geschlossene Frage
-  - Nr. 57: Du interviewst Frau Dorn vom Flussamt. Offene Fragen laden zum Erzählen ein, geschlossene Fragen kann man mit Ja, Nein, einem Wort oder einer Zahl beantworten. Offene Frage · Geschlossene Frage - Wie läuft ein Morgen am Wehr ab? - Wer liest bei Ihnen die Messlatte ab? - Wie verändert sich die Flusse im Frühling? - Können Sie mir erzählen, wie Sie den ersten Biber gesehen haben? - Wann haben Sie den letzten Biber gesehen? - Seit wann gibt es das Flussamt? → Lösung: - Wie läuft ein Morgen am Wehr ab? → Offene Frage - Wer liest bei Ihnen die Messlatte ab? → Geschlossene Frage - Wie verändert sich die Flusse im Frühling? → Offene Frage - Können Sie mir erzählen, wie Sie den ersten Biber gesehen haben? → Offene Frage / Geschlossene Frage - Wann haben Sie den letzten Biber gesehen? → Geschlossene Frage - Seit wann gibt es das Flussamt? → Geschlossene Frage
-  - Nr. 58: Du interviewst Frau Dorn vom Flussamt. Offene Fragen laden zum Erzählen ein, geschlossene Fragen kann man mit Ja, Nein, einem Wort oder einer Zahl beantworten. Offene Frage · Geschlossene Frage - Wie sieht ein Arbeitstag am Fluss für Sie aus? - Warum brauchen Biber Ruhe? - Können Sie mir erzählen, wie Sie den ersten Biber gesehen haben? - Seit wann gibt es das Flussamt? - Wie viele Biber sind es? - Was erleben Sie beim Zählen der Biber? → Lösung: - Wie sieht ein Arbeitstag am Fluss für Sie aus? → Offene Frage - Warum brauchen Biber Ruhe? → Offene Frage - Können Sie mir erzählen, wie Sie den ersten Biber gesehen haben? → Offene Frage / Geschlossene Frage - Seit wann gibt es das Flussamt? → Geschlossene Frage - Wie viele Biber sind es? → Geschlossene Frage - Was erleben Sie beim Zählen der Biber? → Offene Frage
-- Hier stehen die Nummern 1 bis 58 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
-
-### Aufgabe fg-ordnen
-
-- Aufgabe: Bring die vier Fragen an Frau Dorn in eine gute Reihenfolge für das Gespräch.
-- Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
-- Lösung: 1. Seit wann arbeiten Sie beim Flussamt?, 2. Was geschieht im Lauf eines Jahres am Fluss?, 3. Woran erkennen Sie, dass ein Biberrevier bewohnt ist?, 4. Was sollten wir unbedingt noch wissen?
-- Erklärung: Leichter Einstieg, dann allgemein, dann genauer, zum Schluss offen für alles Weitere.
-- Link: [../?via=tutor#fg-ordnen](../?via=tutor#fg-ordnen)
+- Hier stehen die Nummern 1 bis 56 von 67. Sitzt das Kind an einer anderen Nummer, schick ihm den Link zu einer Nummer von hier.
 
 ### Aufgabe fg-umbauen
 
@@ -181,17 +179,26 @@ Reihenfolge im Gespräch:
   - ✗ Warum ist die Flusse denn so schrecklich gefährlich? – Offen, aber die Frage gibt die Antwort schon vor.
   - ✗ Welche Stelle an der Flusse ist die gefährlichste? – Ein Ortsname reicht.
 - Lösung: Wodurch kann die Flusse für Menschen gefährlich werden?
-- Erklärung: Offen ist eine Frage, die zum Erzählen bringt und nichts vorgibt.
+- Erklärung: Gut ist eine Frage, die offen ist und nichts vorgibt.
 - Link: [../?via=tutor#fg-umbauen](../?via=tutor#fg-umbauen)
+
+### Aufgabe fg-ordnen
+
+- Aufgabe: Bring die vier Fragen an Frau Dorn in eine gute Reihenfolge für das Gespräch.
+- Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
+- Lösung: 1. Seit wann arbeiten Sie beim Flussamt?, 2. Was geschieht im Lauf eines Jahres am Fluss?, 3. Woran erkennen Sie, dass ein Biberrevier bewohnt ist?, 4. Was sollten wir unbedingt noch wissen?
+- Erklärung: Leichter Einstieg, dann allgemein, dann genauer, zum Schluss offen für alles Weitere.
+- Link: [../?via=tutor#fg-ordnen](../?via=tutor#fg-ordnen)
 
 ### Aufgabe fg-eigene
 
-- Aufgabe: Du willst Herrn Weide nach seiner Arbeit am Wasser fragen. Schreib drei Fragen in der richtigen Reihenfolge: eine leichte zum Einstieg, eine offene zu seiner Arbeit, eine Schlussfrage.
+- Aufgabe: Nele will Frau Dorn interviewen. Ihr Ziel: herausfinden, **wie man Biber zählt**. Sie schickt dir ihren Entwurf und fragt: „Geht das so?“ 1. „Sie finden doch auch, dass Biber süß sind?“ 2. „Zählen Sie die Biber genau?“ 3. „Gibt es hier viele Biber?“ Schreib Nele drei bessere Fragen in der richtigen Reihenfolge und sag zu jeder ihrer Fragen, was daran nicht klappt.
 - Antwortformat: in eigenen Worten eintippen
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Drei Fragen in der Folge Einstieg, Hauptfrage, Schluss. Quelle: [/interview/fragen/#regel](../../../interview/fragen/#regel)
-  - P2 (Inhalt) Mindestens die Hauptfrage ist offen. Quelle: [/interview/fragen/#regel](../../../interview/fragen/#regel)
-  - P3 (Form) Höflich mit „Sie“ formuliert.
-- Musterantwort: Seit wann lesen Sie die Messlatte ab? Wie läuft ein Morgen am Fluss bei Ihnen ab? Was sollten wir unbedingt noch wissen?
+  - P1 (Inhalt) Frage 1 gibt die Antwort vor und gehört gestrichen oder neutral gefragt. Quelle: [/interview/fragen/#regel](../../../interview/fragen/#regel)
+  - P2 (Inhalt) Frage 2 und 3 holen nur ein Ja oder ein Wort, obwohl sie das Zählen erklären sollen. Quelle: [/interview/fragen/#regel](../../../interview/fragen/#regel)
+  - P3 (Inhalt) Meine Hauptfrage ist offen und fragt nach dem Zählen, etwa „Wie gehen Sie vor, wenn Sie Biber zählen?“. Quelle: [/interview/fragen/#regel](../../../interview/fragen/#regel)
+  - P4 (Inhalt) Meine Reihenfolge ist: leichter Einstieg (darf geschlossen sein), offene Hauptfrage, offene Schlussfrage. Quelle: [/interview/fragen/#regel](../../../interview/fragen/#regel)
+- Musterantwort: Frage 1 legt die Antwort fest, lass sie weg. Fragen 2 und 3 bringen nur ein Ja oder ein Wort. Besser: „Seit wann arbeiten Sie beim Flussamt?“, dann „Wie gehen Sie vor, wenn Sie Biber zählen?“ und zum Schluss „Was sollten wir noch wissen?“
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#fg-eigene](../?via=tutor#fg-eigene)

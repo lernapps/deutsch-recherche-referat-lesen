@@ -1,7 +1,7 @@
 # Die passende Skizze
 
-Die Form der Skizze hängt vom Text ab: Eine Mindmap ordnet Teile eines Themas. Pfeile von Ursache zu Folge zeigen,
-warum etwas geschieht. Eine Reihe von Pfeilen zeigt die zeitliche Abfolge.
+Eine Strukturskizze zeigt, wie Aussagen zusammenhängen. Die Form hängt vom Text ab: Eine Mindmap ordnet Teile eines
+Themas. Pfeile von Ursache zu Folge zeigen, warum etwas geschieht. Eine Reihe von Pfeilen zeigt die zeitliche Abfolge.
 
 ## Gehört nicht dazu
 

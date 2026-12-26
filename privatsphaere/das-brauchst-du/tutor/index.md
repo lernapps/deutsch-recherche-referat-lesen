@@ -43,7 +43,8 @@ Diese Seite ist eine Wiederholung: Sie wiederholt etwas, das das Kind schon kön
 
 Wissen, wozu du Medien nutzt.
 
-Kannst du das schon? Ich kann sagen, wozu ich ein Medium nutze.
+Nach dem Vortrag gibt es Bilder und vielleicht Lust, sie zu teilen. Bevor du etwas ins Netz stellst, lohnt die Frage:
+Wozu eigentlich? Kannst du das schon? Ich kann sagen, wozu ich ein Medium nutze.
 
 Wozu man ein Medium nutzt:
 - Zweck | Beispiel

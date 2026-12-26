@@ -43,7 +43,8 @@ Diese Seite ist eine Wiederholung: Sie wiederholt etwas, das das Kind schon kön
 
 Beim Zuhören Stichwörter und Zitate mitschreiben.
 
-Kannst du das schon? Ich kann beim Zuhören kurz mitschreiben. Das brauchst du gleich beim Interview.
+Für dein Referat fragst du gleich einen Menschen. Während er redet, kannst du nicht jedes Wort abschreiben, sonst
+ist die nächste Antwort weg. Kannst du das schon? Ich kann beim Zuhören kurz mitschreiben.
 
 So schreibst du mit:
 - Du notierst | Beispiel

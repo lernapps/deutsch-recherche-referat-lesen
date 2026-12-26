@@ -43,21 +43,27 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Stichwortkarten schreiben und das Referat mit Uhr üben.
 
-### Was steht auf der Karte?
+Die Gliederung steht. Jetzt kommt der Tag vor der Klasse. Liest du alles vom Blatt ab, schaust du niemanden an, und
+nach zwei Sätzen hört keiner mehr hin. Frei sprechen klappt, wenn auf deiner Karte nur das steht, was dir beim
+Erinnern hilft.
+
+### Welche Karte hilft?
 
 - Aufgabe `vt-karte` (unten)
 
-### So übst du
+### Die Karte erinnert, du sprichst
+
+Von den vier Karten hilft die, auf die du nur kurz schauen musst. Ganze Sätze liest man ab, und lauter
+allgemeine Wörter helfen nicht, wenn die Zahl fehlt. Auf eine **Stichwortkarte** gehören also wenige Wörter und
+die Zahlen, die man vergisst, so groß, dass ein Blick reicht.
+
+Dann übst du laut, am besten mit Uhr. Schau nach jedem Stichwort kurz hoch, sprich so langsam, dass man jedes
+Wort versteht, und mach nach jedem Punkt eine kleine Pause. Passt die Zeit nicht, kürzt oder ergänzt du, ohne
+einen der drei Teile zu streichen.
+
+**Merke: Die Karte erinnert dich, sie ersetzt das Sprechen nicht.**
 
 - **Stichwortkarte**: Eine kleine Karte mit wenigen groß geschriebenen Wörtern und Zahlen als Gedächtnisstütze.
-
-Frei sprechen:
-- Du übst | Probe
-- Stichwortkarte | Wenige Wörter und Zahlen, groß geschrieben, keine ganzen Sätze.
-- Blickkontakt | Sieh nach jedem Stichwort kurz hoch.
-- Tempo | So langsam, dass jedes Wort verständlich ist.
-- Pausen | Nach jedem Punkt kurz innehalten.
-- Zeit | Mit Uhr üben, dann kürzen oder ergänzen.
 
 ### Üben
 
@@ -65,12 +71,12 @@ Frei sprechen:
 
 - Aufgabe `vt-fehler` (unten)
 
-- Aufgabe `vt-probe` (unten)
-
 Stelle die Zielzeit ein, starte die Uhr und halte dein Referat mit den Stichwortkarten laut. Hak danach selbst
 ab, was schon gelungen ist. Die App speichert nichts und hört nicht zu.
 
 Interaktiv: Die Vortragsuhr braucht JavaScript. Nimm stattdessen eine Uhr und prüfe: Blickkontakt, Tempo, Pausen, Zeit.
+
+- Aufgabe `vt-probe` (unten)
 
 ### Aufgabe vt-karte
 
@@ -114,12 +120,17 @@ Interaktiv: Die Vortragsuhr braucht JavaScript. Nimm stattdessen eine Uhr und pr
 
 ### Aufgabe vt-probe
 
-- Aufgabe: Schreib Stichwortkarten zu diesem Absatz und halte dann ein kurzes Referat laut: „Die Flusse ist 48 Kilometer lang. An der alten Brücke ist sie im Schnitt 120 Zentimeter tief. Im Frühling steigt der Wasserstand. Biber leben am Ufer und stehen unter Schutz.“
+- Aufgabe: Ben übt für morgen und schickt dir seine Karte. „Bei mir klappt das nicht, ich lese nur ab.“ In seinem Material steht: „Die Flusse ist 48 Kilometer lang. An der alten Brücke ist sie im Schnitt 120 Zentimeter tief. Am Ufer leben Biber, sie stehen unter Schutz.“ Schreib Ben, was an seiner Karte nicht hilft, und schreib ihm eine bessere, auf der alles Wichtige aus seinem Material steht. Probier sie dann selbst laut mit der Uhr oben aus.
+- Material:
+  - Bens Karte, klein geschrieben (ausgedacht):
+  - - Karte
+  - - Die Flusse ist ziemlich lang, ungefähr 50 km, an der Brücke ist sie sehr tief und Biber wohnen da auch.
 - Antwortformat: in eigenen Worten eintippen
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Nur Stichwörter auf der Karte, keine ganzen Sätze. Quelle: [/referat/vortragen/#regel](../../../referat/vortragen/#regel)
-  - P2 (Inhalt) Alle wichtigen Zahlen und Namen stehen richtig darauf. Quelle: [/referat/vortragen/#regel](../../../referat/vortragen/#regel)
-  - P3 (Inhalt) Laut geübt und auf die Zeit geachtet. Quelle: [/referat/vortragen/#regel](../../../referat/vortragen/#regel)
-- Musterantwort: Karte: Flusse – 48 km – Brücke 120 cm – Frühling ↑ – Biber, geschützt
+  - P1 (Inhalt) Aus dem ganzen Satz werden wenige große Stichwörter, weil man Sätze abliest. Quelle: [/referat/vortragen/#regel](../../../referat/vortragen/#regel)
+  - P2 (Inhalt) „48 km“ statt „ungefähr 50 km“ und „120 cm an der Brücke“ statt „sehr tief“. Quelle: [/referat/vortragen/#regel](../../../referat/vortragen/#regel)
+  - P3 (Inhalt) Der Schutz der Biber steht auf meiner Karte, denn er fehlt bei Ben. Quelle: [/referat/vortragen/#regel](../../../referat/vortragen/#regel)
+  - P4 (Form) Laut geübt und auf die Zeit geachtet.
+- Musterantwort: Ben, du liest ab, weil auf der Karte ein ganzer Satz steht, klein geschrieben. Schreib groß: Flusse 48 km – alte Brücke 120 cm – Biber – geschützt. So hast du die genauen Zahlen, ein Blick reicht, und du kannst in die Klasse schauen.
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#vt-probe](../?via=tutor#vt-probe)

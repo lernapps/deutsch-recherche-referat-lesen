@@ -43,36 +43,40 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 
 Zwei Stellen verbinden und schließen, was der Text nicht wörtlich sagt.
 
-### Was steht da nicht?
+Auf den Websites hast du Angaben gesucht, die wörtlich dastehen. Viel Wichtiges steht aber nirgends
+ausdrücklich. Wenn eine Freundin schreibt „Ich bleib heute lieber drin“, fragst du dich, was los ist. Und auch wenn
+du für dein Referat eine Beobachtung vom Ufer liest, musst du merken, was sie verrät, ohne etwas dazuzuerfinden.
 
-Lies zuerst. Du darfst markieren, musst aber nicht. Eine Andeutung sagt etwas, ohne es auszusprechen.
+### Woran merkt man den Regen?
+
+Lies den Text über einen Morgen am Fluss. Du darfst markieren, musst aber nicht.
 
 Interaktiv: Als Herr Weide vom Flussamt um sieben Uhr ans Ufer kommt, zieht er seine Gummistiefel an. Der Weg zur alten Brücke ist aufgeweicht, und an den Halmen hängen Tropfen. Die Flusse, gestern noch klar, ist heute braun und führt ganze Äste mit. Herr Weide liest die Messlatte am Brückenpfeiler ab, wartet kurz und liest sie noch einmal ab. Dann holt er sein Telefon heraus und ruft im Flussamt an. Am Steg des Bootsverleihs hängen die Kanus an dicken Ketten. Das Schild an der Hütte ist auf die Rückseite gedreht. Unterhalb der Brücke liegt ein junger Baum quer im Wasser. Sein Stumpf läuft spitz zu, und ringsum liegen helle Späne. Herr Weide kniet sich hin, lächelt und macht ein Foto.
 
 - Aufgabe `zz-einstieg` (unten)
 
-### Schließen mit Beleg
+### Aus Stellen und Wissen wird ein Schluss
 
-Drei Schritte:
-- Schritt | Frage
-- Stellen sammeln | Welche Sätze passen zusammen?
-- Wissen dazunehmen | Was weiß ich, was der Text nicht sagt?
-- Schluss prüfen | Zeigen die Stellen wirklich so viel, oder rate ich?
+Der Text verrät den Regen, ohne ihn zu nennen. Du legst zwei Stellen nebeneinander, den aufgeweichten Weg und
+die Tropfen, und nimmst dazu, was du über Regen weißt. Daraus entsteht ein **Schluss**: etwas, das im Text nur
+angedeutet ist. Er braucht immer Stellen, auf die du zeigen kannst. Sind es nur eine halbe Stelle und viel
+Fantasie, rätst du.
 
-**Beispiel: Beispiel: ein anderer Morgen**
+Prüfe deshalb jeden Schluss rückwärts: Zeigen meine Stellen wirklich so viel? An einem anderen Morgen zieht Lea
+den Reißverschluss bis zum Kinn hoch, und ihr Atem bildet kleine Wolken. Daraus folgt: Es ist kalt. „Lea friert
+seit Stunden“ folgt daraus nicht, denn von Stunden verraten die Stellen nichts.
 
-„Lea zieht den Reißverschluss bis zum Kinn hoch. Ihr Atem bildet kleine Wolken.“
-Schluss: Es ist kalt. Beleg: Reißverschluss und Atemwolken. Zu weit wäre: „Lea friert seit Stunden.“
+**Merke: Ein Schluss geht nur so weit wie die Stellen, die ihn tragen.**
 
-### Finde und schließe
+### Belege deine Schlüsse
 
 - Aufgabe `zz-markieren` (unten)
+
+- Aufgabe `zz-wissen` (unten)
 
 - Aufgabe `zz-biber` (unten)
 
 - Aufgabe `zz-weide` (unten)
-
-- Aufgabe `zz-wissen` (unten)
 
 - Aufgabe `zz-begruenden` (unten)
 
@@ -103,16 +107,29 @@ Schluss: Es ist kalt. Beleg: Reißverschluss und Atemwolken. Zu weit wäre: „L
   - Nr. 2: Markiere die Stelle, die an der Hütte selbst andeutet, dass sie heute nicht geöffnet ist. Als Herr Weide vom Flussamt um sieben Uhr ans Ufer kommt, zieht er seine Gummistiefel an. Der Weg zur alten Brücke ist aufgeweicht, und an den Halmen hängen Tropfen. Die Flusse, gestern noch klar, ist heute braun und führt ganze Äste mit. Herr Weide liest die Messlatte am Brückenpfeiler ab, wartet kurz und liest sie noch einmal ab. Dann holt er sein Telefon heraus und ruft im Flussamt an. Am Steg des Bootsverleihs hängen die Kanus an dicken Ketten. Das Schild an der Hütte ist auf die Rückseite gedreht. Unterhalb der Brücke liegt ein junger Baum quer im Wasser. Sein Stumpf läuft spitz zu, und ringsum liegen helle Späne. Herr Weide kniet sich hin, lächelt und macht ein Foto. → Lösung: - Z. 7: „Das Schild an der Hütte ist auf die Rückseite gedreht.“
   - Nr. 3: Markiere die Stelle, die andeutet, dass hier ein Biber am Werk war. Als Herr Weide vom Flussamt um sieben Uhr ans Ufer kommt, zieht er seine Gummistiefel an. Der Weg zur alten Brücke ist aufgeweicht, und an den Halmen hängen Tropfen. Die Flusse, gestern noch klar, ist heute braun und führt ganze Äste mit. Herr Weide liest die Messlatte am Brückenpfeiler ab, wartet kurz und liest sie noch einmal ab. Dann holt er sein Telefon heraus und ruft im Flussamt an. Am Steg des Bootsverleihs hängen die Kanus an dicken Ketten. Das Schild an der Hütte ist auf die Rückseite gedreht. Unterhalb der Brücke liegt ein junger Baum quer im Wasser. Sein Stumpf läuft spitz zu, und ringsum liegen helle Späne. Herr Weide kniet sich hin, lächelt und macht ein Foto. → Lösung: - Z. 9: „Sein Stumpf läuft spitz zu, und ringsum liegen helle Späne.“
 
+### Aufgabe zz-wissen
+
+- Aufgabe: Herr Weide lächelt und macht ein Foto. Welches eigene Wissen erklärt das am besten?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Wer draußen arbeitet, fotografiert oft, was am Ufer beschädigt ist. – Dazu passt das Lächeln nicht.
+  - ✓ Biber sind selten zu sehen, und ihre Spuren freuen Menschen. – So verbindest du die Späne mit seiner Freude.
+  - ✗ Nach Regen sehen Ufer und Wasser auf Fotos besonders schön aus. – Er kniet sich zum Baumstumpf, nicht zum Wasser.
+  - ✗ Ein umgestürzter Baum muss gemeldet werden, am besten mit Bild. – Auch das erklärt nicht, warum er sich freut.
+- Lösung: Biber sind selten zu sehen, und ihre Spuren freuen Menschen.
+- Erklärung: Ein Schluss entsteht aus Textstellen und eigenem Wissen.
+- Link: [../?via=tutor#zz-wissen](../?via=tutor#zz-wissen)
+
 ### Aufgabe zz-biber
 
 - Aufgabe: Unterhalb der Brücke liegt ein Baum im Wasser. Welcher Schluss folgt aus den Spuren an ihm?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Ein Biber hat den Baum vor nicht langer Zeit angenagt. – Spitzer Stumpf und Späne zeigen Nagen. Helles Holz ist noch frisch.
+  - ✓ Ein Biber hat den Baum vor nicht langer Zeit gefällt. – Spitzer Stumpf und Späne zeigen Nagen. Helles Holz ist noch frisch.
   - ✗ Unter der Brücke wohnt eine Familie mit mehreren Bibern. – Zu weit. Ein Baum sagt nicht, wie viele Tiere da sind oder wo sie wohnen.
   - ✗ Die Biber werden bald noch alle Bäume am Ufer fällen. – Zu weit. Über die anderen Bäume sagt der Text nichts.
   - ✗ Herr Weide hat den Biber in der Nacht selbst gesehen. – Zu weit. Er findet Spuren, von einer Sichtung steht da nichts.
-- Lösung: Ein Biber hat den Baum vor nicht langer Zeit angenagt.
+- Lösung: Ein Biber hat den Baum vor nicht langer Zeit gefällt.
 - Erklärung: Ein Schluss geht nur so weit wie seine Belege.
 - Link: [../?via=tutor#zz-biber](../?via=tutor#zz-biber)
 
@@ -129,27 +146,14 @@ Schluss: Es ist kalt. Beleg: Reißverschluss und Atemwolken. Zu weit wäre: „L
 - Erklärung: Prüfe bei jedem Schluss, ob er über die Stellen hinausgeht.
 - Link: [../?via=tutor#zz-weide](../?via=tutor#zz-weide)
 
-### Aufgabe zz-wissen
-
-- Aufgabe: Herr Weide lächelt und macht ein Foto. Welches eigene Wissen erklärt das am besten?
-- Antwortformat: eine Antwort wählen
-- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✗ Wer draußen arbeitet, fotografiert oft, was am Ufer beschädigt ist. – Dazu passt das Lächeln nicht.
-  - ✓ Biber sind selten zu sehen, und ihre Spuren freuen Menschen. – So verbindest du die Späne mit seiner Freude.
-  - ✗ Nach Regen sehen Ufer und Wasser auf Fotos besonders schön aus. – Er kniet sich zum Baumstumpf, nicht zum Wasser.
-  - ✗ Ein umgestürzter Baum muss gemeldet werden, am besten mit Bild. – Auch das erklärt nicht, warum er sich freut.
-- Lösung: Biber sind selten zu sehen, und ihre Spuren freuen Menschen.
-- Erklärung: Ein Schluss entsteht aus Textstellen und eigenem Wissen.
-- Link: [../?via=tutor#zz-wissen](../?via=tutor#zz-wissen)
-
 ### Aufgabe zz-begruenden
 
-- Aufgabe: Ein neuer Fall: „Im Flur stehen nasse Gummistiefel. Auf dem Tisch steht eine halb volle Tasse Kakao, sie ist noch warm.“ Was kannst du schließen? Schreib zwei Sätze: deinen Schluss und die Stellen, die ihn stützen.
+- Aufgabe: Nele schreibt in eure Referatsgruppe: „Bin gerade am Bootssteg vorbei. Alle Kanus hängen an der Kette. In der Hütte brennt Licht, und vor der Tür sind nasse Stiefelabdrücke, die hineinführen.“ Tom antwortet sofort: „1. Der Verleih hat für immer zu. 2. Gerade ist jemand aus dem Nassen in die Hütte gegangen. 3. Die Kanus sind kaputt.“ Schreib Tom zurück: Welcher Schluss stimmt, welche gehen zu weit? Belege jede Antwort mit Neles Nachricht.
 - Antwortformat: in eigenen Worten eintippen
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
-  - P1 (Inhalt) Ein Schluss, zum Beispiel: Jemand war gerade draußen und ist noch in der Nähe. Quelle: [/tiefer-lesen/zwischen-den-zeilen/#regel](../../../tiefer-lesen/zwischen-den-zeilen/#regel)
-  - P2 (Inhalt) Beide Stellen genannt: Stiefel und warmer Kakao. Quelle: [/tiefer-lesen/zwischen-den-zeilen/#regel](../../../tiefer-lesen/zwischen-den-zeilen/#regel)
-  - P3 (Form) Du sagst „wohl“ oder „vermutlich“, weil es nicht im Text steht.
-- Musterantwort: Vermutlich ist gerade jemand aus dem Regen oder vom Wasser heimgekommen und noch in der Nähe, denn die Stiefel sind nass und der Kakao ist noch warm.
+  - P1 (Inhalt) Schluss 2 ist gedeckt: Die Abdrücke sind nass und führen hinein, und drinnen brennt Licht. Quelle: [/tiefer-lesen/zwischen-den-zeilen/#regel](../../../tiefer-lesen/zwischen-den-zeilen/#regel)
+  - P2 (Inhalt) Schluss 1 geht zu weit: Kanus an der Kette zeigen nur, dass sie gerade nicht fahren, nicht, dass der Verleih für immer zu ist. Quelle: [/tiefer-lesen/zwischen-den-zeilen/#regel](../../../tiefer-lesen/zwischen-den-zeilen/#regel)
+  - P3 (Inhalt) Schluss 3 geht zu weit: In der Nachricht steht nichts über Schäden an den Kanus. Quelle: [/tiefer-lesen/zwischen-den-zeilen/#regel](../../../tiefer-lesen/zwischen-den-zeilen/#regel)
+- Musterantwort: Nur dein zweiter Schluss passt: Die Abdrücke sind noch nass und führen in die Hütte, und dort brennt Licht, also ist wohl gerade jemand hineingegangen. Dass der Verleih für immer zu ist, folgt nicht, denn angekettete Kanus sagen nur, dass gerade niemand fährt. Und von kaputten Kanus steht bei Nele gar nichts.
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#zz-begruenden](../?via=tutor#zz-begruenden)
