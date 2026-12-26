@@ -31,6 +31,7 @@ Die 14 Lernseiten sagen, wozu sie da sind, leiten aus einem Fund eine Erklärung
 
 ## Key decisions
 
+- Beitrags-Check: „Wer“ und „Wie lange“ stehen als Sätze am Beitrag statt als Etiketten (Auftrag nach PR #5).
 - Branch `ueberarbeitung` statt `increment/02-…`: so verlangt es der Auftrag.
 - Fakten, Lesetexte, Komponenten und Generatoren bleiben; geändert werden Seitenaufbau, feste Fragen und offene Aufgaben.
 - `scope` bleibt, wegen der offenen Aufgaben.
@@ -169,7 +170,7 @@ page, which a link. -->
 
 - [x] (skipped: Übungen und ihre ids bleiben; die Selbsteinschätzungen fragen dieselben Übungen) If pages or exercises changed, load skill `lernapps-explainer-self-assessment` and update the self-assessment
       as it says. Commit.
-- [ ] Load skill `lernapps-github`. Push the branch, open the preview pull request and see its checks to green, as it
+- [x] Load skill `lernapps-github`. Push the branch, open the preview pull request and see its checks to green, as it
       says.
 - [ ] **Checkpoint:** publish. Show what the increment adds and the preview link. Ask whether it may go online. Stop
       and wait for the yes.
@@ -192,12 +193,12 @@ page, which a link. -->
 
 ### Phases reached
 
-Code fertig; Commit bis zur Vorschau (Pull Request #5). Recherche und Plan von der Orchestrator-Session bestätigt; Veröffentlichen offen, den Merge macht die Orchestrator-Session.
+Commit; Recherche, Plan und Veröffentlichen bestätigt. PR #5 gemergt und live geprüft (Seite „Angaben auf Websites finden“). Folge-PR: der Beitrags-Check verrät „Wer“ und „Wie lange“ nicht mehr durch Etiketten.
 
 ### Creator turns after the plan
 
-Keine Nachricht des Creators.
+Eine, weitergegeben von der Orchestrator-Session: Freigabe zum Mergen.
 
 ### Where I had to guess
 
-Branch `ueberarbeitung` statt `increment/02-…`; kein Zwischenstopp an der Musterseite; Material der offenen Aufgaben ausgedacht, Grafiken als Tabelle; die Mindmap-Wortwahl „Oberbegriff“ bleibt.
+Branch `ueberarbeitung` statt `increment/02-…`; kein Zwischenstopp an der Musterseite; Material der offenen Aufgaben ausgedacht, Grafiken als Tabelle; die Mindmap-Wortwahl „Oberbegriff“ bleibt; im Beitrags-Check erscheinen die Etiketten nach „Prüfen“ nur zu richtig beantworteten Fragen, damit die Rückmeldung nichts vorsagt. Der Plan kommt über den Folge-PR auf `main`, nicht durch Push.

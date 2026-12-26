@@ -51,7 +51,7 @@ Komponenten in `src/components/`, Herkunft im Dateikopf; Daten in `src/data/`, a
 - Infografik: `InfografikLeser` mit `DiagrammAnsicht` (neu / Kopie E12), generiert.
 - Mindmap: `Mindmap` (neu hier), prüft die Struktur (Oberbegriff, Äste, Unteräste); in jeder Aufgabe steht ein Begriff, den man leicht auf die falsche Ebene setzt.
 - Zuordnen in Fächer: `Sortieren` (Kopie aus E13, Runden in `sortieren.yaml`); Reihenfolge und Paare: eingebaute Typen `ordering` und `matching`; Texte: `TextReader`, Stellen: `MarkingExercise` (K-16); Uhr: `Vortragsuhr` (Anzeige).
-- Eigene Beiträge: `BeitragsCheck` (neu hier) ist der Modus „umgekehrt“ aus K-11, als eigene Komponente, weil Aufgabe und Antworten anders sind. Urteilsregel dort im Dateikopf; Daten `beitraege-daten.yaml`, `beitraege-texte.yaml`.
+- Eigene Beiträge: `BeitragsCheck` (neu hier) ist der Modus „umgekehrt“ aus K-11, als eigene Komponente, weil Aufgabe und Antworten anders sind. Urteilsregel dort im Dateikopf; Daten `beitraege-daten.yaml`, `beitraege-texte.yaml`. „Wer“ und „Wie lange“ erschließt das Kind aus Sätzen (`umstand` in den Daten, keine Antwortwörter darin); die Etiketten erscheinen nach „Prüfen“, nur zu richtigen Antworten.
 - Zwischen den Zeilen: jede richtige Folgerung hat einen Beleg im Text; falsche Optionen sind Überinterpretationen, die zu weit gehen, nie offensichtlich falsche Sätze.
 - Geschriebenes Interview (Seite `fuehren`): Text mit nummerierten Stellen, je Stelle eine Frage nach der Nachfrage.
 - Offene Aufgaben: `answer: [text]`, denn die App nutzt laut Bauauftrag keine Kamera. Die letzte Seite hat eine Abschlussaufgabe zum ganzen Projekt.

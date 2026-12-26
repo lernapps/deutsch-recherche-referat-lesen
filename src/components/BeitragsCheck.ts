@@ -5,6 +5,9 @@
 // Urteil: „nicht teilen“, wenn Privates für alle sichtbar ist. „ändern“, wenn Andere nicht gefragt wurden, wenn
 // Privates für die Freundesliste sichtbar ist, ein Bild mit Anderen an alle geht oder das eigene Gesicht an alle. Sonst „so
 // teilen“.
+//
+// Wer und wie lange stehen nicht als Etikett am Beitrag: Das Kind erschließt sie aus den Sätzen darüber (`umstand`).
+// Die Etiketten erscheinen erst nach „Prüfen“, und nur für richtig beantwortete Fragen, damit sie nichts vorsagen.
 import { fuellen, zufall } from "./Zufall.ts";
 
 export interface Anlass {
@@ -34,6 +37,8 @@ export interface Daten {
   anlaesse: Anlass[];
   privat: Zusatz[];
   bilder: Bild[];
+  /** Sätze, aus denen man Sichtbarkeit und Dauer erschließt, je Wert mehrere. */
+  umstand: { freunde: string[]; alle: string[]; bleibt: string[]; kurz: string[] };
 }
 export type Texte = Record<string, string>;
 
@@ -61,6 +66,8 @@ export interface Task {
   privat: Zusatz | null;
   bild: Bild;
   bildText: string;
+  /** Wie der Beitrag verschickt wird: ein Satz zu „Wer“, einer zu „Wie lange“. */
+  umstand: string;
   werte: Record<Frage, string>;
   urteil: Urteil;
 }
@@ -94,8 +101,12 @@ export function generate(seed: number, props: Props): Task {
   const wahl = eins(alle);
   const figur = eins(d.figuren);
   const freund = eins(d.freunde);
-  const dauer = eins(["bleibt", "kurz"]);
+  const dauer = eins(["bleibt", "kurz"] as const);
+  // Erst nach allen anderen Ziehungen, damit ein Startwert denselben Beitrag behält.
+  const satz = (xs: readonly string[]) => fuellen(eins(xs), { figur });
+  const umstand = `${satz(d.umstand[wahl.wer as "freunde" | "alle"])} ${satz(d.umstand[dauer])}`;
   return {
+    umstand,
     figur,
     anlass,
     privat: wahl.privat,
@@ -140,11 +151,20 @@ export function schluessel(f: Frage | "urteil", wert: string): string {
 export function beitrag(task: Task, t: Texte): [string, string][] {
   const zusatz = task.privat ? ` ${task.privat.text}` : "";
   return [
-    [t["sichtbar"] as string, t[task.werte.wer] as string],
-    [t["dauer"] as string, fuellen(t[task.werte.dauer] as string, { figur: task.figur })],
     [t["text"] as string, task.anlass.text + zusatz],
     [t["bild"] as string, task.bildText],
   ];
+}
+
+/** Die Etiketten zu Sichtbarkeit und Dauer, nur zu den Fragen, die richtig beantwortet sind. */
+export function etiketten(task: Task, t: Texte, answer: Answer | undefined): [string, string][] {
+  const alle: [Frage, string, string][] = [
+    ["wer", "sichtbar", task.werte.wer],
+    ["dauer", "dauer", task.werte.dauer],
+  ];
+  return alle
+    .filter(([f]) => answer?.[f] === task.werte[f])
+    .map(([, titel, wert]) => [t[titel] as string, fuellen(t[wert] as string, { figur: task.figur })]);
 }
 
 export function describe(task: Task, props: Props, _lang?: string): { task: string; solution: string } {
@@ -152,7 +172,15 @@ export function describe(task: Task, props: Props, _lang?: string): { task: stri
   const m = (k: string) => fuellen(t[k] as string, { figur: task.figur });
   const fragen: Record<Frage, string> = { wer: "fWer", dauer: "fDauer", wozu: "fWozu", wen: "fWen" };
   return {
-    task: [m("frage"), "", `**${m("von")}**`, ...beitrag(task, t).map(([a, b]) => `- ${a} ${b}`)].join("\n"),
+    task: [
+      m("frage"),
+      "",
+      `**${m("von")}**`,
+      "",
+      task.umstand,
+      "",
+      ...beitrag(task, t).map(([a, b]) => `- ${a} ${b}`),
+    ].join("\n"),
     solution: [
       ...FRAGEN.map((f) => `- ${m(fragen[f])} ${m(schluessel(f, task.werte[f]))}`),
       `- ${m("urteil")}: ${m(task.urteil)}`,
