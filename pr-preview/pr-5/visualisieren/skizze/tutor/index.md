@@ -88,7 +88,7 @@ zeichnest du eine Abfolge. Fehlen solche Wörter, fragst du: Macht das eine das 
 
 ### Aufgabe sk-ursache
 
-- Aufgabe: „Der Uferweg ist seit Montag gesperrt. Am Sonntag stand das Wasser knöchelhoch auf ihm. Am Samstag hatte es den ganzen Tag gegossen, und Herr Weide trug seine grüne Jacke. In der Nacht stieg die Flusse um einen halben Meter.“ Baue die Kette von der ersten Ursache zur letzten Folge. Eine Angabe gehört nicht in die Kette.
+- Aufgabe: „Der Uferweg ist seit Montag gesperrt. Am Sonntag stand das Wasser knöchelhoch auf ihm. Am Samstag hatte es den ganzen Tag gegossen, und Herr Weide trug seine grüne Jacke. In der Nacht stieg die Flusse um einen halben Meter.“ Baue die Kette von der ersten Ursache zur letzten Folge.
 - Antwortformat: die Einträge in die richtige Reihenfolge bringen (die App zeigt sie gemischt)
 - Lösung: 1. Es regnet den ganzen Tag., 2. Die Flusse steigt um einen halben Meter., 3. Wasser steht auf dem Uferweg., 4. Der Weg wird gesperrt.
 - Erklärung: Die Reihenfolge im Text ist nicht die Reihenfolge des Geschehens. Die grüne Jacke bewirkt nichts.

@@ -60,7 +60,7 @@ Zeichen steht. Ein kurzer Text nennt eine Besonderheit, oft zu einem Jahr. Die *
 die Zahlen erhoben hat.
 
 Frag dich deshalb zuerst: Wo steht, was ich suche? Oft brauchst du zwei Teile. Sind drei Zeichen zu sehen und
-steht eines für 2, zeigt die Reihe 6. Die Säule mit Höhe 6 gehört dann zum selben Jahr.
+steht eines für 2, zeigt die Reihe 6. Such die Säule mit der Höhe 6, dann kennst du das Jahr der Reihe.
 
 **Merke: Lies erst, welcher Teil was sagt, und verbinde dann.**
 
@@ -99,7 +99,7 @@ Jetzt brauchst du **zwei** Angaben: zwei Säulen oder eine Säule und den Text.
 
 - Aufgabe: Du hast eine Infografik über Störche. Wo findest du die Antwort?
 - Antwortformat: jedem Eintrag links den passenden rechts zuordnen
-- Lösung: Worum geht es überhaupt? – Titel; In welchem Jahr gab es die meisten Störche? – Diagramm; Wie viele Störche stehen für ein kleines Storchenbild? – Erklärung neben den Zeichen; Wer hat die Störche gezählt? – Quellenzeile
+- Lösung: Worum geht es überhaupt? – Titel; In welchem Jahr gab es die meisten Störche? – Diagramm; Für wie viele Störche steht ein kleines Storchenbild? – Erklärung neben den Zeichen; Wer hat die Störche gezählt? – Quellenzeile
 - Erklärung: Jeder Teil hat eine Aufgabe. Erst wenn du sie kennst, suchst du gezielt.
 - Link: [../?via=tutor#ig-teile](../?via=tutor#ig-teile)
 

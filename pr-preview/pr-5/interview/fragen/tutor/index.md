@@ -179,7 +179,7 @@ was die Person noch sagen will. Der leichte Einstieg darf ruhig geschlossen sein
   - ✗ Warum ist die Flusse denn so schrecklich gefährlich? – Offen, aber die Frage gibt die Antwort schon vor.
   - ✗ Welche Stelle an der Flusse ist die gefährlichste? – Ein Ortsname reicht.
 - Lösung: Wodurch kann die Flusse für Menschen gefährlich werden?
-- Erklärung: Offen ist eine Frage, die zum Erzählen bringt und nichts vorgibt.
+- Erklärung: Gut ist eine Frage, die offen ist und nichts vorgibt.
 - Link: [../?via=tutor#fg-umbauen](../?via=tutor#fg-umbauen)
 
 ### Aufgabe fg-ordnen
@@ -192,13 +192,13 @@ was die Person noch sagen will. Der leichte Einstieg darf ruhig geschlossen sein
 
 ### Aufgabe fg-eigene
 
-- Aufgabe: Nele will Frau Dorn interviewen. Ihr Ziel: herausfinden, **wie man Biber zählt**. Sie schickt dir ihren Entwurf und fragt: „Geht das so?“ 1. „Sie finden doch auch, dass Biber süß sind?“ 2. „Arbeiten Sie gern beim Flussamt?“ 3. „Gibt es hier viele Biber?“ Schreib Nele drei bessere Fragen in der richtigen Reihenfolge und sag zu jeder ihrer Fragen, was daran nicht klappt.
+- Aufgabe: Nele will Frau Dorn interviewen. Ihr Ziel: herausfinden, **wie man Biber zählt**. Sie schickt dir ihren Entwurf und fragt: „Geht das so?“ 1. „Sie finden doch auch, dass Biber süß sind?“ 2. „Zählen Sie die Biber genau?“ 3. „Gibt es hier viele Biber?“ Schreib Nele drei bessere Fragen in der richtigen Reihenfolge und sag zu jeder ihrer Fragen, was daran nicht klappt.
 - Antwortformat: in eigenen Worten eintippen
 - Eine gute Antwort enthält (P1, P2 … wie die App sie nennt):
   - P1 (Inhalt) Frage 1 gibt die Antwort vor und gehört gestrichen oder neutral gefragt. Quelle: [/interview/fragen/#regel](../../../interview/fragen/#regel)
-  - P2 (Inhalt) Frage 2 und 3 sind geschlossen, und Frage 2 hat nichts mit dem Zählen zu tun. Quelle: [/interview/fragen/#regel](../../../interview/fragen/#regel)
+  - P2 (Inhalt) Frage 2 und 3 holen nur ein Ja oder ein Wort, obwohl sie das Zählen erklären sollen. Quelle: [/interview/fragen/#regel](../../../interview/fragen/#regel)
   - P3 (Inhalt) Meine Hauptfrage ist offen und fragt nach dem Zählen, etwa „Wie gehen Sie vor, wenn Sie Biber zählen?“. Quelle: [/interview/fragen/#regel](../../../interview/fragen/#regel)
   - P4 (Inhalt) Meine Reihenfolge ist: leichter Einstieg (darf geschlossen sein), offene Hauptfrage, offene Schlussfrage. Quelle: [/interview/fragen/#regel](../../../interview/fragen/#regel)
-- Musterantwort: Frage 1 legt die Antwort fest, lass sie weg. Frage 2 bringt nur ein Ja und geht nicht ums Zählen, Frage 3 bringt nur „ja“ oder „eher viele“. Besser: „Seit wann arbeiten Sie beim Flussamt?“, dann „Wie gehen Sie vor, wenn Sie Biber zählen?“ und zum Schluss „Was sollten wir noch wissen?“
+- Musterantwort: Frage 1 legt die Antwort fest, lass sie weg. Fragen 2 und 3 bringen nur ein Ja oder ein Wort. Besser: „Seit wann arbeiten Sie beim Flussamt?“, dann „Wie gehen Sie vor, wenn Sie Biber zählen?“ und zum Schluss „Was sollten wir noch wissen?“
 - So hilfst du: Die App zeigt die Punkte erst nach der Antwort; das Kind hakt selbst ab, welche seine Antwort enthält, und „es fehlen P2, P4“ nennt die anderen. Fehlt dir die Antwort, bitte das Kind, sie einzufügen oder das Foto seines Blatts anzuhängen. Prüf Punkt für Punkt, auch die abgehakten, und sag zuerst, was gelungen ist. Zu einem fehlenden Punkt stell eine Frage, die dorthin führt, und nenn seine Quelle. Verrate die Musterantwort nicht, bevor das Kind es noch einmal versucht hat. Zu einem Punkt der Form zeig an einem Satz des Kindes, wie es besser geht.
 - Link: [../?via=tutor#fg-eigene](../?via=tutor#fg-eigene)

@@ -68,7 +68,7 @@ in die Quellenzeile: Wer hat gezählt, von wann sind die Zahlen, und will dieser
 
 - Aufgabe `ia-quelle` (unten)
 
-Jetzt die vier Fragen an eine Grafik: Wer gibt die Grafik heraus, wie alt sind die Zahlen, und was sagt die Quellenzeile?
+Jetzt drei der vier Fragen an eine Grafik: Wer gibt die Grafik heraus, wie alt sind die Zahlen, und was sagt die Quellenzeile?
 
 - Aufgabe `ia-check` (unten)
 
@@ -188,7 +188,7 @@ Jetzt die vier Fragen an eine Grafik: Wer gibt die Grafik heraus, wie alt sind d
 
 ### Aufgabe ia-zwei-saetze
 
-- Aufgabe: Herr Weide vom Flussamt schickt dir diesen Zettel vom Bootsverleih und fragt: „Stimmt das? Kannst du die Zahlen prüfen?“ Der Zettel sagt: „Immer mehr Kanus werden bei uns ausgeliehen, weil wir neue haben. Nächstes Jahr werden es noch mehr!“ Schreib Herrn Weide drei Sätze: Was stimmt an den Zahlen, was nicht, und was weiß man gar nicht?
+- Aufgabe: Herr Weide vom Flussamt schickt dir diesen Zettel vom Bootsverleih und fragt: „Stimmt das? Kannst du die Zahlen prüfen?“ Der Zettel sagt: „Immer mehr Kanus werden bei uns ausgeliehen, weil wir neue haben. Nächstes Jahr werden es noch mehr!“ Schreib Herrn Weide drei Sätze: Was stimmt an den Zahlen, was nicht, was weiß man gar nicht, und wer hat gezählt?
 - Material:
   - Ausgeliehene Kanus (ausgedacht):
   - - Jahr | Kanus

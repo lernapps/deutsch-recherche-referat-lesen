@@ -51,6 +51,8 @@ ihr dabei Worte in den Mund, die sie nie gesagt hat, kann sie sich zu Recht ärg
 
 - Aufgabe `aw-einstieg` (unten)
 
+- Aufgabe `aw-herkunft` (unten)
+
 ### Zitieren und prüfen
 
 Anführungszeichen versprechen: Genau so hat es die Person gesagt. Schon ein fehlendes Wort bricht das Versprechen.
@@ -86,6 +88,19 @@ braucht es eine zweite Quelle.
 - Lösung: „Wir zählen die Biber jedes Jahr im März“, sagt Frau Dorn.
 - Erklärung: Ein Zitat ist genau, steht in Anführungszeichen und nennt die Person.
 - Link: [../?via=tutor#aw-einstieg](../?via=tutor#aw-einstieg)
+
+### Aufgabe aw-herkunft
+
+- Aufgabe: Frau Dorn sagt: „Ich habe im März zwölf Biber gezählt.“ Herr Brink sagt: „Die fressen alle Fische, hat mir einer erzählt.“ Was kannst du sofort berichten?
+- Antwortformat: eine Antwort wählen
+- Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
+  - ✗ Herrn Brinks Satz, weil er als Angler die Fische kennt. – Er sagt selbst, dass er es nur gehört hat.
+  - ✗ Beide Sätze, weil beide Personen am Fluss zu tun haben. – Am Fluss zu sein heißt nicht, es selbst zu wissen.
+  - ✓ Frau Dorns Satz, weil sie selbst gezählt hat. – Sie nennt, woher sie es weiß, und wann.
+  - ✗ Keinen Satz, weil Personen nie verlässlich sein können. – Selbst Gezähltes darfst du berichten.
+- Lösung: Frau Dorns Satz, weil sie selbst gezählt hat.
+- Erklärung: Frag bei jeder Aussage, woher die Person es weiß.
+- Link: [../?via=tutor#aw-herkunft](../?via=tutor#aw-herkunft)
 
 ### Aufgabe aw-quelle
 

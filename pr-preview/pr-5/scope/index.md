@@ -12,7 +12,7 @@ anderer schützen. Alle Websites, Personen, Zahlen und Einrichtungen sind erfund
 Wiederholung der Lesetechniken: überfliegen, um zu sehen, worum es geht; gezielt suchen, um eine bestimmte Angabe zu
 finden; genau lesen, um jede Aussage zu verstehen.
 
-### Auf einer Website finden
+### Angaben auf Websites finden
 
 Eine Website liest man nicht von oben bis unten. Jede Unterseite hat ein Thema. Zu ihr führen drei Wege: ein
 Menüpunkt, ein Link im Text oder das Suchfeld. Wer für die Website verantwortlich ist, steht auf der Unterseite

@@ -125,11 +125,11 @@ seit Stunden“ folgt daraus nicht, denn von Stunden verraten die Stellen nichts
 - Aufgabe: Unterhalb der Brücke liegt ein Baum im Wasser. Welcher Schluss folgt aus den Spuren an ihm?
 - Antwortformat: eine Antwort wählen
 - Antworten zur Wahl (✓ richtig, ✗ falsch, mit der Meldung der App):
-  - ✓ Ein Biber hat den Baum vor nicht langer Zeit angenagt. – Spitzer Stumpf und Späne zeigen Nagen. Helles Holz ist noch frisch.
+  - ✓ Ein Biber hat den Baum vor nicht langer Zeit gefällt. – Spitzer Stumpf und Späne zeigen Nagen. Helles Holz ist noch frisch.
   - ✗ Unter der Brücke wohnt eine Familie mit mehreren Bibern. – Zu weit. Ein Baum sagt nicht, wie viele Tiere da sind oder wo sie wohnen.
   - ✗ Die Biber werden bald noch alle Bäume am Ufer fällen. – Zu weit. Über die anderen Bäume sagt der Text nichts.
   - ✗ Herr Weide hat den Biber in der Nacht selbst gesehen. – Zu weit. Er findet Spuren, von einer Sichtung steht da nichts.
-- Lösung: Ein Biber hat den Baum vor nicht langer Zeit angenagt.
+- Lösung: Ein Biber hat den Baum vor nicht langer Zeit gefällt.
 - Erklärung: Ein Schluss geht nur so weit wie seine Belege.
 - Link: [../?via=tutor#zz-biber](../?via=tutor#zz-biber)
 

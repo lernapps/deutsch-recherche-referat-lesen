@@ -120,7 +120,7 @@ Interaktiv: Die Vortragsuhr braucht JavaScript. Nimm stattdessen eine Uhr und pr
 
 ### Aufgabe vt-probe
 
-- Aufgabe: Ben übt für morgen und schickt dir seine Karte. „Bei mir klappt das nicht, ich lese nur ab.“ In seinem Material steht: „Die Flusse ist 48 Kilometer lang. An der alten Brücke ist sie im Schnitt 120 Zentimeter tief. Am Ufer leben Biber, sie stehen unter Schutz.“ Schreib Ben, was an seiner Karte nicht hilft, und schreib ihm eine bessere. Probier sie dann selbst laut mit der Uhr oben aus.
+- Aufgabe: Ben übt für morgen und schickt dir seine Karte. „Bei mir klappt das nicht, ich lese nur ab.“ In seinem Material steht: „Die Flusse ist 48 Kilometer lang. An der alten Brücke ist sie im Schnitt 120 Zentimeter tief. Am Ufer leben Biber, sie stehen unter Schutz.“ Schreib Ben, was an seiner Karte nicht hilft, und schreib ihm eine bessere, auf der alles Wichtige aus seinem Material steht. Probier sie dann selbst laut mit der Uhr oben aus.
 - Material:
   - Bens Karte, klein geschrieben (ausgedacht):
   - - Karte

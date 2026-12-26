@@ -1,4 +1,4 @@
-# Auf einer Website finden
+# Angaben auf Websites finden
 
 Eine Website liest man nicht von oben bis unten. Jede Unterseite hat ein Thema. Zu ihr führen drei Wege: ein
 Menüpunkt, ein Link im Text oder das Suchfeld. Wer für die Website verantwortlich ist, steht auf der Unterseite

@@ -44,7 +44,7 @@ Nennt die Adresse dieser Seite `bedarf=`, gilt jeder Abschnitt, den sie nennt, m
 Einleitung, Hauptteil und Schluss mit ihrer Aufgabe für das Publikum.
 
 Du hast ausgewählt, was hineinkommt. Legst du es einfach nacheinander auf den Tisch, weiß niemand, warum er
-zuhören soll und was er sich merken soll. Wenn du in der Klasse etwas erzählst, hörst du ja auch nur dann weiter zu,
+zuhören soll und was er sich merken soll. Wenn in der Klasse jemand etwas erzählt, hörst du ja auch nur weiter zu,
 wenn du neugierig bist.
 
 ### Welcher erste Satz?
