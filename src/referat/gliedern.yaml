@@ -6,9 +6,14 @@ scope: |
   Die Einleitung nennt das Thema und weckt Neugier. Der Hauptteil hat zwei bis vier Punkte in sinnvoller Reihenfolge.
   Der Schluss fasst zusammen, gibt einen Ausblick und nennt die Quellen.
 blocks:
+  - type: text
+    text: |
+      Du hast ausgewählt, was hineinkommt. Legst du es einfach nacheinander auf den Tisch, weiß niemand, warum er
+      zuhören soll und was er sich merken soll. Wenn du in der Klasse etwas erzählst, hörst du ja auch nur dann weiter zu,
+      wenn du neugierig bist.
   - type: section
-    id: einstieg
-    title: Womit beginnen?
+    id: fund
+    title: Welcher erste Satz?
     blocks:
       - type: single-choice
         id: gl-einstieg
@@ -29,26 +34,22 @@ blocks:
         explanation: Die Einleitung soll Neugier wecken und das Thema nennen.
   - type: section
     id: regel
-    title: Drei Teile, drei Aufgaben
+    title: Drei Teile mit je einer Aufgabe
     blocks:
+      - type: text
+        text: |
+          Der gute Anfang stellt eine Frage, über die man nachdenkt. Damit tut er, was die **Einleitung** tun soll: neugierig
+          machen und das Thema nennen. Im **Hauptteil** lernen deine Zuhörer etwas, in zwei bis vier Punkten
+          nacheinander, und jeder Punkt gehört zum Thema. Der **Schluss** gibt ihnen mit, was sie sich merken sollen, sagt,
+          wie es weitergeht, und nennt die Quellen. Ein neuer Punkt gehört dort nicht hin. „Übrigens wiegen Biber viel. Das
+          war’s.“ erfüllt keine dieser Aufgaben.
+
+          Der Plan, was in welcher Reihenfolge kommt, ist die **Gliederung**.
+
+          **Merke: Neugierig machen, etwas erzählen, zum Merken zusammenfassen.**
       - type: definition
         term: Gliederung
         explanation: "Der Plan eines Referats: was in Einleitung, Hauptteil und Schluss in welcher Reihenfolge kommt."
-      - type: table
-        caption: Was das Publikum in jedem Teil braucht
-        header: [Teil, Das Publikum soll]
-        rows:
-          - [Einleitung, "neugierig werden und das Thema kennen"]
-          - [Hauptteil, "etwas erfahren, zwei bis vier Punkte nacheinander"]
-          - [Schluss, "sich das Wichtigste merken, einen Ausblick hören, die Quellen erfahren"]
-      - type: example
-        title: Guter und schwacher Schluss
-        blocks:
-          - type: text
-            text: |
-              Gut: „Biberdämme stauen das Wasser, ein Rohr kann helfen. Nächstes Jahr wird wieder gezählt. Quelle: Flussamt.“
-
-              Schwach: „Übrigens wiegen Biber viel. Das war’s.“ Neues statt Zusammenfassung, keine Quelle.
   - type: section
     id: uebung
     title: Gliedere
@@ -95,13 +96,29 @@ blocks:
             info: Die Einleitung nennt das Thema, die Einzelheiten kommen im Hauptteil.
         explanation: Einleitung, Hauptteil und Schluss haben je eine eigene Aufgabe.
       - type: open-task
-        answer: [text]
         id: gl-eigene
-        task: "Schreib zu „Die Flusse in Flussdorf“ eine Gliederung in Stichwörtern: Einleitung mit einer Neugierfrage, drei Punkte im Hauptteil, Schluss mit Quellen."
+        answer: [text]
+        task: |
+          Ali hält das Referat „Biber an der Flusse“ und schickt dir seinen Plan: „Schau mal, passt das?“
+
+          Schreib Ali, was du ändern würdest, und gib ihm eine neue Gliederung in Stichwörtern. Benutze nur Angaben aus seinem
+          Plan und dein Wissen aus dem Projekt.
+        material:
+          - type: table
+            caption: Alis Plan (ausgedacht)
+            header: [Teil, Stichwörter]
+            rows:
+              - [Einleitung, "Ich habe viel gefunden."]
+              - [Hauptteil, "Biber fällen Bäume · Kanu kostet 12 Euro · Damm staut Wasser · Brücke 1872 gebaut"]
+              - [Schluss, "Biber wiegen viel. Danke."]
         points:
-          - { text: "Drei Teile: Einleitung, Hauptteil, Schluss.", source: /referat/gliedern/#regel }
-          - { text: "Zwei bis vier Punkte, die alle zum Thema gehören.", source: /referat/gliedern/#regel }
-          - { text: "Der Schluss hat Zusammenfassung, Ausblick und Quellen.", source: /referat/gliedern/#regel }
+          - text: "Die Einleitung bekommt eine Neugierfrage und nennt das Thema Biber."
+            source: /referat/gliedern/#regel
+          - text: "„Kanu 12 Euro“ und „Brücke 1872“ fliegen raus, weil sie nicht zu den Bibern gehören."
+            source: /referat/gliedern/#regel
+          - text: "Der Hauptteil geht von den Bäumen zum Damm zur Folge, zum Beispiel höherem Wasser."
+            source: /referat/gliedern/#regel
+          - text: "Der Schluss fasst zusammen, gibt einen Ausblick und nennt Quellen, ohne neuen Punkt wie das Gewicht."
+            source: /referat/gliedern/#regel
         solution: |
-          Einleitung: Wie tief ist unser Fluss? Hauptteil: Länge und Verlauf, Tiere am Ufer, Schutz und Regeln. Schluss:
-          Zusammenfassung; Ausblick: Im Herbst wird wieder gezählt. Quellen: Lexikon, Flussamt, Interview mit Frau Dorn.
+          Ali, wirf die Kanus und die Brücke raus. Einleitung: „Wisst ihr, wer nachts an unserem Ufer Bäume fällt?“ Thema Biber. Hauptteil: Biber fällen Bäume – sie bauen damit Dämme – das Wasser steigt. Schluss: Merkt euch: Dämme stauen Wasser; im Herbst wird wieder gezählt; Quelle: Flussamt und Lexikon.

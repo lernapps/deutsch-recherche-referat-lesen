@@ -6,9 +6,13 @@ scope: |
   Aus gesammeltem Material kommt nur ins Referat, was zum Thema passt und aus einer geprüften Quelle stammt. Unsicheres
   prüft man zuerst, Fremdes lässt man weg.
 blocks:
+  - type: text
+    text: |
+      Du hast jetzt Zahlen von Websites, Schlüsse aus Texten, eine Mindmap und die Antworten aus dem Interview. Dein
+      Referat dauert aber nur wenige Minuten. Wer alles vorliest, langweilt die Klasse, und das Wichtige geht unter.
   - type: section
-    id: einstieg
-    title: Nicht alles muss hinein
+    id: fund
+    title: Dreißig Notizen, vier Minuten
     blocks:
       - type: single-choice
         id: sm-einstieg
@@ -31,22 +35,17 @@ blocks:
     id: regel
     title: Zwei Filter
     blocks:
-      - type: table
-        caption: Jede Notiz durch beide Filter
-        header: [Filter, Frage]
-        rows:
-          - [Thema, "Beantwortet das eine Frage meines Referats?"]
-          - [Quelle, "Wer, wann, wozu, Belege: Ist es geprüft?"]
       - type: text
-        text: "Wo findest du was? Feste Daten im Lexikon, Messwerte bei der Messstelle, Erlebtes im Interview."
-      - type: example
-        title: Beispiel und Gegenbeispiel
-        blocks:
-          - type: text
-            text: |
-              Referat über Biber: „Im März wurden zwölf gezählt (Flussamt).“ Passt und ist belegt: hinein.
+        text: |
+          Spannend oder oft gelesen reicht nicht. Jede Notiz muss durch zwei Filter. Der erste fragt nach dem **Thema**:
+          Beantwortet sie eine Frage meines Referats? „Das Lexikon nennt 48 Kilometer Flusslänge“ ist belegt, hat aber in
+          einem Referat über Biber nichts zu suchen. Der zweite fragt nach der **Quelle** mit Wer, Wann, Wozu und Belegen.
+          Was ihn noch nicht besteht, legst du nicht weg, sondern prüfst es erst.
 
-              „Das Lexikon nennt 48 Kilometer Flusslänge.“ Belegt, aber nicht zum Thema: heraus.
+          Und wo suchst du die Antwort, die noch fehlt? Feste Angaben stehen im Lexikon, Messwerte hat die Messstelle, und
+          wie sich etwas anfühlt, weiß nur, wer es erlebt hat.
+
+          **Merke: Hinein kommt nur, was zum Thema passt und geprüft ist.**
   - type: section
     id: uebung
     title: Wähle aus
@@ -88,16 +87,31 @@ blocks:
                 answer: { "r3": "pruefen", "p1": "pruefen", "x8": "raus", "r2": "rein", "p3": "pruefen", "g1": "raus" },
               }
       - type: open-task
-        answer: [text]
         id: sm-auswahl
-        task: "Dein Thema ist „Die Flusse in Flussdorf“. Nenne drei Fragen, die dein Referat beantworten soll, und zu jeder, wo du die Antwort suchst."
+        answer: [text]
+        task: |
+          Lea schickt dir ihren Notizzettel. Euer Referat heißt „Biber und das Wasser in Flussdorf“. „Kann alles rein?“,
+          fragt sie.
+
+          Schreib Lea zu jeder Notiz: rein, raus oder erst prüfen, und warum.
+        material:
+          - type: table
+            caption: Leas Notizzettel (ausgedacht)
+            header: [Nr., Notiz]
+            rows:
+              - ["1", "Flussamt, März: Beim Altarm stehen zwei Biberdämme, das Wasser ist dort höher."]
+              - ["2", "Lexikon: Die Flusse ist 48 Kilometer lang."]
+              - ["3", "Website ohne Namen: „Biberdämme reißen jede Brücke ein!“"]
+              - ["4", "Frau Dorn: Spaziergänger beschweren sich, weil der Uferweg nass ist."]
+              - ["5", "Zettel vom Bootsverleih: „Bei uns lieben Biber die Kanus!“"]
         points:
-          - { text: "Drei Fragen, die zum Thema gehören.", source: /referat/sammeln/#regel }
-          - {
-              text: "Zu jeder Frage eine passende Quelle, zum Beispiel Lexikon, Flussamt oder Interview.",
-              source: /referat/sammeln/#regel,
-            }
-          - { text: "Fragen als ganze Fragen formuliert.", kind: form }
+          - text: "Notiz 1 und 4 kommen hinein: Sie handeln von Bibern und Wasser und stammen vom Flussamt."
+            source: /referat/sammeln/#regel
+          - text: "Notiz 2 ist belegt, aber nicht zum Thema, also raus."
+            source: /referat/sammeln/#regel
+          - text: "Notiz 3 muss ich erst prüfen, weil niemand dahintersteht. Die Behauptung kommt so nicht ins Referat."
+            source: /referat/sammeln/#regel
+          - text: "Notiz 5 ist Werbung, sie soll Kanus vermieten. Ohne Beleg nehme ich sie nicht."
+            source: /referat/sammeln/#regel
         solution: |
-          Wie lang ist die Flusse? (Lexikon) Wie hoch steht sie im Frühling? (Messbuch des Flussamts) Welche Tiere leben dort?
-          (Interview mit Frau Dorn)
+          Nimm 1 und 4: Beide sagen etwas über Biber und Wasser und kommen vom Flussamt. 2 stimmt vielleicht, hat aber nichts mit Bibern zu tun. 3 nennt keinen Namen, die prüfen wir erst beim Flussamt. 5 ist Werbung für Kanus und hat keinen Beleg, lass sie weg.

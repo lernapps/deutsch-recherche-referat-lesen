@@ -140,7 +140,7 @@ page, which a link. -->
 - [x] infografiken: Wiederholung, ablesen und aussage
 - [x] visualisieren: mindmap und skizze
 - [x] interview: Wiederholung, fragen, fuehren, auswerten
-- [ ] referat: Wiederholung, sammeln, gliedern, vortragen
+- [x] referat: Wiederholung, sammeln, gliedern, vortragen
 - [ ] privatsphaere: Wiederholung, oeffentlich und beitraege
 <!-- tasks: slices (7 added): one per competency, as written in Plan -->
 - [ ] A new pattern: load skill `lernapps-learner-check`, do its learner check on the page. Fix what it finds.

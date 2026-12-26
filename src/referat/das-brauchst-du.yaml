@@ -11,7 +11,9 @@ scope: |
 blocks:
   - type: text
     text: |
-      Kannst du das schon? Ich kann mit Suchwörtern Material finden und kurz frei darüber sprechen.
+      Nach dem Interview hast du viel Stoff. Jetzt machst du daraus dein Referat und trägst es vor. Dafür musst du gezielt
+      suchen können, wenn noch etwas fehlt, und kurz vor anderen sprechen. Kannst du das schon? Ich kann mit Suchwörtern
+      Material finden und kurz frei darüber sprechen.
   - type: table
     caption: Zwei Werkzeuge
     header: [Aufgabe, So gehst du vor]

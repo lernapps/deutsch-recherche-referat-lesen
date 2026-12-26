@@ -6,9 +6,14 @@ scope: |
   Auf eine Stichwortkarte gehören wenige Stichwörter in großer Schrift, keine ganzen Sätze. Beim Üben spricht man laut,
   mit Blick zum Publikum, in passendem Tempo, mit Pausen, und achtet auf die Zeit.
 blocks:
+  - type: text
+    text: |
+      Die Gliederung steht. Jetzt kommt der Tag vor der Klasse. Liest du alles vom Blatt ab, schaust du niemanden an, und
+      nach zwei Sätzen hört keiner mehr hin. Frei sprechen klappt, wenn auf deiner Karte nur das steht, was dir beim
+      Erinnern hilft.
   - type: section
-    id: einstieg
-    title: Was steht auf der Karte?
+    id: fund
+    title: Welche Karte hilft?
     blocks:
       - type: single-choice
         id: vt-karte
@@ -29,20 +34,22 @@ blocks:
         explanation: "Die Karte erinnert, sie ersetzt das Sprechen nicht."
   - type: section
     id: regel
-    title: So übst du
+    title: Die Karte erinnert, du sprichst
     blocks:
+      - type: text
+        text: |
+          Von den vier Karten hilft die, auf die du nur kurz schauen musst. Ganze Sätze liest man ab, und lauter
+          allgemeine Wörter helfen nicht, wenn die Zahl fehlt. Auf eine **Stichwortkarte** gehören also wenige Wörter und
+          die Zahlen, die man vergisst, so groß, dass ein Blick reicht.
+
+          Dann übst du laut, am besten mit Uhr. Schau nach jedem Stichwort kurz hoch, sprich so langsam, dass man jedes
+          Wort versteht, und mach nach jedem Punkt eine kleine Pause. Passt die Zeit nicht, kürzt oder ergänzt du, ohne
+          einen der drei Teile zu streichen.
+
+          **Merke: Die Karte erinnert dich, sie ersetzt das Sprechen nicht.**
       - type: definition
         term: Stichwortkarte
         explanation: "Eine kleine Karte mit wenigen groß geschriebenen Wörtern und Zahlen als Gedächtnisstütze."
-      - type: table
-        caption: Frei sprechen
-        header: [Du übst, Probe]
-        rows:
-          - [Stichwortkarte, "Wenige Wörter und Zahlen, groß geschrieben, keine ganzen Sätze."]
-          - [Blickkontakt, "Sieh nach jedem Stichwort kurz hoch."]
-          - [Tempo, "So langsam, dass jedes Wort verständlich ist."]
-          - [Pausen, "Nach jedem Punkt kurz innehalten."]
-          - [Zeit, "Mit Uhr üben, dann kürzen oder ergänzen."]
   - type: section
     id: uebung
     title: Üben
@@ -84,16 +91,6 @@ blocks:
             correct: false
             info: Ablesen bleibt Ablesen, auch auf drei Karten.
         explanation: Eine Karte erinnert dich mit einem Blick.
-      - type: open-task
-        answer: [text]
-        id: vt-probe
-        task: "Schreib Stichwortkarten zu diesem Absatz und halte dann ein kurzes Referat laut: „Die Flusse ist 48 Kilometer lang. An der alten Brücke ist sie im Schnitt 120 Zentimeter tief. Im Frühling steigt der Wasserstand. Biber leben am Ufer und stehen unter Schutz.“"
-        points:
-          - { text: "Nur Stichwörter auf der Karte, keine ganzen Sätze.", source: /referat/vortragen/#regel }
-          - { text: "Alle wichtigen Zahlen und Namen stehen richtig darauf.", source: /referat/vortragen/#regel }
-          - { text: "Laut geübt und auf die Zeit geachtet.", source: /referat/vortragen/#regel }
-        solution: |
-          Karte: Flusse – 48 km – Brücke 120 cm – Frühling ↑ – Biber, geschützt
       - type: text
         text: |
           Stelle die Zielzeit ein, starte die Uhr und halte dein Referat mit den Stichwortkarten laut. Hak danach selbst
@@ -118,3 +115,33 @@ blocks:
               - Ich war rechtzeitig fertig.
         nojs: |
           Die Vortragsuhr braucht JavaScript. Nimm stattdessen eine Uhr und prüfe: Blickkontakt, Tempo, Pausen, Zeit.
+      - type: open-task
+        id: vt-probe
+        answer: [text]
+        task: |
+          Ben übt für morgen und schickt dir seine Karte. „Bei mir klappt das nicht, ich lese nur ab.“
+
+          Sein Absatz: „Die Flusse ist 48 Kilometer lang. An der alten Brücke ist sie im Schnitt 120 Zentimeter tief. Am Ufer
+          leben Biber, sie stehen unter Schutz.“
+
+          Schreib Ben, was an seiner Karte nicht hilft, und schreib ihm eine bessere. Probier sie dann selbst laut mit der Uhr
+          oben aus.
+        material:
+          - type: table
+            caption: Bens Karte, klein geschrieben (ausgedacht)
+            header: [Karte]
+            rows:
+              - [
+                  "Die Flusse ist ziemlich lang, ungefähr 50 km, an der Brücke ist sie sehr tief und Biber wohnen da auch.",
+                ]
+        points:
+          - text: "Aus dem ganzen Satz werden wenige große Stichwörter, weil man Sätze abliest."
+            source: /referat/vortragen/#regel
+          - text: "„48 km“ statt „ungefähr 50 km“ und „120 cm an der Brücke“ statt „sehr tief“."
+            source: /referat/vortragen/#regel
+          - text: "Der Schutz der Biber steht auf meiner Karte, denn er fehlt bei Ben."
+            source: /referat/vortragen/#regel
+          - text: "Laut geübt und auf die Zeit geachtet."
+            kind: form
+        solution: |
+          Ben, du liest ab, weil auf der Karte ein ganzer Satz steht, klein geschrieben. Schreib groß: Flusse 48 km – alte Brücke 120 cm – Biber – geschützt. So hast du die genauen Zahlen, ein Blick reicht, und du kannst in die Klasse schauen.
