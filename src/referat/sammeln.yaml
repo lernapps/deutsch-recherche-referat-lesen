@@ -16,21 +16,21 @@ blocks:
     blocks:
       - type: single-choice
         id: sm-einstieg
-        text: "Du hast 30 Notizen für 4 Minuten Referat über Biber. Wie wählst du aus?"
+        text: "Dein Referat „Biber in Flussdorf“ dauert vier Minuten. Welche Notiz gehört hinein?"
         options:
-          - text: "Ich nehme alles, was ich selbst spannend fand."
+          - text: "Lexikon: Die Flusse ist 48 Kilometer lang."
             correct: false
-            info: "Spannend heißt noch nicht passend oder geprüft."
-          - text: "Ich nehme, was zu meinen Fragen passt und geprüft ist."
+            info: Belegt, aber es geht nicht um Biber.
+          - text: "Flussamt, März: In Flussdorf leben zwölf Biber."
             correct: true
-            info: "Weniger Stoff, den man sicher kennt, ist besser."
-          - text: "Ich nehme, was auf den meisten Websites steht."
+            info: Zum Thema und von einer Stelle, die gezählt hat.
+          - text: "Jemand am Ufer: Biber fressen alle Fische."
             correct: false
-            info: "Oft abgeschrieben ist nicht dasselbe wie geprüft."
-          - text: "Ich nehme die neuesten Notizen, egal wozu sie sind."
+            info: Zum Thema, aber niemand weiß, woher das kommt.
+          - text: "Verleih: Ein Kanu kostet 12 Euro pro Stunde."
             correct: false
-            info: "Neu allein passt nicht zum Thema."
-        explanation: "Sammeln heißt noch nicht vortragen."
+            info: Das gehört nicht zu den Bibern.
+        explanation: Sammeln heißt noch nicht vortragen.
   - type: section
     id: regel
     title: Zwei Filter
@@ -103,15 +103,18 @@ blocks:
               - ["2", "Lexikon: Die Flusse ist 48 Kilometer lang."]
               - ["3", "Website ohne Namen: „Biberdämme reißen jede Brücke ein!“"]
               - ["4", "Frau Dorn: Spaziergänger beschweren sich, weil der Uferweg nass ist."]
-              - ["5", "Zettel vom Bootsverleih: „Bei uns lieben Biber die Kanus!“"]
+              - [
+                  "5",
+                  "Zettel vom Bootsverleih: „Durch die Biberdämme steht das Wasser bei uns am Steg einen Meter höher!“",
+                ]
         points:
           - text: "Notiz 1 und 4 kommen hinein: Sie handeln von Bibern und Wasser und stammen vom Flussamt."
             source: /referat/sammeln/#regel
-          - text: "Notiz 2 ist belegt, aber nicht zum Thema, also raus."
+          - text: "Notiz 2 stimmt, gehört aber nicht zum Thema, also raus."
             source: /referat/sammeln/#regel
           - text: "Notiz 3 muss ich erst prüfen, weil niemand dahintersteht. Die Behauptung kommt so nicht ins Referat."
             source: /referat/sammeln/#regel
-          - text: "Notiz 5 ist Werbung, sie soll Kanus vermieten. Ich muss sie erst prüfen, ungeprüft kommt sie nicht hinein."
+          - text: "Notiz 5 passt zum Thema, kommt aber vom Verleih und nennt keinen Beleg. Ich muss sie erst prüfen."
             source: /referat/sammeln/#regel
         solution: |
-          Nimm 1 und 4: Beide sagen etwas über Biber und Wasser und kommen vom Flussamt. 2 stimmt vielleicht, hat aber nichts mit Bibern zu tun. 3 nennt keinen Namen, die prüfen wir erst beim Flussamt. 5 ist Werbung für Kanus ohne Beleg, die müsstest du auch erst prüfen.
+          Nimm 1 und 4: Beide sagen etwas über Biber und Wasser und kommen vom Flussamt. 2 stimmt, hat aber nichts mit Bibern zu tun. 3 nennt keinen Namen, die prüfen wir erst beim Flussamt. Bei 5 frag beim Flussamt nach, der Verleih nennt keinen Beleg.

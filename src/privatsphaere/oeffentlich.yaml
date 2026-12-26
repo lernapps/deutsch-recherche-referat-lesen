@@ -50,7 +50,7 @@ blocks:
           Eltern. Ein Ja gilt nur für den Kreis, nach dem du gefragt hast, und was einmal weg ist, kann jemand gespeichert
           haben. Bist du unsicher, fragst du Eltern oder eine Lehrkraft.
 
-          **Merke: Frag erst, dann poste.**
+          **Merke: Frag zuerst: Findet man mich damit, und ist jemand anderes drauf?**
   - type: section
     id: uebung
     title: Ordne und begründe
@@ -131,12 +131,12 @@ blocks:
             header: [Teil, Inhalt]
             rows:
               - [Profilbild, "Hanna und ihre Freundin Pia im Ruderboot, beide gut zu erkennen"]
-              - [Infozeile, "13, Schule am Wehr, jeden Montag 16 Uhr beim Rudern"]
+              - [Infozeile, "Schule am Wehr, jeden Montag 16 Uhr beim Rudern"]
               - [Letzter Beitrag, "„Mein selbst gemaltes Schild für den Projekttag.“ Nur das Schild im Bild."]
         points:
           - text: "Trainingstag und Uhrzeit und die Schule verraten, wo und wann man Hanna findet, und sollen nicht an alle."
             source: /privatsphaere/oeffentlich/#regel
-          - text: "Auf dem Profilbild ist Pia zu erkennen. Hanna braucht Pias Ja und das ihrer Eltern, sonst ein anderes Bild."
+          - text: "Auf dem Profilbild ist Pia zu erkennen. Hanna braucht Pias Ja und das ihrer Eltern, und auch ihr eigenes Gesicht muss nicht an alle."
             source: /privatsphaere/oeffentlich/#regel
           - text: "Das Schild ohne Menschen ist unbedenklich und darf bleiben."
             source: /privatsphaere/oeffentlich/#regel

@@ -1,5 +1,5 @@
 # yaml-language-server: $schema=../../node_modules/@lernapps/app-templates/runtime/explainer/explainer.v2.schema.json
-title: Auf einer Website finden
+title: Angaben auf Websites finden
 description: Menü, Links, Suchfeld und Impressum nutzen, um gezielt eine Angabe zu finden.
 competencies: [hypertexte-lesen]
 scope: |
@@ -62,7 +62,7 @@ blocks:
             info: Die Frage hat ein Thema, die Unterseite auch. Passen beide zusammen, bist du richtig.
           - text: Die Antwort steht immer unter dem ersten Menüpunkt nach „Start“.
             correct: false
-            info: Das war Zufall oder gar nicht so. Bei einer anderen Frage steht die Antwort woanders.
+            info: Das war höchstens Zufall. Bei einer anderen Frage steht die Antwort woanders.
           - text: Ich habe der Reihe nach jeden Menüpunkt angeklickt, bis etwas kam.
             correct: false
             info: Das klappt vielleicht, dauert aber. Die Themen der Menüpunkte sagen dir vorher, wohin.

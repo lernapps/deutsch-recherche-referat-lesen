@@ -112,7 +112,7 @@ blocks:
           - text: "Welche Stelle an der Flusse ist die gefährlichste?"
             correct: false
             info: "Ein Ortsname reicht."
-        explanation: "Offen ist eine Frage, die zum Erzählen bringt und nichts vorgibt."
+        explanation: "Gut ist eine Frage, die offen ist und nichts vorgibt."
       - type: ordering
         id: fg-ordnen
         text: "Bring die vier Fragen an Frau Dorn in eine gute Reihenfolge für das Gespräch."
@@ -130,7 +130,7 @@ blocks:
           fragt: „Geht das so?“
 
           1. „Sie finden doch auch, dass Biber süß sind?“
-          2. „Arbeiten Sie gern beim Flussamt?“
+          2. „Zählen Sie die Biber genau?“
           3. „Gibt es hier viele Biber?“
 
           Schreib Nele drei bessere Fragen in der richtigen Reihenfolge und sag zu jeder ihrer Fragen, was daran nicht
@@ -138,11 +138,11 @@ blocks:
         points:
           - text: "Frage 1 gibt die Antwort vor und gehört gestrichen oder neutral gefragt."
             source: /interview/fragen/#regel
-          - text: "Frage 2 und 3 sind geschlossen, und Frage 2 hat nichts mit dem Zählen zu tun."
+          - text: "Frage 2 und 3 holen nur ein Ja oder ein Wort, obwohl sie das Zählen erklären sollen."
             source: /interview/fragen/#regel
           - text: "Meine Hauptfrage ist offen und fragt nach dem Zählen, etwa „Wie gehen Sie vor, wenn Sie Biber zählen?“."
             source: /interview/fragen/#regel
           - text: "Meine Reihenfolge ist: leichter Einstieg (darf geschlossen sein), offene Hauptfrage, offene Schlussfrage."
             source: /interview/fragen/#regel
         solution: |
-          Frage 1 legt die Antwort fest, lass sie weg. Frage 2 bringt nur ein Ja und geht nicht ums Zählen, Frage 3 bringt nur „ja“ oder „eher viele“. Besser: „Seit wann arbeiten Sie beim Flussamt?“, dann „Wie gehen Sie vor, wenn Sie Biber zählen?“ und zum Schluss „Was sollten wir noch wissen?“
+          Frage 1 legt die Antwort fest, lass sie weg. Fragen 2 und 3 bringen nur ein Ja oder ein Wort. Besser: „Seit wann arbeiten Sie beim Flussamt?“, dann „Wie gehen Sie vor, wenn Sie Biber zählen?“ und zum Schluss „Was sollten wir noch wissen?“

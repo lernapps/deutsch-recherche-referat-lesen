@@ -113,7 +113,7 @@ blocks:
         id: zz-biber
         text: "Unterhalb der Brücke liegt ein Baum im Wasser. Welcher Schluss folgt aus den Spuren an ihm?"
         options:
-          - text: Ein Biber hat den Baum vor nicht langer Zeit angenagt.
+          - text: Ein Biber hat den Baum vor nicht langer Zeit gefällt.
             correct: true
             info: Spitzer Stumpf und Späne zeigen Nagen. Helles Holz ist noch frisch.
           - text: Unter der Brücke wohnt eine Familie mit mehreren Bibern.

@@ -50,7 +50,8 @@ blocks:
           Seite B ist nicht glaubwürdiger, weil sie ernster klingt, sondern weil du zu ihr Antworten findest. Vier Fragen
           holen diese Antworten. **Wer** steht dahinter, und kennt sich diese Person aus? Das steht oft unter „Über uns“
           oder im Impressum. **Wann** wurde das geschrieben? Ein Wasserstand ändert sich täglich, die Länge eines Flusses
-          fast nie, deshalb muss das Datum nur bei manchen Angaben neu sein. **Wozu** gibt es die Seite: Will sie
+          fast nie, deshalb muss das Datum nur bei manchen Angaben neu sein. Ein alter Wert, der sich täglich ändert, taugt nicht für
+          „heute“, auch wenn die Quelle sonst gut ist. **Wozu** gibt es die Seite: Will sie
           informieren oder lieber etwas verkaufen, unterhalten oder überzeugen? Und welche **Belege** nennt sie, also
           woher hat sie ihr Wissen? „Fachleute sagen“ ist kein Beleg.
 
@@ -175,6 +176,26 @@ blocks:
                     urteil: nicht,
                   },
               }
+      - type: text
+        text: "Nun an zwei Websites: Welche ist verlässlicher? Stell an beide die vier Fragen."
+      - type: vue-component
+        id: vg-quellen
+        component: QuellenCheck
+        props:
+          themen: { data: quellenthemen }
+          quellentypen: { data: quellentypen }
+          meldungen: { data: meldungen }
+          checkfragen: { data: checkfragen }
+          bisKapitel: 2
+          aktiv: "wer,wann,wozu,belege"
+          typen: website
+          modus: vergleichen
+          stufe: mehrere
+        examples:
+          accepted:
+            - { seed: 1, answer: { wahl: A } }
+          rejected:
+            - { seed: 1, answer: { wahl: B } }
       - type: open-task
         id: pruefen-begruenden
         answer: [text]

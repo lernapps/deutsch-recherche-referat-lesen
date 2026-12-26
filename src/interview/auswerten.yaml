@@ -34,6 +34,23 @@ blocks:
             correct: false
             info: Ohne Anführungszeichen wirkt es wie deine eigene Aussage.
         explanation: Ein Zitat ist genau, steht in Anführungszeichen und nennt die Person.
+      - type: single-choice
+        id: aw-herkunft
+        text: "Frau Dorn sagt: „Ich habe im März zwölf Biber gezählt.“ Herr Brink sagt: „Die fressen alle Fische, hat mir einer erzählt.“ Was kannst du sofort berichten?"
+        options:
+          - text: "Herrn Brinks Satz, weil er als Angler die Fische kennt."
+            correct: false
+            info: Er sagt selbst, dass er es nur gehört hat.
+          - text: "Beide Sätze, weil beide Personen am Fluss zu tun haben."
+            correct: false
+            info: Am Fluss zu sein heißt nicht, es selbst zu wissen.
+          - text: "Frau Dorns Satz, weil sie selbst gezählt hat."
+            correct: true
+            info: Sie nennt, woher sie es weiß, und wann.
+          - text: "Keinen Satz, weil Personen nie verlässlich sein können."
+            correct: false
+            info: Selbst Gezähltes darfst du berichten.
+        explanation: Frag bei jeder Aussage, woher die Person es weiß.
   - type: section
     id: regel
     title: Zitieren und prüfen

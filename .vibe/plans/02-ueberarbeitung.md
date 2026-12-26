@@ -52,6 +52,8 @@ Die 14 Lernseiten sagen, wozu sie da sind, leiten aus einem Fund eine Erklärung
 
 **Prüfungen (2026-12-26):** Fach- und Lerner-Durchgang (je ein Sub-Agent) fanden widersprüchliche Musterlösungen und Checklisten, fehlende Erklärung für „gut“ beim Website-Urteil, Namen mit wechselndem Beruf und unklare Wörter; behoben. Bewusst so: Zuordnungen und Generatoren wie bisher; BeitragsCheck fragt „Wer“ und „Wie lange“ an den Angaben des Beitrags (Kopie aus der Vorlage).
 
+**Fable-Prüfung (2026-12-26):** behoben: widersprüchliche Checklisten und Musterlösungen (Interviewfragen, Sammeln, Beitrag, Pegel), Herkunftsaussage im Interview ohne Fund, Zwei-Quellen-Vergleich von „Vergleichen“ nach „Website prüfen“ verschoben, Sprachfehler. Offen und bewusst so: „Oberbegriff“ in der Mindmap (Wortwahl der Seiten und der Übung), Altersgrenze 16 mit Elternfrage (Quelle BLM-Merkblatt), Wiederholungsseiten im Vorlagenwortlaut.
+
 **Umfang:** keine neuen Bausteine, Seiten, Komponenten oder Fakten. **Quellen:** wie im ersten Plan; keine neuen.
 
 ## Explore
@@ -190,12 +192,12 @@ page, which a link. -->
 
 ### Phases reached
 
-<!-- Last phase completed, checkpoints passed. E.g. "commit; confirmed, published". -->
+Code fertig; Commit bis zur Vorschau (Pull Request #5). Recherche und Plan von der Orchestrator-Session bestätigt; Veröffentlichen offen, den Merge macht die Orchestrator-Session.
 
 ### Creator turns after the plan
 
-<!-- Number of creator messages after the confirmation, topic of each. Target: at most 3. -->
+Keine Nachricht des Creators.
 
 ### Where I had to guess
 
-<!-- Each gap in plan, skills, content guide, messages or answers, and your choice. "None" if none. -->
+Branch `ueberarbeitung` statt `increment/02-…`; kein Zwischenstopp an der Musterseite; Material der offenen Aufgaben ausgedacht, Grafiken als Tabelle; die Mindmap-Wortwahl „Oberbegriff“ bleibt.

@@ -122,23 +122,6 @@ blocks:
                     "k2": "keiner",
                   },
               }
-      - type: single-choice
-        id: vg-zweck
-        text: "Die Regel zu den Biberburgen steht in A, aber nicht in B. Was erklärt das am besten?"
-        options:
-          - text: Der Verleih will Lust aufs Paddeln machen, Verbote stören dabei.
-            correct: true
-            info: Wozu ein Text geschrieben ist, bestimmt, was er auswählt.
-          - text: Im Lexikon steht immer mehr, weil dort mehr Platz vorhanden ist.
-            correct: false
-            info: Platz für einen Satz hätte auch das Plakat.
-          - text: Die Regel ist erfunden, sonst hätte der Verleih sie auch genannt.
-            correct: false
-            info: Dass ein Text etwas weglässt, zeigt nicht, dass es falsch ist.
-          - text: Der Verleih weiß sicher nichts davon, dass es Biber am Ufer gibt.
-            correct: false
-            info: B nennt selbst einen Biber.
-        explanation: Frag bei Unterschieden nach Absender und Zweck.
       - type: multiple-choice
         id: vg-ab
         text: "Stell an beide Texte die vier Fragen. Welche Sätze erklären, warum A und B verschieden sind?"
@@ -156,26 +139,6 @@ blocks:
             correct: false
             info: "Ohne Beleg heißt ungeprüft, nicht erfunden."
         explanation: "Absender und Zweck erklären, was ein Text erzählt und was er weglässt."
-      - type: text
-        text: "Nun an zwei Websites: Welche ist verlässlicher? Stell an beide die vier Fragen."
-      - type: vue-component
-        id: vg-quellen
-        component: QuellenCheck
-        props:
-          themen: { data: quellenthemen }
-          quellentypen: { data: quellentypen }
-          meldungen: { data: meldungen }
-          checkfragen: { data: checkfragen }
-          bisKapitel: 2
-          aktiv: "wer,wann,wozu,belege"
-          typen: website
-          modus: vergleichen
-          stufe: mehrere
-        examples:
-          accepted:
-            - { seed: 1, answer: { wahl: A } }
-          rejected:
-            - { seed: 1, answer: { wahl: B } }
       - type: open-task
         id: vg-begruenden
         answer: [text]

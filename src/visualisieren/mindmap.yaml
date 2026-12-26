@@ -22,20 +22,20 @@ blocks:
           Aussehen · weich**
       - type: single-choice
         id: mm-ober
-        text: "Ein Oberbegriff fasst andere Wörter zusammen. Du sollst „Löwenzahn“, „Nahrung“ und „Wolkenhase“ ordnen. Was ist der Oberbegriff von Löwenzahn?"
+        text: "In der Mitte steht „Wolkenhase“. Welches Wort hängt direkt an ihm?"
         options:
-          - text: Wolkenhase, denn er ist das Thema in der Mitte.
+          - text: Löwenzahn, denn der Wolkenhase frisst ihn oft.
             correct: false
-            info: Das Thema steht in der Mitte, aber zwischen ihm und Löwenzahn liegt noch eine Stufe.
-          - text: Nahrung, denn Löwenzahn ist etwas, das er frisst.
+            info: Löwenzahn ist ein Beispiel für seine Nahrung und hängt eine Stufe weiter außen.
+          - text: Aussehen, denn darunter passen Ohren und weich.
             correct: true
-            info: So steht das Beispiel eine Stufe tiefer als sein Begriff.
-          - text: Löwenzahn, denn ein Wort braucht keinen Oberbegriff.
+            info: Aussehen fasst beides zusammen und steht darum direkt am Thema.
+          - text: Ohren, denn jeder Wolkenhase hat welche.
             correct: false
-            info: In der Mindmap hängt jedes Wort an einem anderen.
-          - text: Es gibt keinen, die Wörter stehen nebeneinander.
+            info: Ohren sind ein Teil des Aussehens.
+          - text: Weich, denn das beschreibt ihn am besten.
             correct: false
-            info: Sie sind nicht gleich allgemein. Nahrung ist allgemeiner als Löwenzahn.
+            info: Weich ist eine Einzelheit zum Aussehen.
         explanation: Allgemeines steht nah an der Mitte, Einzelnes weiter außen.
   - type: section
     id: regel
@@ -46,7 +46,7 @@ blocks:
           Die Wörter auf der Liste sind nicht gleich groß. „Nahrung“ umfasst den Löwenzahn und noch mehr, deshalb heißt so
           ein Wort **Oberbegriff**. In einer **Mindmap** bildest du diese Stufen ab: Das Thema steht in der Mitte. Von ihm
           gehen die Äste mit den Oberbegriffen ab, etwa „Nahrung“ und „Aussehen“. An jeden Ast hängst du die Einzelheiten,
-          die dazugehören, „Löwenzahn“ an die Nahrung, „weich“ über einen Unterast „Fell“ an das Aussehen. Hängt ein
+          die dazugehören, „Löwenzahn“ an die Nahrung, „Ohren“ und „weich“ an das Aussehen. Hängt ein
           Beispiel direkt an der Mitte oder ein Oberbegriff an einem anderen Ast, stimmen die Stufen nicht.
 
           **Merke: Je allgemeiner ein Wort, desto näher an der Mitte.**

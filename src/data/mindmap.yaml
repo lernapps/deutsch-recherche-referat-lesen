@@ -28,16 +28,16 @@
 - id: nebelotter
   tier: Nebelotter
   knoten:
-    - { id: raum, wort: Lebensraum, eltern: mitte, frage: "Wo lebt sie?" }
-    - { id: nest, wort: Schlafplatz, eltern: raum, frage: "Wo schläft sie?" }
-    - { id: jagd, wort: Jagdplatz, eltern: raum, frage: "Wo jagt sie?" }
-    - { id: hoehle, wort: Uferhöhle, eltern: nest, satz: "Die Nebelotter schläft in einer Höhle am Ufer." }
-    - { id: strom, wort: Stromschnelle, eltern: jagd, satz: "Zum Jagen taucht sie in die Stromschnellen." }
-    - { id: nahrung, wort: Nahrung, eltern: mitte, frage: "Was frisst sie?" }
-    - { id: fisch, wort: kleine Fische, eltern: nahrung, satz: "Sie frisst kleine Fische." }
-    - { id: krebs, wort: Krebse, eltern: nahrung, satz: "Manchmal knackt sie auch Krebse." }
-    - { id: aussehen, wort: Aussehen, eltern: mitte, frage: "Wie sieht sie aus?" }
-    - { id: pelz, wort: grauer Pelz, eltern: aussehen, satz: "Ihr Pelz ist grau wie Nebel." }
+    - { id: raum, wort: Lebensraum, eltern: mitte, frage: "Wo lebt er?" }
+    - { id: nest, wort: Schlafplatz, eltern: raum, frage: "Wo schläft er?" }
+    - { id: jagd, wort: Jagdplatz, eltern: raum, frage: "Wo jagt er?" }
+    - { id: hoehle, wort: Uferhöhle, eltern: nest, satz: "Der Nebelotter schläft in einer Höhle am Ufer." }
+    - { id: strom, wort: Stromschnelle, eltern: jagd, satz: "Zum Jagen taucht er in die Stromschnellen." }
+    - { id: nahrung, wort: Nahrung, eltern: mitte, frage: "Was frisst er?" }
+    - { id: fisch, wort: kleine Fische, eltern: nahrung, satz: "Er frisst kleine Fische." }
+    - { id: krebs, wort: Krebse, eltern: nahrung, satz: "Manchmal knackt er auch Krebse." }
+    - { id: aussehen, wort: Aussehen, eltern: mitte, frage: "Wie sieht er aus?" }
+    - { id: pelz, wort: grauer Pelz, eltern: aussehen, satz: "Sein Pelz ist grau wie Nebel." }
 - id: kieselschwan
   tier: Kieselschwan
   knoten:
