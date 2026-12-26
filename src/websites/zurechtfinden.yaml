@@ -3,21 +3,24 @@ title: Auf einer Website finden
 description: Menü, Links, Suchfeld und Impressum nutzen, um gezielt eine Angabe zu finden.
 competencies: [hypertexte-lesen]
 scope: |
-  Eine Website liest man nicht von oben bis unten. Man sucht gezielt: zuerst das Menü lesen und überlegen, unter
-  welchem Punkt die Angabe steht, dann Links im Text folgen, dann das Suchfeld nutzen. Wer für die Website
-  verantwortlich ist, steht im Impressum, meist ganz unten. Teile einer Website: Startseite, Menü, Unterseite, Link,
-  Suchfeld, Impressum.
+  Eine Website liest man nicht von oben bis unten. Jede Unterseite hat ein Thema. Zu ihr führen drei Wege: ein
+  Menüpunkt, ein Link im Text oder das Suchfeld. Wer für die Website verantwortlich ist, steht auf der Unterseite
+  Impressum, meist unten verlinkt. Eine aktuelle Ausnahme (Aktuelles) gilt vor der allgemeinen Regel.
 blocks:
+  - type: text
+    text: |
+      Du kannst einen Text gezielt nach einer Angabe durchsuchen. Für dein Referat am Projekttag „Leben am Fluss“
+      stehen die Angaben aber auf Websites, und eine Website hat viele Seiten. Wer jede davon liest, ist abends noch
+      nicht fertig. Darum lohnt es sich zu wissen, wo man klicken muss: für das Referat, und genauso, wenn du wissen
+      willst, ob das Schwimmbad heute offen hat.
   - type: section
-    id: einstieg
-    title: Such einmal los
+    id: fund
+    title: Wo steckt die Antwort?
     blocks:
       - type: text
         text: |
-          Für dein Referat brauchst du Angaben von Websites. Auf dieser Seite lernst du, sie **gezielt zu finden**,
-          ohne alles zu lesen. Wie beim gezielten Suchen in einem Text schaust du nur nach dem, was du brauchst. Klick dich
-          durch die erfundene Website: oben das Menü, ganz unten die Fußzeile. Tippe dann den **Satz** an, der die Frage
-          beantwortet, und drücke „Prüfen“.
+          Klick dich durch die erfundene Website: oben das Menü, ganz unten die Fußzeile. Tippe den **Satz** an, der die
+          Frage beantwortet, und drücke „Prüfen“. Achte dabei darauf, **woher du weißt**, wohin du klicken musst.
       - type: vue-component
         id: zf-los
         component: WebsiteSimulation
@@ -51,70 +54,65 @@ blocks:
           rejected:
             - seed: 1
               answer: { funde: [besuch.sonntag], weg: [start, besuch] }
+      - type: single-choice
+        id: zf-woher
+        text: Du bist gerade durch die Website geklickt. Was hat dir am besten verraten, wo die Antwort steht?
+        options:
+          - text: Jeder Menüpunkt nennt ein Thema, und eines passte zu meiner Frage.
+            correct: true
+            info: Die Frage hat ein Thema, die Unterseite auch. Passen beide zusammen, bist du richtig.
+          - text: Die Antwort steht immer unter dem ersten Menüpunkt nach „Start“.
+            correct: false
+            info: Das war Zufall oder gar nicht so. Bei einer anderen Frage steht die Antwort woanders.
+          - text: Die Menüpunkte sind nach dem Alphabet geordnet, so finde ich alles.
+            correct: false
+            info: Geordnet sind sie nach Themen, nicht nach Buchstaben.
+          - text: Die längste Unterseite enthält die meisten Antworten zu allem.
+            correct: false
+            info: Länge sagt nichts darüber, wovon eine Seite handelt.
+        explanation: Überlege erst, zu welchem Thema deine Frage gehört, und such dann den passenden Menüpunkt.
   - type: section
     id: regel
-    title: So ist eine Website gebaut
+    title: Warum es Wege gibt
     blocks:
-      - type: definition
-        term: Unterseite
-        explanation: "Eine Seite der Website zu einem Thema."
-      - type: definition
-        term: Link
-        explanation: "Ein Wort oder Knopf, der dich an eine andere Stelle bringt."
       - type: text
         text: |
-          Eine Website ist wie ein Haus mit vielen Zimmern. Du gehst nicht durch alle Zimmer, sondern liest erst die
-          Schilder. Dein Fahrplan: **1.** Frage lesen. **2.** Menüpunkte überfliegen. **3.** Links folgen.
-          **4.** Suchfeld nutzen. **5.** Wer für die Website verantwortlich ist, steht im Impressum. Diese Teile hat eine Website:
-      - type: table
-        caption: Teile einer Website
-        header: [Teil, Wozu er dient]
-        rows:
-          - [Startseite, "die erste Seite, von hier geht es los"]
-          - [Menü, "die wichtigsten Bereiche auf einen Blick"]
-          - [Unterseite, "eine Seite zu einem Thema"]
-          - [Link, "Wort oder Knopf, der dich an eine andere Stelle bringt, im Text oft unterstrichen"]
-          - [Suchfeld, "durchsucht die Seiten nach einem Wort"]
-          - [Impressum, "sagt, wer für die Website verantwortlich ist"]
-          - [Fußzeile, "der Streifen ganz unten auf jeder Seite, oft mit dem Impressum"]
+          Eine Website ist auf viele **Unterseiten** verteilt, und jede hat ein Thema. Deshalb liest du nicht alles,
+          sondern fragst zuerst: Zu welchem Thema gehört meine Frage? Danach gibt es drei Wege zur passenden
+          Unterseite. Im **Menü**, meist oben, stehen die großen Themen. Steht deines nicht dabei, führt oft ein
+          **Link** im Text weiter, ein unterstrichenes Wort. Findest du beides nicht, gibst du ein Wort aus deiner Frage
+          in das **Suchfeld** ein.
+
+          Eine besondere Unterseite ist das **Impressum**. Dort steht, wer für die Website verantwortlich ist, und du
+          erreichst es meist ganz unten auf jeder Seite.
+
+          Manchmal findest du zwei Angaben, die nicht zusammenpassen. Unter „Öffnungszeiten“ steht die Regel für jede
+          Woche, unter „Aktuelles“ eine Ausnahme für heute. Dann gilt die Ausnahme.
+
+          **Merke: Erst überlegen, zu welchem Thema die Frage gehört, dann klicken.**
       - type: definition
-        term: Menü
-        explanation: Die Liste der wichtigsten Bereiche einer Website, meist oben.
+        term: Unterseite
+        explanation: "Eine Seite einer Website zu einem Thema."
       - type: definition
         term: Impressum
-        explanation: Die Seite, auf der steht, wer für eine Website verantwortlich ist. Du findest sie meist ganz unten.
-      - type: example
-        title: Beispiel
-        blocks:
-          - type: text
-            text: |
-              Auf der Website eines Zoos willst du wissen, wann die Otter gefüttert werden. Du liest das Menü und
-              überlegst: Eine Fütterung ist ein Termin. Also klickst du „Programm“. Steht dort nichts, nimmst du das
-              Suchfeld und das Wort „Otter“.
-      - type: note
-        title: Typischer Fehler
-        blocks:
-          - type: text
-            text: |
-              Auf der Startseite alles lesen und aufgeben. Oder die erstbeste ähnliche Zahl nehmen: Eine Führung am
-              Sonntag ist nicht dasselbe wie die Öffnungszeit am Sonntag. Lies genau, **wonach** gefragt ist.
+        explanation: Die Unterseite, auf der steht, wer für eine Website verantwortlich ist.
   - type: section
     id: uebung
-    title: Übung
+    title: Finde deinen Weg
     blocks:
       - type: matching
         id: zf-teile
-        text: Du bist auf der Website eines Vereins. Welcher Teil hilft dir jeweils?
+        text: Du bist auf der Website eines Vereins. Welchen Weg nimmst du jeweils?
         pairs:
-          - left: Du willst dem Verein einen Brief schreiben und brauchst die Anschrift der Verantwortlichen.
-            right: Impressum
-          - left: Du weißt nicht, auf welcher Seite etwas über Gewitter steht.
-            right: Suchfeld
-          - left: Du willst sehen, was der Verein alles anbietet.
-            right: Menü
-          - left: Mitten in einem Satz ist das Wort „Ausleihe“ unterstrichen.
+          - left: Du brauchst die Anschrift der Verantwortlichen, weil du ihnen schreiben willst.
+            right: Impressum unten auf der Seite
+          - left: Du weißt nicht, unter welchem Thema etwas über Gewitter stehen könnte.
+            right: Suchfeld mit dem Wort „Gewitter“
+          - left: Du willst einen Überblick, was der Verein alles anbietet.
+            right: Menü oben
+          - left: Im Satz „Zur Ausleihe geht es hier“ ist das Wort „Ausleihe“ unterstrichen.
             right: Link im Text
-        explanation: Das Menü gibt den Überblick, ein Link führt weiter, das Suchfeld findet Wörter, das Impressum nennt Verantwortliche.
+        explanation: Das Menü gibt den Überblick, ein Link führt von einer Stelle weiter, das Suchfeld findet Wörter, das Impressum nennt die Verantwortlichen.
       - type: single-choice
         id: zf-bad
         text:
@@ -135,7 +133,7 @@ blocks:
             info: Dort stellt sich das Bad vor. Das ändert sich nicht jeden Tag.
         explanation: Frage dich, ob du die Regel oder eine Ausnahme suchst.
       - type: text
-        text: "Nicht jede Seite steht im Menü. Manche erreichst du über ein unterstrichenes Wort, einen **Link**, im Text."
+        text: "Nicht jede Seite steht im Menü. Manche erreichst du über einen **Link** im Text."
       - type: vue-component
         id: zf-link
         component: WebsiteSimulation
@@ -151,7 +149,7 @@ blocks:
             - seed: 1
               answer: { funde: [besuch.sonntag], weg: [start, besuch] }
       - type: text
-        text: "Manche Seiten haben weder Menüpunkt noch Link. Dann hilft nur das **Suchfeld**: Gib ein Wort aus deiner Frage ein."
+        text: "Manche Seiten haben weder Menüpunkt noch Link. Dann bleibt das **Suchfeld**: Gib ein Wort aus deiner Frage ein."
       - type: vue-component
         id: zf-suche
         component: WebsiteSimulation
@@ -201,21 +199,32 @@ blocks:
             correct: false
             info: Geschlossen ist den ganzen Sonntag.
         explanation: Lies zwei Angaben zusammen. Eine aktuelle Ausnahme gilt vor der allgemeinen Regel.
-      - type: text
-        text: |
-          Du findest jetzt Angaben. Auf der nächsten Seite prüfst du, ob du einer Website **trauen** kannst.
       - type: open-task
         id: zf-offen
-        task: "Du willst auf der Website eines Tierparks wissen, ob Hunde mitkommen dürfen. Im Menü stehen Start, Tiere, Preise und Über uns. Beschreib in zwei Sätzen deinen Suchweg und was du tust, wenn er nicht klappt."
         answer: [text]
+        task: |
+          Jona schreibt dir: „Am Sonntag will ich mit meinem kleinen Bruder zur Wassermühle. Er will unbedingt das große
+          Mühlrad drehen sehen. Wir kommen erst um 16 Uhr. Lohnt sich das?“
+
+          Unten siehst du Ausschnitte der erfundenen Website. Antworte Jona in drei bis vier Sätzen: Lohnt sich der
+          Besuch? Sag auch, unter welchem Menüpunkt du was gefunden hast.
+        material:
+          - type: table
+            caption: Website der Wassermühle Flussdorf
+            header: [Menüpunkt, Dort steht]
+            rows:
+              - [Besuch, "Sonntags von 10 bis 15 Uhr geöffnet. Kinder zahlen 2 Euro."]
+              - [
+                  Aktuelles,
+                  "Diesen Sonntag ist wegen des Mühlenfests bis 19 Uhr offen. Das Mühlrad steht an diesem Tag still, weil es geschmiert wird.",
+                ]
+              - [Über uns, "Unser Verein pflegt die Mühle seit 1987."]
         points:
-          - {
-              text: "Du nennst zuerst einen passenden Menüpunkt oder Link und warum.",
-              source: /websites/zurechtfinden/#regel,
-            }
-          - {
-              text: "Du nennst das Suchfeld mit einem Wort als nächsten Schritt.",
-              source: /websites/zurechtfinden/#regel,
-            }
+          - text: "Um 16 Uhr ist offen, denn an diesem Sonntag gilt die Ausnahme: bis 19 Uhr, nicht bis 15 Uhr."
+            source: /websites/zurechtfinden/#regel
+          - text: "Das Mühlrad steht an diesem Sonntag still. Ich habe Jona darauf hingewiesen, denn genau das wollte der Bruder sehen."
+            source: /websites/zurechtfinden/#regel
+          - text: "Ich habe „Aktuelles“ als Fundstelle genannt und erklärt, warum diese Angabe vor „Besuch“ geht."
+            source: /websites/zurechtfinden/#regel
         solution: |
-          Zuerst schaue ich unter „Preise“, weil dort oft Regeln zum Eintritt stehen. Steht dort nichts, gebe ich im Suchfeld „Hund“ ein.
+          Offen ist die Mühle um 16 Uhr, denn unter „Aktuelles“ steht, dass wegen des Mühlenfests bis 19 Uhr geöffnet ist. Das geht vor den 15 Uhr unter „Besuch“, weil es nur für diesen Sonntag gilt. Aber das Mühlrad steht dann still. Wenn dein Bruder es drehen sehen will, kommt lieber an einem anderen Sonntag bis 15 Uhr.

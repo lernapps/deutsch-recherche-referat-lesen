@@ -3,55 +3,61 @@ title: Darf die Website ins Referat?
 description: "Vier Fragen an eine Website: Wer, Wann, Wozu, Belege. Daraus folgt dein Urteil."
 competencies: [hypertexte-lesen]
 scope: |
-  Die Seite zeigt, wie man eine Website mit Unterseiten prüft. Wer: Name mit Beruf unter „Über uns“, Verantwortliche
-  im Impressum. Wann: Datum, oft unter „Aktuelles“; ob es passt, hängt vom Thema ab. Wozu: informieren, unterhalten,
-  verkaufen oder überzeugen. Belege: Steht da, woher das Wissen kommt? Verlässlich nur, wenn alle vier gut sind. Nicht
-  verlässlich, wenn drei oder vier schlecht sind, oder niemand bekannt ist und Belege fehlen, oder verkauft wird und
-  Belege fehlen. Sonst mit Vorsicht.
+  Eine Angabe auf einer Website ist erst brauchbar, wenn man vier Fragen beantwortet hat. Wer: Name mit Fachbezug
+  unter „Über uns“ oder im Impressum. Wann: Datum; ob es passt, hängt davon ab, wie schnell sich die Angabe ändert.
+  Wozu: informieren, unterhalten, verkaufen oder überzeugen. Belege: Steht da, woher das Wissen kommt? Verlässlich nur,
+  wenn alle vier gut sind. Nicht verlässlich, wenn drei oder vier schlecht sind, oder niemand bekannt ist und Belege
+  fehlen, oder verkauft wird und Belege fehlen. Sonst mit Vorsicht.
 blocks:
+  - type: text
+    text: |
+      Du weißt jetzt, wie du eine Angabe findest. Aber jeder kann eine Website bauen und hineinschreiben, was er will.
+      Wenn du eine falsche Zahl in dein Referat nimmst, erzählst du sie vor der ganzen Klasse weiter. Darum fragst du
+      vorher, woher die Zahl kommt, so wie du auch bei einem Gerücht fragst: „Wer sagt das?“
   - type: section
-    id: einstieg
-    title: Gefunden heißt nicht geprüft
+    id: fund
+    title: Zwei Websites, zwei Zahlen
     blocks:
+      - type: table
+        caption: Wie viele Biber leben an der Flusse? (alles ausgedacht)
+        header: [Seite A, Seite B]
+        rows:
+          - ["„300 Biber!“", "„Zwölf Biber in vier Familien.“"]
+          - ["Laden für Biber-Pantoffeln, kein Name, kein Datum", "Frau Dorn vom Flussamt, Zählung vom März"]
       - type: single-choice
         id: pruefen-einstieg
-        text: "Du suchst: Wie hoch steht die Flusse? Oben in der Suche steht eine Website mit großer Zahl. Was tust du zuerst?"
+        text: Was weißt du bei Seite B, was du bei Seite A nicht weißt?
         options:
-          - text: Ich schreibe die Zahl ab, denn die Website steht ganz oben.
+          - text: Dass die Zahl auf Seite B stimmt, weil sie kleiner ist.
             correct: false
-            info: Die Reihenfolge der Treffer sagt nichts darüber, ob eine Angabe stimmt.
-          - text: Ich sehe nach, wer dahintersteht und woher die Zahl stammt.
+            info: Eine kleine Zahl ist nicht automatisch richtig.
+          - text: Wer gezählt hat und wann gezählt wurde.
             correct: true
-            info: Erst danach weißt du, ob du der Zahl trauen kannst.
-          - text: Ich nehme die Zahl, wenn die Website bunt, neu und ordentlich aussieht.
+            info: Damit kannst du nachfragen und prüfen. Bei A geht das nicht.
+          - text: Dass Seite B hübscher aussieht als Seite A.
             correct: false
-            info: Ein schönes Aussehen kann jede Person ihrer Website geben.
-          - text: Ich nehme die Zahl, wenn sie mir ungefähr richtig vorkommt.
+            info: Über das Aussehen sagen die beiden Ausschnitte nichts, und es wäre auch kein Grund.
+          - text: Dass Seite A mit Absicht lügt und B nie.
             correct: false
-            info: Gerade wenn du etwas nicht weißt, kannst du das nicht einschätzen.
-        explanation: Eine Website ist erst dann brauchbar, wenn du sie geprüft hast.
+            info: Das kannst du nicht wissen. Bei A fehlt nur alles, womit man prüfen könnte.
+        explanation: Eine Zahl allein sagt wenig. Erst ihre Herkunft macht sie prüfbar.
   - type: section
     id: regel
-    title: Vier Fragen, verteilt auf die Unterseiten
+    title: Vier Fragen an eine Website
     blocks:
+      - type: text
+        text: |
+          Seite B ist nicht glaubwürdiger, weil sie ernster klingt, sondern weil du zu ihr Antworten findest. Vier Fragen
+          holen diese Antworten. **Wer** steht dahinter, und kennt sich diese Person aus? Das steht oft unter „Über uns“
+          oder im Impressum. **Wann** wurde das geschrieben? Ein Wasserstand ändert sich täglich, die Länge eines Flusses
+          fast nie, deshalb muss das Datum nur bei manchen Angaben neu sein. **Wozu** gibt es die Seite: Will sie
+          informieren oder lieber etwas verkaufen, unterhalten oder überzeugen? Und welche **Belege** nennt sie, also
+          woher hat sie ihr Wissen? „Fachleute sagen“ ist kein Beleg.
+
+          Wie die Antworten zusammen zählen, zeigt die Tabelle. Die Antworten stehen selten alle auf der Startseite.
       - type: definition
         term: Fachbezug
         explanation: "Beruf oder Aufgabe einer Person haben mit dem Thema zu tun."
-      - type: definition
-        term: Quelle
-        explanation: "Die Stelle, von der eine Angabe stammt, zum Beispiel eine Person, ein Buch oder eine Website."
-      - type: text
-        text: |
-          Die Antworten stehen selten alle auf der Startseite. Öffne im **Menü** die Unterseiten und schau auch ganz
-          unten ins **Impressum**. Dort steht, wer für die Website verantwortlich ist.
-      - type: table
-        caption: Wo du nachsiehst
-        header: [Frage, Gut ist]
-        rows:
-          - ["**Wer?** („Über uns“, Impressum)", "ein Name mit Fachbezug: Beruf oder Aufgabe passen zum Thema"]
-          - ["**Wann?** („Aktuelles“)", "das Datum passt: Bei Zahlen, die sich ändern, muss es neu sein"]
-          - ["**Wozu?** (Text, Seitenrand)", "informieren, nicht verkaufen, unterhalten oder überzeugen"]
-          - ["**Belege?** („Woher wir das wissen“)", "eine genaue Quelle, nicht nur „Fachleute sagen“"]
       - type: table
         caption: Dein Urteil
         header: [Urteil, Wann?]
@@ -59,27 +65,20 @@ blocks:
           - ["✓ verlässlich", "alle vier sind gut"]
           - [
               "✗ nicht verlässlich",
-              "drei oder vier sind schlecht; oder niemand bekannt und kein Beleg; oder verkauft und kein Beleg (auch „Fachleute sagen“ ist keiner)",
+              "drei oder vier sind schlecht; oder niemand bekannt und kein Beleg; oder verkauft und kein Beleg",
             ]
           - ["! mit Vorsicht", "alles andere. Such eine zweite, bessere Quelle."]
-      - type: example
-        title: Drei Urteile
-        blocks:
-          - type: text
-            text: |
-              **verlässlich:** Seite des Flussamts, Name mit Fachbezug, neu, will informieren, nennt die Zählung.
-
-              **mit Vorsicht:** Ein Fischer erzählt neu und sachlich, nennt aber keine Quelle.
-
-              **nicht verlässlich:** Ein Laden ohne Namen verkauft Biberfutter und sagt nur „Fachleute raten“.
+      - type: text
+        text: |
+          **Merke: Wer, wann, wozu, welche Belege? Erst danach weißt du, wie weit du einer Zahl trauen kannst.**
   - type: section
-    id: pruefen
-    title: Prüfe die Website
+    id: uebung
+    title: Prüfe die Websites
     blocks:
       - type: text
         text: |
-          Zuerst nur die Fragen „**Wer?**“ und „**Wann?**“. Wähle deine Antwort, tippe auf **Stelle zeigen** und dann auf die Stelle
-          in der Website. Die Unterseiten öffnest du oben in der Website.
+          Zuerst nur die Fragen „**Wer?**“ und „**Wann?**“. Wähle deine Antwort, tippe auf **Stelle zeigen** und dann auf
+          die Stelle in der Website. Die Unterseiten öffnest du oben in der Website.
       - type: vue-component
         id: website-wer-wann
         component: QuellenCheck
@@ -175,21 +174,30 @@ blocks:
                     urteil: nicht,
                   },
               }
-  - type: section
-    id: uebung
-    title: Entscheide selbst
-    blocks:
       - type: open-task
-        answer: [text]
         id: pruefen-begruenden
-        task: "Die Website „Biberfreund“: Ines Dorn vom Flussamt nennt die Zählung vom März als Quelle, die Seite ist neu und verkauft Biber-Pantoffeln. Darf die Zahl der Biber ins Referat? Schreib zwei bis drei Sätze: dein Urteil, warum, und was du noch tust."
+        answer: [text]
+        task: |
+          Lea schreibt dir: „Ich habe die Zahl für unser Referat! Heute steht das Wasser an der Brücke 210 Zentimeter
+          hoch, sagt das Flussamt. Kann ich das so sagen?“
+
+          Unten steht, was auf der erfundenen Website zu finden ist. Antworte Lea in drei bis vier Sätzen: Kann sie die
+          Zahl so sagen? Begründe mit den vier Fragen und sag ihr, was sie tun soll.
+        material:
+          - type: table
+            caption: Website „Pegel Flussdorf“
+            header: [Stelle, Dort steht]
+            rows:
+              - [Über uns, "Frau Aydin, Messstelle des Flussamts"]
+              - [Messwert, "210 Zentimeter an der alten Brücke. Selbst an der Messlatte abgelesen."]
+              - [Aktuelles, "Letzter Eintrag: vor zwei Jahren, im April"]
+              - [Seitenrand, "Keine Werbung. „Hier findest du die Werte unserer Messstelle.“"]
         points:
-          - {
-              text: "Urteil „mit Vorsicht“: Fachbezug, Datum und Quelle sind gut, aber die Seite verkauft.",
-              source: /websites/pruefen/#regel,
-            }
-          - { text: "Du sagst, was du tust, zum Beispiel beim Flussamt nachsehen.", source: /websites/pruefen/#regel }
-          - { text: "Ganze Sätze mit „weil“ oder „denn“.", kind: form }
+          - text: "Wer, Wozu und Belege sind gut: Frau Aydin von der Messstelle informiert und hat selbst abgelesen."
+            source: /websites/pruefen/#regel
+          - text: "Wann ist schlecht: Der Wert ist zwei Jahre alt, und ein Wasserstand ändert sich täglich."
+            source: /websites/pruefen/#regel
+          - text: "Urteil „mit Vorsicht“: Lea darf nicht „heute“ sagen. Sie holt den neuen Wert beim Flussamt oder nennt den alten mit seinem Jahr."
+            source: /websites/pruefen/#regel
         solution: |
-          Die Website ist mit Vorsicht zu nutzen, weil sie zwar eine Fachfrau und eine Zählung nennt, aber Pantoffeln
-          verkaufen will. Ich prüfe die Zahl beim Flussamt nach und nenne dann das Flussamt als Quelle.
+          So kannst du das nicht sagen. Die Seite kommt zwar von Frau Aydin von der Messstelle, sie informiert nur, und Frau Aydin hat selbst abgelesen. Aber der letzte Eintrag ist zwei Jahre alt, und das Wasser steht jeden Tag anders, darum ist sie nur mit Vorsicht zu nutzen. Frag beim Flussamt nach dem Wert von heute, oder sag „im April vor zwei Jahren waren es 210 Zentimeter“.
