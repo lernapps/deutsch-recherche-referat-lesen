@@ -10,8 +10,9 @@ scope: |
 blocks:
   - type: text
     text: |
-      Kannst du das schon? Ich kann das Wichtigste eines Absatzes kurz in eigenen Worten sagen. Erst wenn du das
-      verstanden hast, kannst du Texte verknüpfen und vergleichen.
+      Auf den Websites hast du Angaben gesucht. Jetzt geht es um ganze Texte für dein Referat: was sie andeuten und wo
+      sie sich unterscheiden. Dafür musst du erst sagen können, worum es in einem Absatz geht. Kannst du das schon? Ich
+      kann das Wichtigste eines Absatzes kurz in eigenen Worten sagen.
   - type: table
     caption: So findest du die Kernaussage
     header: [Schritt, Frage an den Text]

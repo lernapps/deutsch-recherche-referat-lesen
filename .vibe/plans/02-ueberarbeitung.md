@@ -136,7 +136,7 @@ page, which a link. -->
 - [x] Decide whether the app needs `scope`, as "`scope`" in
       `.agents/skills/lernapps-explainer/references/structure.md` says. Write the choice under "Key decisions".
 - [x] websites: Wiederholung Anschluss, zurechtfinden und pruefen nach Nachtrag 7
-- [ ] tiefer-lesen: Wiederholung, zwischen-den-zeilen und vergleichen
+- [x] tiefer-lesen: Wiederholung, zwischen-den-zeilen und vergleichen
 - [ ] infografiken: Wiederholung, ablesen und aussage
 - [ ] visualisieren: mindmap und skizze
 - [ ] interview: Wiederholung, fragen, fuehren, auswerten
