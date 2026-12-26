@@ -28,9 +28,9 @@ blocks:
           - text: "Biber sind Säugetiere mit breitem Schwanz."
             correct: false
             info: Eine Tatsache, aber ohne Grund zuzuhören.
-          - text: "Ich habe leider nicht viel gefunden."
+          - text: "Heute erzähle ich euch alles über Biber."
             correct: false
-            info: Das nimmt der Klasse die Lust.
+            info: Das verspricht zu viel und macht noch nicht neugierig.
         explanation: Die Einleitung soll Neugier wecken und das Thema nennen.
   - type: section
     id: regel

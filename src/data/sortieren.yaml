@@ -23,7 +23,7 @@
     - {
         id: b3,
         fach: beide,
-        text: "Der Fluss gehört zu Flussdorf.",
+        text: "Die Flusse ist in Flussdorf.",
         hinweis: "Such „Flussdorf“ in beiden Texten.",
         grenzfall: "A sagt, die Flusse fließt durch Flussdorf, B nennt ein Abenteuer „von Flussdorf“.",
       }

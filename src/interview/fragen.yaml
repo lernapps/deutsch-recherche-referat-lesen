@@ -23,8 +23,8 @@ blocks:
 
           „Arbeiten Sie gern am Fluss?“ – „Ja.“
 
-          „Wie sieht Ihr Tag am Fluss aus?“ – „Um sieben lese ich die Messlatte ab, danach gehe ich die Ufer entlang und
-          zähle, was ich sehe …“
+          „Was haben Sie heute Morgen erlebt?“ – „Um sieben habe ich die Messlatte abgelesen, dann lag am Ufer ein
+          frisch angenagter Baum …“
       - type: single-choice
         id: fg-einstieg
         text: "Du willst für dein Referat etwas vom Alltag am Fluss erfahren. Welche Frage bringt dir am meisten?"

@@ -61,7 +61,7 @@ blocks:
           - left: Wie hoch stand das Wasser in diesem Frühling?
             right: Messbuch des Flussamts
           - left: Darf man heute mit dem Kanu aufs Wasser?
-            right: Seite des Verleihs von heute
+            right: Neues vom Flussamt von heute
         explanation: Jede Frage hat eine Quelle, die es am besten weiß.
       - type: vue-component
         id: sm-sortieren
@@ -111,7 +111,7 @@ blocks:
             source: /referat/sammeln/#regel
           - text: "Notiz 3 muss ich erst prüfen, weil niemand dahintersteht. Die Behauptung kommt so nicht ins Referat."
             source: /referat/sammeln/#regel
-          - text: "Notiz 5 ist Werbung, sie soll Kanus vermieten. Ohne Beleg nehme ich sie nicht."
+          - text: "Notiz 5 ist Werbung, sie soll Kanus vermieten. Ich muss sie erst prüfen, ungeprüft kommt sie nicht hinein."
             source: /referat/sammeln/#regel
         solution: |
-          Nimm 1 und 4: Beide sagen etwas über Biber und Wasser und kommen vom Flussamt. 2 stimmt vielleicht, hat aber nichts mit Bibern zu tun. 3 nennt keinen Namen, die prüfen wir erst beim Flussamt. 5 ist Werbung für Kanus und hat keinen Beleg, lass sie weg.
+          Nimm 1 und 4: Beide sagen etwas über Biber und Wasser und kommen vom Flussamt. 2 stimmt vielleicht, hat aber nichts mit Bibern zu tun. 3 nennt keinen Namen, die prüfen wir erst beim Flussamt. 5 ist Werbung für Kanus ohne Beleg, die müsstest du auch erst prüfen.

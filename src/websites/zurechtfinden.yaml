@@ -64,12 +64,12 @@ blocks:
           - text: Die Antwort steht immer unter dem ersten Menüpunkt nach „Start“.
             correct: false
             info: Das war Zufall oder gar nicht so. Bei einer anderen Frage steht die Antwort woanders.
-          - text: Die Menüpunkte sind nach dem Alphabet geordnet, so finde ich alles.
+          - text: Ich habe der Reihe nach jeden Menüpunkt angeklickt, bis etwas kam.
             correct: false
-            info: Geordnet sind sie nach Themen, nicht nach Buchstaben.
-          - text: Die längste Unterseite enthält die meisten Antworten zu allem.
+            info: Das klappt vielleicht, dauert aber. Die Themen der Menüpunkte sagen dir vorher, wohin.
+          - text: Die Antwort steht meistens auf der Startseite, ganz unten.
             correct: false
-            info: Länge sagt nichts darüber, wovon eine Seite handelt.
+            info: Die Startseite begrüßt nur. Einzelheiten stehen auf den Unterseiten.
         explanation: Überlege erst, zu welchem Thema deine Frage gehört, und such dann den passenden Menüpunkt.
   - type: section
     id: regel

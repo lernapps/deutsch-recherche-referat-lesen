@@ -24,14 +24,14 @@
   fachGrund: "Wer beim Flussamt arbeitet, kennt die Tiere am Ufer."
   ohneGrund: "Ein Modellbahnladen hat mit Bibern nichts zu tun."
 - id: wasser
-  frage: Wie hoch steht die Flusse in Flussdorf im Durchschnitt?
+  frage: Wie hoch steht die Flusse in Flussdorf heute?
   zeitkritisch: true
   adresse: flusswerte.example/pegel
   titelInfo: Der Wasserstand der Flusse
   titelSpass: Nass bleibt nass
   titelVerkauf: Gummistiefel für alle Wasserstände
   titelMeinung: Die Flusse braucht mehr Platz!
-  info: "An der alten Brücke steht die Flusse im Jahresschnitt bei 120 Zentimetern."
+  info: "An der alten Brücke steht die Flusse gerade bei 120 Zentimetern."
   spass: "Die Flusse ist 120 Zentimeter tief, sagt die Messlatte. Die Enten finden das auch."
   meinung: "Ich meine, 120 Zentimeter reichen nicht. Jeder muss einsehen, dass der Fluss mehr Platz braucht."
   werbung: "Nasse Füße? Gummistiefel Flutfest nur 19,90 €."

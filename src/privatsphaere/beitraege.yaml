@@ -115,7 +115,7 @@ blocks:
           - text: "Meine bessere Fassung geht nur an die Freundesliste, ohne Ort und Zeit und ohne Fremde im Bild."
             source: /privatsphaere/beitraege/#regel
         solution: |
-          Finn, bitte nicht so. Wer das liest, weiß, dass du allein bist, wo und bis wann, und jeder kann es speichern. Ali und Nele sind zu sehen, die haben gar nicht Ja gesagt. Schick lieber deinen Freunden direkt „Ich bin gleich am Steg, wer mag, schreibt mir“, und das Foto erst, wenn Ali, Nele und ihre Eltern einverstanden sind.
+          Finn, bitte nicht so. Wer das liest, weiß, dass du allein bist, wo und bis wann, und jeder kann es speichern. Ali und Nele sind zu sehen, die haben gar nicht Ja gesagt. Stell lieber nur an deine Freundesliste: „Wer hat Lust, sich mit mir zu treffen? Schreibt mir.“ Das Foto kommt erst dazu, wenn Ali, Nele und ihre Eltern einverstanden sind.
       - type: open-task
         id: be-projekt
         answer: [text]
@@ -133,6 +133,7 @@ blocks:
                   Text,
                   "„Biber in Flussdorf: hundert Biber! Quelle: Internet. Kommt heute Nachmittag alle zu mir, Ahornstraße 7!“",
                 ]
+              - [Deine Notiz, "Flussamt, Zählung März: zwölf Biber in vier Familien."]
         points:
           - text: "„Hundert Biber“ ist nicht belegt. Besser: zwölf Biber in vier Familien, Flussamt, Zählung März."
             source: /websites/pruefen/#regel

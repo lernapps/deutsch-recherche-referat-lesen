@@ -34,9 +34,9 @@ blocks:
           - text: Wer gezählt hat und wann gezählt wurde.
             correct: true
             info: Damit kannst du nachfragen und prüfen. Bei A geht das nicht.
-          - text: Dass Seite B hübscher aussieht als Seite A.
+          - text: Dass auf B ein Amt steht, also alles stimmt.
             correct: false
-            info: Über das Aussehen sagen die beiden Ausschnitte nichts, und es wäre auch kein Grund.
+            info: Ein Amt ist ein guter Hinweis, aber nicht alles, was dort steht, ist damit richtig.
           - text: Dass Seite A mit Absicht lügt und B nie.
             correct: false
             info: Das kannst du nicht wissen. Bei A fehlt nur alles, womit man prüfen könnte.
