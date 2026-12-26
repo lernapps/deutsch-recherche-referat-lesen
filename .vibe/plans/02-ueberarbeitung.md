@@ -31,6 +31,7 @@ Die 14 Lernseiten sagen, wozu sie da sind, leiten aus einem Fund eine Erklärung
 
 ## Key decisions
 
+- Beitrags-Check: „Wer“ und „Wie lange“ stehen als Sätze am Beitrag statt als Etiketten (Auftrag nach PR #5).
 - Branch `ueberarbeitung` statt `increment/02-…`: so verlangt es der Auftrag.
 - Fakten, Lesetexte, Komponenten und Generatoren bleiben; geändert werden Seitenaufbau, feste Fragen und offene Aufgaben.
 - `scope` bleibt, wegen der offenen Aufgaben.
@@ -169,18 +170,19 @@ page, which a link. -->
 
 - [x] (skipped: Übungen und ihre ids bleiben; die Selbsteinschätzungen fragen dieselben Übungen) If pages or exercises changed, load skill `lernapps-explainer-self-assessment` and update the self-assessment
       as it says. Commit.
-- [ ] Load skill `lernapps-github`. Push the branch, open the preview pull request and see its checks to green, as it
+- [x] Load skill `lernapps-github`. Push the branch, open the preview pull request and see its checks to green, as it
       says.
-- [ ] **Checkpoint:** publish. Show what the increment adds and the preview link. Ask whether it may go online. Stop
+- [x] **Checkpoint:** publish. Show what the increment adds and the preview link. Ask whether it may go online. Stop
       and wait for the yes.
-- [ ] Load skill `lernapps-commit`. Publish as skill `lernapps-github` says: the pull request squash-merged into
+      Creator: guck Dir die PRs an und merge, wenn es für Dich schlüssig ist (Creator, weitergegeben von der Orchestrator-Session, 2026-12-26)
+- [x] Load skill `lernapps-commit`. Publish as skill `lernapps-github` says: the pull request squash-merged into
       `main`, the run of `Pages` watched to its end.
-- [ ] Open the address the job `deploy` printed and confirm the new content. Never use a derived address.
-- [ ] The app is listed and its entry changes (school years, summary): load skill `lernapps-listing` and write the
+- [x] Open the address the job `deploy` printed and confirm the new content. Never use a derived address.
+- [x] (skipped: Katalogeintrag unverändert) The app is listed and its entry changes (school years, summary): load skill `lernapps-listing` and write the
       changed entry. Else skip this task.
-- [ ] Fill the retrospective.
-- [ ] Commit this plan on `main` and push it. A push of only `.vibe/` publishes nothing.
-- [ ] The entry changed: open the pull request to the catalog as skill `lernapps-listing` says, without asking first,
+- [x] Fill the retrospective.
+- [x] (skipped: Kein Push auf main: der Plan kommt mit Folge-PR #6) Commit this plan on `main` and push it. A push of only `.vibe/` publishes nothing.
+- [x] (skipped: Katalogeintrag unverändert) The entry changed: open the pull request to the catalog as skill `lernapps-listing` says, without asking first,
       and see it to "bestanden". Else skip this task: `npx --no -- lernapps plan skip "entry unchanged"`.
 - [ ] **Checkpoint:** list. Tell the creator the result: the pull request and its result, or, when the entry did not
       change, that the catalog takes over the app by itself. Tick it with their reply.
@@ -192,12 +194,12 @@ page, which a link. -->
 
 ### Phases reached
 
-Code fertig; Commit bis zur Vorschau (Pull Request #5). Recherche und Plan von der Orchestrator-Session bestätigt; Veröffentlichen offen, den Merge macht die Orchestrator-Session.
+Commit; Recherche, Plan und Veröffentlichen bestätigt. PR #5 gemergt und live geprüft (Seite „Angaben auf Websites finden“). Folge-PR: der Beitrags-Check verrät „Wer“ und „Wie lange“ nicht mehr durch Etiketten.
 
 ### Creator turns after the plan
 
-Keine Nachricht des Creators.
+Eine, weitergegeben von der Orchestrator-Session: Freigabe zum Mergen.
 
 ### Where I had to guess
 
-Branch `ueberarbeitung` statt `increment/02-…`; kein Zwischenstopp an der Musterseite; Material der offenen Aufgaben ausgedacht, Grafiken als Tabelle; die Mindmap-Wortwahl „Oberbegriff“ bleibt.
+Branch `ueberarbeitung` statt `increment/02-…`; kein Zwischenstopp an der Musterseite; Material der offenen Aufgaben ausgedacht, Grafiken als Tabelle; die Mindmap-Wortwahl „Oberbegriff“ bleibt; im Beitrags-Check erscheinen die Etiketten nach „Prüfen“ nur zu richtig beantworteten Fragen, damit die Rückmeldung nichts vorsagt. Der Plan kommt über den Folge-PR auf `main`, nicht durch Push.

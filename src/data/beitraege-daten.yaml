@@ -22,3 +22,16 @@
       }
     - { id: ungefragt, wen: ungefragt, text: "{figur} und {freund} am Ufer. {freund} weiß nichts davon." }
     - { id: klasse, wen: ungefragt, text: "Die halbe Klasse am Steg. Nicht alle wurden gefragt." }
+  umstand:
+    freunde:
+      - "Lesen kann ihn nur, wen {figur} selbst als Kontakt angenommen hat."
+      - "{figur} schickt ihn in den kleinen Kreis der Leute, die {figur} kennt und angenommen hat."
+    alle:
+      - "Die Seite von {figur} ist offen: Niemand muss {figur} kennen, um ihn zu lesen."
+      - "Auch wer {figur} noch nie gesehen hat, kann ihn öffnen."
+    bleibt:
+      - "{figur} heftet ihn oben auf der eigenen Seite fest."
+      - "Von allein verschwindet dort, wo {figur} ihn einstellt, nichts."
+    kurz:
+      - "{figur} stellt ihn als Story ein, und morgen um dieselbe Zeit ist sie leer."
+      - "Er läuft dort nur bis morgen um dieselbe Zeit."

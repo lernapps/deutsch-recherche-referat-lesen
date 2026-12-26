@@ -6,6 +6,7 @@ import {
   FRAGEN,
   check,
   describe,
+  etiketten,
   generate,
   reason,
   schluessel,
@@ -42,4 +43,24 @@ test("viele Startwerte: Lösung richtig, falsch falsch, Texte gefüllt, alle Urt
     for (const f of FRAGEN) expect(reason(task, { ...solution(task), [f]: "x" }, props)).toBeTruthy();
   }
   expect([...gesehen].sort()).toEqual(["aendern", "nicht", "so"]);
+});
+
+test("der Beitrag verrät Sichtbarkeit und Dauer nicht durch ein Etikett", () => {
+  const wege = ["werFreunde", "werAlle", "dBleibt", "dKurz", "dWeg", "freunde", "alle"].map((k) => texte[k]!);
+  for (let seed = 1; seed <= 300; seed++) {
+    const task = generate(seed, props);
+    const sichtbar = describe(task, props).task;
+    expect(sichtbar).toContain(task.umstand);
+    expect(sichtbar).not.toContain(texte["sichtbar"]);
+    expect(sichtbar).not.toContain(texte["dauer"]);
+    expect(sichtbar).not.toContain("24 Stunden");
+    for (const w of wege) expect(task.umstand).not.toContain(w);
+  }
+});
+
+test("Etiketten erscheinen nur zu richtig beantworteten Fragen", () => {
+  const task = generate(1, props);
+  expect(etiketten(task, texte, undefined)).toEqual([]);
+  expect(etiketten(task, texte, solution(task))).toHaveLength(2);
+  expect(etiketten(task, texte, { ...solution(task), wer: "x" }).map(([a]) => a)).toEqual([texte["dauer"]]);
 });

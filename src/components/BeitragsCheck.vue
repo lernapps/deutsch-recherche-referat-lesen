@@ -2,7 +2,17 @@
 lernapps/apps#1499). Speichert nichts. -->
 <script setup lang="ts">
 import { computed, ref, useId, watch } from "vue";
-import { FRAGEN, URTEILE, WERTE, beitrag, generate, schluessel, type Answer, type Frage } from "./BeitragsCheck.ts";
+import {
+  FRAGEN,
+  URTEILE,
+  WERTE,
+  beitrag,
+  etiketten,
+  generate,
+  schluessel,
+  type Answer,
+  type Frage,
+} from "./BeitragsCheck.ts";
 import { fuellen } from "./Zufall.ts";
 
 const props = defineProps<{
@@ -30,6 +40,7 @@ const props = defineProps<{
       wen: string;
       text: string;
     }[];
+    umstand: { freunde: string[]; alle: string[]; bleibt: string[]; kurz: string[] };
   }[];
   texte: {
     /** @verbatim */
@@ -103,8 +114,15 @@ const titel: Record<Frage, string> = { wer: "fWer", dauer: "fDauer", wozu: "fWoz
     </p>
     <div class="bc-beitrag">
       <p class="bc-von">{{ m("von") }}</p>
+      <p>{{ task.umstand }}</p>
       <dl>
         <template v-for="[a, b] in beitrag(task, t)" :key="a">
+          <dt>{{ a }}</dt>
+          <dd>{{ b }}</dd>
+        </template>
+      </dl>
+      <dl v-if="checked" aria-live="polite">
+        <template v-for="[a, b] in etiketten(task, t, wahl)" :key="a">
           <dt>{{ a }}</dt>
           <dd>{{ b }}</dd>
         </template>
